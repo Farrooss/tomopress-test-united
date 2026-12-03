@@ -1,0 +1,177 @@
+name: Set up my site
+
+# The setup wizard: fill in the form under Actions → Set up my site → Run workflow.
+# It writes config/, commits it, posts a report on the "Set up your site" issue and
+# starts the first update so the site goes live.
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Site name (shown at the top of the page)"
+        required: true
+        type: string
+      subject:
+        description: "What the site covers, in one sentence"
+        required: true
+        type: string
+      language:
+        description: "Language code: en, de, fr, es, pt-BR, ja ..."
+        required: true
+        default: en
+        type: string
+      sources:
+        description: "Websites or feeds, separated by commas"
+        required: false
+        type: string
+      pace:
+        description: "How fast news moves: fast (hours), normal (a few a day), slow (a few a week)"
+        required: true
+        default: normal
+        type: choice
+        options: [normal, fast, slow]
+      tagline:
+        description: "Tagline under the name (optional)"
+        required: false
+        type: string
+      accent:
+        description: "Accent colour like #ff6a3d (optional)"
+        required: false
+        type: string
+      rewrite:
+        description: "Rewrite vague headlines with Claude (needs the ANTHROPIC_API_KEY secret)"
+        required: false
+        default: true
+        type: boolean
+      suggest:
+        description: "Ask Claude for this many extra sources (0 = none; needs the key)"
+        required: false
+        default: "0"
+        type: string
+      force:
+        description: "Start over: replace the existing site settings (sources you added are kept)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: site-config
+  cancel-in-progress: false
+
+env:
+  # Download the embedding model over plain HTTPS: the Hugging Face "Xet" transfer stalled
+  # in testing (Dec 2026).
+  HF_HUB_DISABLE_XET: "1"
+
+jobs:
+  setup:
+    if: ${{ github.repository != 'Farrooss/tomopress-template' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: |
+          if [ -f uv.lock ]; then uv sync --frozen; else uv sync; fi
+
+      - name: Write config/
+        id: init
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IN_NAME: ${{ inputs.name }}
+          IN_SUBJECT: ${{ inputs.subject }}
+          IN_LANGUAGE: ${{ inputs.language }}
+          IN_SOURCES: ${{ inputs.sources }}
+          IN_PACE: ${{ inputs.pace }}
+          IN_TAGLINE: ${{ inputs.tagline }}
+          IN_ACCENT: ${{ inputs.accent }}
+          IN_REWRITE: ${{ inputs.rewrite }}
+          IN_SUGGEST: ${{ inputs.suggest }}
+          IN_FORCE: ${{ inputs.force }}
+        run: |
+          report="$RUNNER_TEMP/report.md"
+          args=(init --name "$IN_NAME" --subject "$IN_SUBJECT" --language "$IN_LANGUAGE"
+                --sources "$IN_SOURCES" --pace "$IN_PACE" --collect --report "$report")
+          [ -n "$IN_TAGLINE" ] && args+=(--tagline "$IN_TAGLINE")
+          [ -n "$IN_ACCENT" ] && args+=(--accent "$IN_ACCENT")
+          if [ "$IN_REWRITE" = "true" ]; then args+=(--rewrite); else args+=(--no-rewrite); fi
+          if [[ "$IN_SUGGEST" =~ ^[0-9]+$ ]] && [ "$IN_SUGGEST" -gt 0 ]; then args+=(--suggest "$IN_SUGGEST"); fi
+          [ "$IN_FORCE" = "true" ] && args+=(--force)
+          set +e
+          uv run tomopress "${args[@]}"
+          rc=$?
+          set -e
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          if [ "$rc" = "1" ] && [ ! -f "$report" ]; then
+            {
+              echo "## Your site is already set up"
+              echo
+              echo "Nothing was changed. To start over with new answers, run **Set up my site** again and tick **force**."
+              echo "To change a single setting, edit \`config/site.yml\` in the web editor instead."
+            } > "$report"
+          fi
+          [ -f "$report" ] || echo "## Setup failed before it could write a report. Open the workflow run log for details." > "$report"
+          cat "$report" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit config/
+        if: ${{ steps.init.outputs.rc == '0' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add config/
+          # data/ is gitignored in the template; a site keeps its pipeline memory there.
+          if compgen -G "data/*.json" > /dev/null; then git add -f data/*.json; fi
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -m "Set up the site with the setup workflow"
+          if ! git push; then
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+
+      - name: Post the report on the setup issue
+        if: ${{ always() && steps.init.outcome != 'skipped' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh label create add-source --repo "$REPO" --color 0e8a16 \
+            --description "Add a source to config/sources.yml" --force || true
+          report="$RUNNER_TEMP/report.md"
+          [ -f "$report" ] || echo "## Setup failed. Open the workflow run log for details." > "$report"
+          num=$(gh issue list --repo "$REPO" --state open --limit 100 --json number,title \
+                --jq '[.[] | select(.title == "Set up your site")][0].number // empty')
+          if [ -z "$num" ]; then
+            url=$(gh issue create --repo "$REPO" --title "Set up your site" \
+                  --body "Setup reports from the **Set up my site** workflow appear below.") || {
+              echo "::warning::Could not open an issue (are Issues turned on in Settings?). The report is in this run's summary."
+              exit 0
+            }
+            num="${url##*/}"
+          fi
+          gh issue comment "$num" --repo "$REPO" --body-file "$report"
+
+      - name: Start the first update
+        if: ${{ steps.init.outputs.rc == '0' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: gh workflow run update.yml --repo "$REPO" --ref "${GITHUB_REF_NAME}"
+
+      - name: Fail if setup failed
+        if: ${{ steps.init.outputs.rc != '0' }}
+        run: |
+          echo "::error title=Setup didn't finish::See the report on the 'Set up your site' issue or in this run's summary."
+          exit 1

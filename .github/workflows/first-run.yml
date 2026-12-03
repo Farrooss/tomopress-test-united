@@ -1,0 +1,64 @@
+name: First run
+
+# In a fresh copy of the template: open a "Set up your site" issue with a short checklist.
+# Does nothing in the template itself, once config/site.yml exists, or if the issue is already open.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  welcome:
+    if: ${{ github.repository != 'Farrooss/tomopress-template' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Open the "Set up your site" issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          # The "Add a source" issue form needs this label; template copies don't inherit labels.
+          gh label create add-source --repo "$REPO" --color 0e8a16 \
+            --description "Add a source to config/sources.yml" --force || true
+          if [ -f config/site.yml ]; then
+            echo "config/site.yml exists: this site is already set up."
+            exit 0
+          fi
+          open=$(gh issue list --repo "$REPO" --state open --limit 100 --json number,title \
+                 --jq '[.[] | select(.title == "Set up your site")] | length')
+          if [ "$open" != "0" ]; then
+            echo "The setup issue is already open."
+            exit 0
+          fi
+          owner="${REPO%%/*}"; name="${REPO#*/}"
+          owner_lc=$(echo "$owner" | tr '[:upper:]' '[:lower:]')
+          if [ "$(echo "$name" | tr '[:upper:]' '[:lower:]')" = "$owner_lc.github.io" ]; then
+            site="https://$owner_lc.github.io/"
+          else
+            site="https://$owner_lc.github.io/$name/"
+          fi
+          gh_url="https://github.com/$REPO"
+          cat > "$RUNNER_TEMP/body.md" <<BODY
+          Welcome! Three steps turn this copy into your own news site. No terminal needed.
+
+          - [ ] **Turn on GitHub Pages.** Open [Settings → Pages]($gh_url/settings/pages) and set **Source** to **GitHub Actions**. (GitHub doesn't let a workflow do this for you.)
+          - [ ] **Run the setup.** Open [Actions → Set up my site]($gh_url/actions/workflows/setup.yml), click **Run workflow**, fill in your site's name, subject and sources, then click the green **Run workflow** button. A report appears here as a comment when it's done (about 2–5 minutes).
+          - [ ] **Optional: add a Claude key** for clearer headlines and automatic topic pages. Open [Settings → Secrets and variables → Actions]($gh_url/settings/secrets/actions), click **New repository secret**, name it \`ANTHROPIC_API_KEY\` and paste your key from [console.anthropic.com](https://console.anthropic.com/). It costs about \$1 a month with Claude Haiku. Add it *before* the setup to get topics straight away.
+
+          Your site will live at **$site**.
+
+          **Sources** can be ordinary website addresses (the setup looks for their feed) or RSS/Atom feed addresses. Separate them with commas. 5 to 30 sources work well.
+
+          Later, change anything by editing the files in [config/]($gh_url/tree/main/config) in the web editor, or add a source with the [Add a source]($gh_url/issues/new?template=add-source.yml) form. The [guide]($gh_url/blob/main/docs/GUIDE.md) explains everything step by step.
+
+          You can close this issue once your site is live.
+          BODY
+          gh issue create --repo "$REPO" --title "Set up your site" --body-file "$RUNNER_TEMP/body.md"

@@ -1,0 +1,74 @@
+# German example: energy transition and climate policy in Germany.
+# Tests the non-English path: language de -> multilingual embedding model,
+# German labels for every UI string, German topic patterns (compound words!).
+# STATUS: untested. Sources were checked, but clustering with the multilingual model was not
+# tuned yet (threshold auto is a first estimate for non-English sites).
+name: Wendepunkt
+tagline: |
+  Energiewende und Klimapolitik, sortiert danach, wie viele Redaktionen berichten.
+  Was viele bewegt, steigt nach oben. Was keiner mehr aufgreift, sinkt.
+subject: Energiewende und Klimapolitik in Deutschland (Strom, Wärme, Verkehr, Industrie, Klimaschutz)
+language: de
+pace: normal
+accent:
+  hot: "#2fbf71"
+  warm: "#f2c14e"
+  hot_light: "#1a8a4f"
+  warm_light: "#9a6b00"
+entities: Personen, Ministerien, Unternehmen, Gesetze, Orte und Zahlen (GW, Euro, Tonnen CO₂)
+labels:
+  live: LIVE
+  listening: Die Feeds werden gelesen…
+  skip: Zu den Meldungen springen
+  top: Top
+  latest: Neueste
+  rss: RSS
+  sources: Quellen
+  source: Quelle
+  articles_today: Artikel heute
+  updated_utc: aktualisiert (UTC)
+  since_refresh: seit Aktualisierung
+  biggest: Das größte Thema gerade
+  also_big: Ebenfalls groß
+  biggest_in: "Gerade am größten: {topic}"
+  more_in: "Mehr zu {topic}"
+  just_in: Gerade eingetroffen
+  heating: Heute im Kommen
+  outlet: Redaktion
+  outlets: Redaktionen
+  covering: berichten
+  first_to_report: zuerst gemeldet
+  first_reported_by: "zuerst gemeldet von {source}"
+  rewritten: umformuliert
+  rewritten_short: umf.
+  rewritten_title: Überschrift präziser umformuliert; Original darunter
+  original_headline: "Original-Überschrift:"
+  warming_title: Gleich geht’s los
+  warming_body: Die ersten Meldungen kommen mit der nächsten Aktualisierung. Die Seite liest gerade die Feeds und ermittelt, worüber alle berichten.
+  footer_ranked: "Automatisch sortiert aus {count} {sources} · jede Überschrift verlinkt auf die Originalquelle"
+  built: Erstellt
+  now: jetzt
+  just_now: gerade eben
+  ago: "vor {age}"
+  min: Min.
+  theme_auto: Auto
+  theme_light: Hell
+  theme_dark: Dunkel
+  contact: Kontakt
+  credit: Läuft mit tomopress
+  blogs: Aus den Blogs
+  age_m: "{n} Min."
+  age_h: "{n} Std."
+  age_d: "{n} T."
+  home_aria: "{name}, Startseite"
+  nav_aria: Rubriken
+  ticker_aria: Neueste Schlagzeilen
+  top_aria: Top-Meldungen
+  rail_aria: Gerade eingetroffen, Themen und Blogs
+  theme_aria: "Farbschema: {mode}. Klicken zum Wechseln."
+  theme_auto_long: automatisch (wie im System eingestellt)
+  pulse_aria: "Artikel pro 15 Minuten in den letzten 2 Stunden: {counts}"
+  outlet_story: "Bericht von {outlet}"
+  more_outlets: "{n} weitere Redaktionen anzeigen"
+  reported_by: Berichtet von
+  read_story: Zum Artikel
