@@ -25,3 +25,9 @@
   feed: https://strettynews.com/feed/
   weight: 1.0
   site: https://strettynews.com/
+- id: the-peoples-person
+  name: The Peoples Person
+  feed: https://thepeoplesperson.com/feed/
+  weight: 0.5
+  kind: blog
+  site: https://thepeoplesperson.com/
