@@ -1,0 +1,27 @@
+# Where the news comes from. One entry per feed; see docs/CONFIG.md for every field.
+#   name    shown on the page
+#   feed    the RSS or Atom address
+#   weight  0.5 (small blog) .. 3 (major outlet); bigger outlets count more in the ranking
+#   kind    news (default) or blog
+#   enabled set to false to pause a source without deleting it
+# To add one: open an issue with the "Add a source" form, or add an entry here by hand.
+- id: men-manchester-united-fc
+  name: MEN - Manchester United FC
+  feed: https://www.manchestereveningnews.co.uk/all-about/manchester-united-fc/rss.xml
+  weight: 1.0
+  site: https://www.manchestereveningnews.co.uk/
+- id: manchester-united-the-guardian
+  name: Manchester United | The Guardian
+  feed: https://www.theguardian.com/football/manchester-united/rss
+  weight: 1.0
+  site: https://www.theguardian.com/
+- id: bbc-sport
+  name: BBC Sport
+  feed: https://feeds.bbci.co.uk/sport/football/teams/manchester-united/rss.xml
+  weight: 1.0
+  site: https://www.bbc.co.uk/
+- id: stretty-news
+  name: Stretty News
+  feed: https://strettynews.com/feed/
+  weight: 1.0
+  site: https://strettynews.com/

@@ -1,0 +1,50 @@
+# Your site's settings. Edit them in GitHub's web editor (the pencil icon).
+# Every option is explained in docs/CONFIG.md. Changes show up after the next update.
+
+# The name at the top of every page.
+name: "Red Ledger"
+
+# One or two short lines under the name.
+tagline: |
+  Every United story, ranked by who is covering it.
+
+# What the site covers, in one sentence. Used when headlines are rewritten and topics made.
+subject: "Manchester United football club"
+
+# Language of the site and its sources, e.g. en, de, fr, pt-BR, ja.
+language: "en"
+
+# How fast news moves in your subject: fast, normal or slow.
+#   fast   = busy subjects with many outlets (stories move within hours)
+#   normal = most subjects (a few stories a day)
+#   slow   = quiet subjects (a few stories a week)
+pace: normal
+
+# How often the site updates, in hours. Leave it out to follow the pace (fast 2, normal 3, slow 6).
+# update_every_hours: 3
+
+# Rewrite vague or clickbait headlines with Claude. Needs the ANTHROPIC_API_KEY secret;
+# without it the original headlines are shown.
+rewrite: true
+
+# Email or web page shown in the footer, so publishers can reach you (for example to ask
+# you to remove their headlines).
+# contact: you@example.com
+
+# Show the small "Runs on tomopress" link in the footer. Set to false to hide it.
+credit: true
+
+# Your own web address, if you use a custom domain. Leave it out for the GitHub Pages address.
+# base_url: https://news.example.com/
+
+# Accent colours: hot for the biggest stories, warm for rising ones (dark and light theme).
+accent:
+  hot: "#da291c"
+  warm: "#e7746b"
+  hot_light: "#ae2116"
+  warm_light: "#964b46"
+
+# Words on the page can be changed or translated here; see docs/CONFIG.md for the list.
+# labels:
+#   top: Top
+#   latest: Latest
