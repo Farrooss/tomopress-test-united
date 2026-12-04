@@ -1,31 +1,125 @@
 [
  {
-  "id": "115d44ecf07d528b0cae6c2af461e1dd5359abe5",
+  "id": "8d904401b2784f926173865ff2f67c28b7d46b3c",
   "article_ids": [
-   "115d44ecf07d528b0cae6c2af461e1dd5359abe5",
-   "d09b1e35a3ff4632af1ba2c8938a0833a5b86be4",
-   "12241edded8a1cacecb3bb51ca87a8c310ede477",
-   "a56ed0b21d094b75eb66843a358a3733b0685e13",
-   "8e27566f8e0a5a07dd9e59d7691e468cfcf2f7ce"
+   "8d904401b2784f926173865ff2f67c28b7d46b3c",
+   "0b9f04cb7aa9e266c2bf2fbd0d6e6289199dafef"
   ],
-  "lead_article_id": "115d44ecf07d528b0cae6c2af461e1dd5359abe5",
-  "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+  "lead_article_id": "8d904401b2784f926173865ff2f67c28b7d46b3c",
+  "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
   "source_name": "Manchester United | The Guardian",
   "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
-  "headline": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+  "original_headline": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
+  "headline": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
   "rewritten": false,
-  "description": "As, late in the second half, Manchester United forfeited possession in a dangerous area and, yet again, Newcastle attacked, Mauricio Pochettino spun on his heels, faced the away dugout and shook his head.",
+  "description": "Former charges at Espanyol and Spurs say Argentinian can succeed at Manchester United if the squad embrace his methods Mauricio Pochettino is doing what he can to mould Manchester United’s players in his image, a…",
   "outlets": [
    "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
+   "Manchester United | The Guardian"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [],
-  "score": 1.400339,
-  "first_seen": "2026-12-02T22:18:21Z",
-  "last_updated": "2026-12-03T07:15:26Z",
+  "score": 1.439093,
+  "first_seen": "2026-12-03T17:00:20Z",
+  "last_updated": "2026-12-04T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03",
+  "article_ids": [
+   "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03"
+  ],
+  "lead_article_id": "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-director-of-football-35008158",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United consider wild 'double appointment' that could shake up club's hierarchy",
+  "headline": "Man United consider wild 'double appointment' that could shake up club's hierarchy",
+  "rewritten": false,
+  "description": "Manchester United are weighing up various options following the departure of Jason Wilcox",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.914719,
+  "first_seen": "2026-12-04T08:25:07Z",
+  "last_updated": "2026-12-04T08:25:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "665adda25eb0707541b79865b54a5e42136e54d9",
+  "article_ids": [
+   "665adda25eb0707541b79865b54a5e42136e54d9"
+  ],
+  "lead_article_id": "665adda25eb0707541b79865b54a5e42136e54d9",
+  "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-10-things-to-look-out-for-this-weekend",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Premier League: 10 things to look out for this weekend",
+  "headline": "Premier League: 10 things to look out for this weekend",
+  "rewritten": false,
+  "description": "Alonso should unleash Estêvão, Bamford reveals ‘toxic’ Leeds lockout and will Everton’s wide men create a goal? Xabi Alonso was saved by a player who has struggled to earn his trust this season.",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.717801,
+  "first_seen": "2026-12-04T00:01:29Z",
+  "last_updated": "2026-12-04T00:01:29Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+  "article_ids": [
+   "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+   "ae8bf3c763e99d5433d45da361a492abad861e81",
+   "674e9a371f4b258ef29029140c455ec149496b55"
+  ],
+  "lead_article_id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-tells-mauricio-pochettino-35005170",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
+  "headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
+  "rewritten": false,
+  "description": "Manchester United are on an 11-match winless run in the Premier League and sit 19th, with Mauricio Pochettino having lost his first three games since replacing Michael Carrick",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.603165,
+  "first_seen": "2026-12-03T18:00:00Z",
+  "last_updated": "2026-12-04T07:30:36Z",
   "pulse": [
    0,
    0,
@@ -60,9 +154,147 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.372625,
+  "score": 0.529579,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-03T13:19:57Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6b2edd412f8f8ed775946da19f097f33b5c78a89",
+  "article_ids": [
+   "6b2edd412f8f8ed775946da19f097f33b5c78a89",
+   "0f54880b658d4f9881d634460cf05b914d4c2393",
+   "26e8b7379a279c986fed5f060425b34348d15d86"
+  ],
+  "lead_article_id": "6b2edd412f8f8ed775946da19f097f33b5c78a89",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+  "headline": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+  "rewritten": false,
+  "description": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.50126,
+  "first_seen": "2026-11-30T18:28:53Z",
+  "last_updated": "2026-12-03T18:09:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "115d44ecf07d528b0cae6c2af461e1dd5359abe5",
+  "article_ids": [
+   "115d44ecf07d528b0cae6c2af461e1dd5359abe5",
+   "d09b1e35a3ff4632af1ba2c8938a0833a5b86be4",
+   "12241edded8a1cacecb3bb51ca87a8c310ede477",
+   "a56ed0b21d094b75eb66843a358a3733b0685e13",
+   "8e27566f8e0a5a07dd9e59d7691e468cfcf2f7ce"
+  ],
+  "lead_article_id": "115d44ecf07d528b0cae6c2af461e1dd5359abe5",
+  "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+  "headline": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+  "rewritten": false,
+  "description": "As, late in the second half, Manchester United forfeited possession in a dangerous area and, yet again, Newcastle attacked, Mauricio Pochettino spun on his heels, faced the away dugout and shook his head.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.468731,
+  "first_seen": "2026-12-02T22:18:21Z",
+  "last_updated": "2026-12-03T07:15:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
+  "article_ids": [
+   "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
+   "16a005385a3566a6815ed4f86a77ae745bdb59e3"
+  ],
+  "lead_article_id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-cunha-mbeumo-35002147",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
+  "headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
+  "rewritten": false,
+  "description": "Matheus Cunha or Bryan Mbeumo were on the bench at Newcastle before making an impact in the second half",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.447394,
+  "first_seen": "2026-12-03T07:39:21Z",
+  "last_updated": "2026-12-04T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3",
+  "article_ids": [
+   "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3"
+  ],
+  "lead_article_id": "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United news LIVE: Beckham gets takeover approval as Berrada handed P45",
+  "headline": "Man United news LIVE: Beckham gets takeover approval as Berrada handed P45",
+  "rewritten": false,
+  "description": "All the Manchester United news after yet another defeat against Newcastle",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.443525,
+  "first_seen": "2026-12-03T18:07:18Z",
+  "last_updated": "2026-12-03T18:07:18Z",
   "pulse": [
    0,
    0,
@@ -106,140 +338,9 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 1.197391,
+  "score": 0.41557,
   "first_seen": "2026-12-01T12:21:35Z",
   "last_updated": "2026-12-03T11:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6b2edd412f8f8ed775946da19f097f33b5c78a89",
-  "article_ids": [
-   "6b2edd412f8f8ed775946da19f097f33b5c78a89",
-   "0f54880b658d4f9881d634460cf05b914d4c2393",
-   "26e8b7379a279c986fed5f060425b34348d15d86"
-  ],
-  "lead_article_id": "6b2edd412f8f8ed775946da19f097f33b5c78a89",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-  "headline": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-  "rewritten": false,
-  "description": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.982909,
-  "first_seen": "2026-11-30T18:28:53Z",
-  "last_updated": "2026-12-03T18:09:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3",
-  "article_ids": [
-   "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3"
-  ],
-  "lead_article_id": "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United news LIVE: Beckham gets takeover approval as Berrada handed P45",
-  "headline": "Man United news LIVE: Beckham gets takeover approval as Berrada handed P45",
-  "rewritten": false,
-  "description": "All the Manchester United news after yet another defeat against Newcastle",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.871764,
-  "first_seen": "2026-12-03T18:07:18Z",
-  "last_updated": "2026-12-03T18:07:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
-  "article_ids": [
-   "4bf6d1f967bd29bef246916ece934aabf8a889ab"
-  ],
-  "lead_article_id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-tells-mauricio-pochettino-35005170",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
-  "headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
-  "rewritten": false,
-  "description": "Manchester United are on an 11-match winless run in the Premier League and sit 19th, with Mauricio Pochettino having lost his first three games since replacing Michael Carrick",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.868706,
-  "first_seen": "2026-12-03T18:00:00Z",
-  "last_updated": "2026-12-03T18:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8d904401b2784f926173865ff2f67c28b7d46b3c",
-  "article_ids": [
-   "8d904401b2784f926173865ff2f67c28b7d46b3c"
-  ],
-  "lead_article_id": "8d904401b2784f926173865ff2f67c28b7d46b3c",
-  "url": "https://www.theguardian.com/football/2026/dec/03/mauricio-pochettino-personality-former-players-manchester-united",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
-  "headline": "‘Mauricio has a huge personality’: former players on excelling under Pochettino",
-  "rewritten": false,
-  "description": "Former charges at Espanyol and Spurs say Argentinian can succeed at Manchester United if the squad embrace his methods Mauricio Pochettino is doing what he can to mould Manchester United’s players in his image, a…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.844112,
-  "first_seen": "2026-12-03T17:00:20Z",
-  "last_updated": "2026-12-03T17:00:20Z",
   "pulse": [
    0,
    0,
@@ -269,7 +370,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.841043,
+  "score": 0.398267,
   "first_seen": "2026-12-03T16:52:46Z",
   "last_updated": "2026-12-03T16:52:46Z",
   "pulse": [
@@ -301,41 +402,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.825183,
+  "score": 0.376158,
   "first_seen": "2026-12-03T16:13:13Z",
   "last_updated": "2026-12-03T16:13:13Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "80d7e818f28879cf58e89b4eae737172a32a4053",
-  "article_ids": [
-   "80d7e818f28879cf58e89b4eae737172a32a4053"
-  ],
-  "lead_article_id": "80d7e818f28879cf58e89b4eae737172a32a4053",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-joel-glazer-money-35005081",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
-  "headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
-  "rewritten": false,
-  "description": "Manchester United are struggling in the Premier League this season, but that hasn't stopped Joel Glazer from splashing serious cash away from Old Trafford",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.768109,
-  "first_seen": "2026-12-03T13:44:19Z",
-  "last_updated": "2026-12-03T13:44:19Z",
   "pulse": [
    0,
    0,
@@ -366,9 +435,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.700915,
+  "score": 0.33423,
   "first_seen": "2026-12-03T10:34:08Z",
   "last_updated": "2026-12-03T17:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "80d7e818f28879cf58e89b4eae737172a32a4053",
+  "article_ids": [
+   "80d7e818f28879cf58e89b4eae737172a32a4053"
+  ],
+  "lead_article_id": "80d7e818f28879cf58e89b4eae737172a32a4053",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-joel-glazer-money-35005081",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
+  "headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
+  "rewritten": false,
+  "description": "Manchester United are struggling in the Premier League this season, but that hasn't stopped Joel Glazer from splashing serious cash away from Old Trafford",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.303381,
+  "first_seen": "2026-12-03T13:44:19Z",
+  "last_updated": "2026-12-03T13:44:19Z",
   "pulse": [
    0,
    0,
@@ -398,7 +499,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.663012,
+  "score": 0.221928,
   "first_seen": "2026-12-03T10:07:49Z",
   "last_updated": "2026-12-03T10:07:49Z",
   "pulse": [
@@ -431,7 +532,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.609895,
+  "score": 0.204148,
   "first_seen": "2026-12-03T06:30:00Z",
   "last_updated": "2026-12-03T10:29:59Z",
   "pulse": [
@@ -464,41 +565,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.547722,
+  "score": 0.183337,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-03T08:53:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
-  "article_ids": [
-   "e10479072cc1edbcf7cbaad374cce941d3ed9db5"
-  ],
-  "lead_article_id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-cunha-mbeumo-35002147",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
-  "headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
-  "rewritten": false,
-  "description": "Matheus Cunha or Bryan Mbeumo were on the bench at Newcastle before making an impact in the second half",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.535071,
-  "first_seen": "2026-12-03T07:39:21Z",
-  "last_updated": "2026-12-03T07:39:21Z",
   "pulse": [
    0,
    0,
@@ -529,7 +598,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.513433,
+  "score": 0.182939,
   "first_seen": "2026-12-02T23:47:29Z",
   "last_updated": "2026-12-03T11:57:18Z",
   "pulse": [
@@ -561,7 +630,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.282416,
+  "score": 0.094532,
   "first_seen": "2026-12-03T00:16:50Z",
   "last_updated": "2026-12-03T00:16:50Z",
   "pulse": [
@@ -593,7 +662,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.253086,
+  "score": 0.084714,
   "first_seen": "2026-12-02T23:00:54Z",
   "last_updated": "2026-12-02T23:00:54Z",
   "pulse": [
@@ -625,7 +694,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.110486,
+  "score": 0.036983,
   "first_seen": "2026-12-02T13:26:56Z",
   "last_updated": "2026-12-02T13:26:56Z",
   "pulse": [
@@ -657,7 +726,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.068951,
+  "score": 0.02308,
   "first_seen": "2026-12-02T08:00:26Z",
   "last_updated": "2026-12-02T08:00:26Z",
   "pulse": [
@@ -689,7 +758,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026453,
+  "score": 0.008855,
   "first_seen": "2026-12-01T20:57:00Z",
   "last_updated": "2026-12-01T20:57:00Z",
   "pulse": [
@@ -721,7 +790,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020754,
+  "score": 0.006947,
   "first_seen": "2026-12-01T18:08:58Z",
   "last_updated": "2026-12-01T18:08:58Z",
   "pulse": [
@@ -753,7 +822,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013702,
+  "score": 0.004586,
   "first_seen": "2026-12-01T13:21:28Z",
   "last_updated": "2026-12-01T13:21:28Z",
   "pulse": [
@@ -785,7 +854,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007176,
+  "score": 0.002402,
   "first_seen": "2026-12-01T05:53:36Z",
   "last_updated": "2026-12-01T05:53:36Z",
   "pulse": [
@@ -818,7 +887,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004653,
+  "score": 0.001558,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-01T07:18:34Z",
   "pulse": [
@@ -850,7 +919,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002215,
+  "score": 0.000741,
   "first_seen": "2026-11-30T16:19:33Z",
   "last_updated": "2026-11-30T16:19:33Z",
   "pulse": [
@@ -882,41 +951,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002095,
+  "score": 0.000701,
   "first_seen": "2026-11-30T15:40:59Z",
   "last_updated": "2026-11-30T15:40:59Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "67f81121ba9d2f606587fad33af064673a5642db",
-  "article_ids": [
-   "67f81121ba9d2f606587fad33af064673a5642db"
-  ],
-  "lead_article_id": "67f81121ba9d2f606587fad33af064673a5642db",
-  "url": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League: 10 talking points from the weekend’s action",
-  "headline": "Premier League: 10 talking points from the weekend’s action",
-  "rewritten": false,
-  "description": "Manchester City’s new midfield clicks into gear, Brentford race away from United and Bradley Barcola struggles Premier League table | Top scorers | Get Football Daily Manchester City left the Emirates feeling aggrieved…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001078,
-  "first_seen": "2026-11-30T08:00:33Z",
-  "last_updated": "2026-11-30T08:00:33Z",
   "pulse": [
    0,
    0,
