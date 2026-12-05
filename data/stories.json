@@ -1,5 +1,72 @@
 [
  {
+  "id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
+  "article_ids": [
+   "4a605bf65037f86168505128efbbc26fe0d4dd1b",
+   "d2c4b85bb8d7f1a1378f2604230e1e4213b2eefd"
+  ],
+  "lead_article_id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-benjamin-35008314",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
+  "headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
+  "rewritten": false,
+  "description": "Benjamin Sesko will be out to the New Year for Man Utd but Mauricio Pochettino has already been in his ear at Carrington.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.447106,
+  "first_seen": "2026-12-04T14:19:44Z",
+  "last_updated": "2026-12-05T08:28:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
+  "article_ids": [
+   "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
+   "db167474e53da6be1aad28096aeb7ea6eeee7a62"
+  ],
+  "lead_article_id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-reveal-new-35010686",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United fans reveal brutal new banner at Old Trafford stadium protest",
+  "headline": "Manchester United fans reveal brutal new banner at Old Trafford stadium protest",
+  "rewritten": false,
+  "description": "Man Utd fans gathered at Old Trafford on Saturday morning to protest the club's decision to build a new stadium.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.989064,
+  "first_seen": "2026-12-05T11:24:05Z",
+  "last_updated": "2026-12-05T11:25:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0
+  ]
+ },
+ {
   "id": "0f54880b658d4f9881d634460cf05b914d4c2393",
   "article_ids": [
    "0f54880b658d4f9881d634460cf05b914d4c2393",
@@ -21,9 +88,176 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.568447,
+  "score": 0.974393,
   "first_seen": "2026-11-30T18:28:53Z",
   "last_updated": "2026-12-04T20:00:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "802c8d8aea050e7bd84bb83a2dd9b3cfebf8a8d9",
+  "article_ids": [
+   "802c8d8aea050e7bd84bb83a2dd9b3cfebf8a8d9"
+  ],
+  "lead_article_id": "802c8d8aea050e7bd84bb83a2dd9b3cfebf8a8d9",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man-management is harder without full control of your club - Pulis",
+  "headline": "Man-management is harder without full control of your club - Pulis",
+  "rewritten": false,
+  "description": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.876285,
+  "first_seen": "2026-12-05T07:12:34Z",
+  "last_updated": "2026-12-05T07:12:34Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+  "article_ids": [
+   "62a5ac66ff59837a367bec1db6e497e40671d305",
+   "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+   "674e9a371f4b258ef29029140c455ec149496b55",
+   "3433f0fd15f868fd087fc3c5ad8afe504f0d3bae",
+   "c170be84d1f12b5e095333bbec6513d4c163611c",
+   "764b2a136160a236f518aed76a599a53af87958d",
+   "1660723e5bd6f6ff99f1cfcdafeed0dd82d4c8d5"
+  ],
+  "lead_article_id": "62a5ac66ff59837a367bec1db6e497e40671d305",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-appears-confirm-gary-35006234",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
+  "headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
+  "rewritten": false,
+  "description": "Mauricio Pochettino's Manchester United selection decisions have left Gary Neville scratching his head",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.856429,
+  "first_seen": "2026-11-30T15:00:02Z",
+  "last_updated": "2026-12-05T07:54:56Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+  "article_ids": [
+   "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb"
+  ],
+  "lead_article_id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+  "headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+  "rewritten": false,
+  "description": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.846205,
+  "first_seen": "2026-12-05T06:00:00Z",
+  "last_updated": "2026-12-05T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cd26a5b561ba94ed9da1155b7d4fd71fc8c17fba",
+  "article_ids": [
+   "cd26a5b561ba94ed9da1155b7d4fd71fc8c17fba"
+  ],
+  "lead_article_id": "cd26a5b561ba94ed9da1155b7d4fd71fc8c17fba",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-director-search-onanas-aim-35008221",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Football director search, Onana's aim and Chido nightmare - Manchester United Notebook",
+  "headline": "Football director search, Onana's aim and Chido nightmare - Manchester United Notebook",
+  "rewritten": false,
+  "description": "This week's Man Utd Notebook covers the search for a new director of football, Andre Onana's loan at Trabzonspor and a Dutch disaster for Chido Obi.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.846205,
+  "first_seen": "2026-12-05T06:00:00Z",
+  "last_updated": "2026-12-05T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "23d41f9165ca9f960e59a84bd27f500d10c101d7",
+  "article_ids": [
+   "23d41f9165ca9f960e59a84bd27f500d10c101d7"
+  ],
+  "lead_article_id": "23d41f9165ca9f960e59a84bd27f500d10c101d7",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35008689",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "How Manchester United should line up vs Coventry in Premier League fixture",
+  "headline": "How Manchester United should line up vs Coventry in Premier League fixture",
+  "rewritten": false,
+  "description": "Man Utd play Coventry in the Premier League on Saturday, and our writers have shared their preferred starting XIs.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.822115,
+  "first_seen": "2026-12-05T05:00:00Z",
+  "last_updated": "2026-12-05T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -41,14 +275,11 @@
    "dbba25c87e44342a5c227820b0ecdba9a8e00671",
    "84b9b0cc376b57ebaabc0e7f095eacade0df6aa6",
    "cfa0d956fbbdd9b0c035fea82a6edde3c5633690",
-   "62a5ac66ff59837a367bec1db6e497e40671d305",
    "8d904401b2784f926173865ff2f67c28b7d46b3c",
    "0b9f04cb7aa9e266c2bf2fbd0d6e6289199dafef",
-   "3433f0fd15f868fd087fc3c5ad8afe504f0d3bae",
    "74c1ed002c9ab5d9712fee1c3cc1a43ece3ccc4a",
-   "c170be84d1f12b5e095333bbec6513d4c163611c",
-   "764b2a136160a236f518aed76a599a53af87958d",
-   "45f8f52a0df3f164dfb02e919681913ae40f4bad"
+   "45f8f52a0df3f164dfb02e919681913ae40f4bad",
+   "f384992b87d91c2baf47b217afe90bc6d2611c6c"
   ],
   "lead_article_id": "dbba25c87e44342a5c227820b0ecdba9a8e00671",
   "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po",
@@ -65,9 +296,9 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.946467,
+  "score": 0.731497,
   "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-04T18:49:00Z",
+  "last_updated": "2026-12-05T06:28:12Z",
   "pulse": [
    0,
    0,
@@ -86,7 +317,8 @@
    "6ea008dbc425d05792d7d351d5f81f401fe10fe5",
    "b135417bf35dd96368fd1fece4aca474fd4304bf",
    "b28245921fe7fd131763ada6e4bcdc3b9b044153",
-   "94617c9666c40070a74792394953d6002cb5019a"
+   "94617c9666c40070a74792394953d6002cb5019a",
+   "f048895009de7dcd7ee722ba9cbfac39d9d52762"
   ],
   "lead_article_id": "275b17dc71fc505e897736a0d5930a3500441851",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-bobby-madley-united-35001871",
@@ -102,9 +334,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.943425,
+  "score": 0.729146,
   "first_seen": "2026-12-02T23:47:29Z",
-  "last_updated": "2026-12-04T16:00:16Z",
+  "last_updated": "2026-12-05T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -134,7 +366,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.81258,
+  "score": 0.495393,
   "first_seen": "2026-12-04T19:40:31Z",
   "last_updated": "2026-12-04T19:40:31Z",
   "pulse": [
@@ -166,41 +398,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.75993,
+  "score": 0.405203,
   "first_seen": "2026-12-04T17:21:21Z",
   "last_updated": "2026-12-04T17:21:21Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
-  "article_ids": [
-   "4a605bf65037f86168505128efbbc26fe0d4dd1b"
-  ],
-  "lead_article_id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-benjamin-35008314",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
-  "headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
-  "rewritten": false,
-  "description": "Benjamin Sesko will be out to the New Year for Man Utd but Mauricio Pochettino has already been in his ear at Carrington.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.675229,
-  "first_seen": "2026-12-04T14:19:44Z",
-  "last_updated": "2026-12-04T14:19:44Z",
   "pulse": [
    0,
    0,
@@ -230,13 +430,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.611251,
+  "score": 0.282189,
   "first_seen": "2026-12-04T13:10:48Z",
   "last_updated": "2026-12-04T13:10:48Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
+  "article_ids": [
+   "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
+   "16a005385a3566a6815ed4f86a77ae745bdb59e3",
+   "a8a3f21c4551fd2fb5e89f067edee698da715c4d"
+  ],
+  "lead_article_id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-cunha-mbeumo-35002147",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
+  "headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
+  "rewritten": false,
+  "description": "Matheus Cunha or Bryan Mbeumo were on the bench at Newcastle before making an impact in the second half",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.221914,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-05T10:26:34Z",
+  "pulse": [
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -262,7 +496,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.404627,
+  "score": 0.186799,
   "first_seen": "2026-12-04T08:25:07Z",
   "last_updated": "2026-12-04T08:25:07Z",
   "pulse": [
@@ -295,44 +529,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.342273,
+  "score": 0.158415,
   "first_seen": "2026-12-03T13:44:19Z",
   "last_updated": "2026-12-04T14:54:19Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
-  "article_ids": [
-   "0f92c59cbe5e50f44f7d4e9166ca1e8c3dcecb32",
-   "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
-   "16a005385a3566a6815ed4f86a77ae745bdb59e3"
-  ],
-  "lead_article_id": "0f92c59cbe5e50f44f7d4e9166ca1e8c3dcecb32",
-  "url": "https://strettynews.com/2026/12/01/mazraoui-doubt-and-maguire-ban-leave-pochettino-short-in-defence-for-newcastle",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Mazraoui doubt and Maguire ban leave Pochettino short in defence for Newcastle",
-  "headline": "Mazraoui doubt and Maguire ban leave Pochettino short in defence for Newcastle",
-  "rewritten": false,
-  "description": "Noussair Mazraoui is a doubt with illness and Harry Maguire is suspended for Manchester United's trip to Newcastle.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.214698,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-04T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -362,7 +561,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.195525,
+  "score": 0.090266,
   "first_seen": "2026-12-04T00:01:29Z",
   "last_updated": "2026-12-04T00:01:29Z",
   "pulse": [
@@ -377,13 +576,11 @@
   ]
  },
  {
-  "id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+  "id": "b8a693b681a0773d86165d922f70eef9c56f7cda",
   "article_ids": [
    "b8a693b681a0773d86165d922f70eef9c56f7cda",
    "a0fe28c5f73b16fbe6f45a4fe0a6b44bbb09ca5f",
-   "4bf6d1f967bd29bef246916ece934aabf8a889ab",
-   "ae8bf3c763e99d5433d45da361a492abad861e81",
-   "674e9a371f4b258ef29029140c455ec149496b55"
+   "ae8bf3c763e99d5433d45da361a492abad861e81"
   ],
   "lead_article_id": "b8a693b681a0773d86165d922f70eef9c56f7cda",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-newcastle-pochettino-berrada-35001881",
@@ -398,9 +595,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.179017,
+  "score": 0.071491,
   "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-04T07:30:36Z",
+  "last_updated": "2026-12-04T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -436,7 +633,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.123904,
+  "score": 0.057201,
   "first_seen": "2026-12-02T22:18:21Z",
   "last_updated": "2026-12-03T07:15:26Z",
   "pulse": [
@@ -482,7 +679,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.109851,
+  "score": 0.050714,
   "first_seen": "2026-12-01T12:21:35Z",
   "last_updated": "2026-12-03T11:30:00Z",
   "pulse": [
@@ -514,7 +711,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.105277,
+  "score": 0.048602,
   "first_seen": "2026-12-03T16:52:46Z",
   "last_updated": "2026-12-03T16:52:46Z",
   "pulse": [
@@ -547,7 +744,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.089798,
+  "score": 0.041456,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-03T18:07:18Z",
   "pulse": [
@@ -580,7 +777,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.08835,
+  "score": 0.040788,
   "first_seen": "2026-12-03T10:34:08Z",
   "last_updated": "2026-12-03T17:00:00Z",
   "pulse": [
@@ -612,7 +809,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.058664,
+  "score": 0.027083,
   "first_seen": "2026-12-03T10:07:49Z",
   "last_updated": "2026-12-03T10:07:49Z",
   "pulse": [
@@ -645,7 +842,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.053964,
+  "score": 0.024913,
   "first_seen": "2026-12-03T06:30:00Z",
   "last_updated": "2026-12-03T10:29:59Z",
   "pulse": [
@@ -677,7 +874,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022393,
+  "score": 0.010338,
   "first_seen": "2026-12-02T23:00:54Z",
   "last_updated": "2026-12-02T23:00:54Z",
   "pulse": [
@@ -709,7 +906,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009776,
+  "score": 0.004513,
   "first_seen": "2026-12-02T13:26:56Z",
   "last_updated": "2026-12-02T13:26:56Z",
   "pulse": [
@@ -741,7 +938,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006101,
+  "score": 0.002817,
   "first_seen": "2026-12-02T08:00:26Z",
   "last_updated": "2026-12-02T08:00:26Z",
   "pulse": [
@@ -773,7 +970,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002341,
+  "score": 0.001081,
   "first_seen": "2026-12-01T20:57:00Z",
   "last_updated": "2026-12-01T20:57:00Z",
   "pulse": [
@@ -805,7 +1002,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001836,
+  "score": 0.000848,
   "first_seen": "2026-12-01T18:08:58Z",
   "last_updated": "2026-12-01T18:08:58Z",
   "pulse": [
@@ -837,41 +1034,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001212,
+  "score": 0.00056,
   "first_seen": "2026-12-01T13:21:28Z",
   "last_updated": "2026-12-01T13:21:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2c40ac429e2ad5d8d0510e77c28972aedc73ce00",
-  "article_ids": [
-   "2c40ac429e2ad5d8d0510e77c28972aedc73ce00"
-  ],
-  "lead_article_id": "2c40ac429e2ad5d8d0510e77c28972aedc73ce00",
-  "url": "https://www.bbc.co.uk/news/articles/cx987d7e2nvyo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Manchester United Concorde flight certificate to be sold",
-  "headline": "Manchester United Concorde flight certificate to be sold",
-  "rewritten": false,
-  "description": "The certificate was signed by 12 Manchester United players ahead of the 1999 Champions League final.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000635,
-  "first_seen": "2026-12-01T05:53:36Z",
-  "last_updated": "2026-12-01T05:53:36Z",
   "pulse": [
    0,
    0,
