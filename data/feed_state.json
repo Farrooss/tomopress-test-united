@@ -1,12 +1,12 @@
 {
  "https://strettynews.com/feed/": {
-  "etag": "W/\"1826ab086ed48e77e545ec1ff3574568\"",
-  "last_modified": "Sat, 05 Dec 2026 13:08:13 GMT"
+  "etag": "W/\"0d939a818b43bd56d28b512053aa665a\"",
+  "last_modified": "Sun, 06 Dec 2026 07:28:49 GMT"
  },
  "https://thepeoplesperson.com/feed/": {
-  "etag": "W/\"5e89-661ebfee9510b\""
+  "etag": "W/\"5cdd-661f598abcad6\""
  },
  "https://www.theguardian.com/football/manchester-united/rss": {
-  "etag": "W/\"hash6514002112057529681\""
+  "etag": "W/\"hash-2270867833603627390\""
  }
 }

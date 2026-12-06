@@ -1,5 +1,49 @@
 [
  {
+  "id": "9731940fa12a72481d246026eb3b4b07f14c3780",
+  "article_ids": [
+   "9731940fa12a72481d246026eb3b4b07f14c3780",
+   "3fa2f65589e3b73942a23174ac351853622d32a1",
+   "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
+   "ef6f679a38a21aea526131d71be8d501f3a2a0ae",
+   "b211d048c9eaf6583f562febf002088f22afff75",
+   "142fdfc62fd0cd3cd59219438ad70b3535ebaba8",
+   "23c1b9ef9ffe18ea0182b714a7451fae5b5f7a50",
+   "20d71073fe3f30f893bb49a73b8d38095e49738b",
+   "915aa00a3fc3180936acb0e0889ddf7ba01adf40",
+   "4f24ff0921194536355df73f7ee15500224daa2e"
+  ],
+  "lead_article_id": "9731940fa12a72481d246026eb3b4b07f14c3780",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-protest-fernandes-35015808",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
+  "headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
+  "rewritten": false,
+  "description": "Manchester United captain Bruno Fernandes has broken his silence after his side's match against Coventry City was delayed following fan protests",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 2.775545,
+  "first_seen": "2026-12-05T05:00:00Z",
+  "last_updated": "2026-12-06T10:51:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
   "article_ids": [
    "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
@@ -33,7 +77,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.202354,
+  "score": 1.605417,
   "first_seen": "2026-12-05T11:24:05Z",
   "last_updated": "2026-12-05T22:58:35Z",
   "pulse": [
@@ -56,10 +100,7 @@
    "18e5b5a3124c74accc52e573baa725484ff39503",
    "edaeb31812584751b4db00817a14f8a6a78a2227",
    "22e8e2dd5fdcbd2dccd80b874409a4ba2901eddc",
-   "1dc06d8c42ff24a2d3917a89b56cbf714a3e351e",
-   "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
-   "ef6f679a38a21aea526131d71be8d501f3a2a0ae",
-   "b211d048c9eaf6583f562febf002088f22afff75"
+   "1dc06d8c42ff24a2d3917a89b56cbf714a3e351e"
   ],
   "lead_article_id": "23d41f9165ca9f960e59a84bd27f500d10c101d7",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35008689",
@@ -76,9 +117,9 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.128333,
+  "score": 1.266257,
   "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-05T23:55:17Z",
+  "last_updated": "2026-12-05T19:27:35Z",
   "pulse": [
    0,
    0,
@@ -91,33 +132,31 @@
   ]
  },
  {
-  "id": "9731940fa12a72481d246026eb3b4b07f14c3780",
+  "id": "a19266c257ff19106ed91cfb9c36ed38b9378d30",
   "article_ids": [
-   "9731940fa12a72481d246026eb3b4b07f14c3780",
-   "3fa2f65589e3b73942a23174ac351853622d32a1"
+   "a19266c257ff19106ed91cfb9c36ed38b9378d30"
   ],
-  "lead_article_id": "9731940fa12a72481d246026eb3b4b07f14c3780",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-protest-fernandes-35015808",
+  "lead_article_id": "a19266c257ff19106ed91cfb9c36ed38b9378d30",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-man-united-fan-protest-35017339",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
-  "headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
+  "original_headline": "What the Glazers want to walk away from Man United after fan protests",
+  "headline": "What the Glazers want to walk away from Man United after fan protests",
   "rewritten": false,
-  "description": "Manchester United captain Bruno Fernandes has broken his silence after his side's match against Coventry City was delayed following fan protests",
+  "description": "The Glazer family have owned Manchester United for more than two decades - but many fans are desperate for the Americans to sell the club",
   "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.550046,
-  "first_seen": "2026-12-05T16:04:47Z",
-  "last_updated": "2026-12-05T18:45:25Z",
+  "score": 0.969737,
+  "first_seen": "2026-12-06T10:39:31Z",
+  "last_updated": "2026-12-06T10:39:31Z",
   "pulse": [
    0,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0,
@@ -135,7 +174,9 @@
    "f876e9ed6fc126ed72891027d3b8748e623876c1",
    "cc8806992ad46243ad0e96cc4131d25d397844eb",
    "e01f849f9c56eb3b6dde4283c96605b223e24ed8",
-   "8d861b3a60adb984821b94c63ae8a38a5c689c55"
+   "8d861b3a60adb984821b94c63ae8a38a5c689c55",
+   "a778699294be284c5b9896323deca23cb399ee63",
+   "406bfb0706ee4b7118b258d74de7f9e60f29d6d6"
   ],
   "lead_article_id": "62a5ac66ff59837a367bec1db6e497e40671d305",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-appears-confirm-gary-35006234",
@@ -152,9 +193,73 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.230679,
+  "score": 0.936625,
   "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-05T20:15:35Z",
+  "last_updated": "2026-12-06T06:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100",
+  "article_ids": [
+   "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100"
+  ],
+  "lead_article_id": "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100",
+  "url": "https://www.bbc.co.uk/news/articles/cm98xjx408l6o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Cantona moved to tears by Ferguson's words in new film",
+  "headline": "Cantona moved to tears by Ferguson's words in new film",
+  "rewritten": false,
+  "description": "Cantona was speaking ahead of the premiere of his new film",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.885878,
+  "first_seen": "2026-12-06T07:31:37Z",
+  "last_updated": "2026-12-06T07:31:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5df84af9b6c0346b1c72d82e6520236ef5726e24",
+  "article_ids": [
+   "5df84af9b6c0346b1c72d82e6520236ef5726e24"
+  ],
+  "lead_article_id": "5df84af9b6c0346b1c72d82e6520236ef5726e24",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-chido-obi-35016755",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United star's behaviour causes stir with club chiefs 'not surprised' by latest incident",
+  "headline": "Man United star's behaviour causes stir with club chiefs 'not surprised' by latest incident",
+  "rewritten": false,
+  "description": "The Manchester United wonderkid has faced disciplinary action",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.84766,
+  "first_seen": "2026-12-06T06:00:00Z",
+  "last_updated": "2026-12-06T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -184,7 +289,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.87801,
+  "score": 0.596747,
   "first_seen": "2026-12-05T21:45:51Z",
   "last_updated": "2026-12-05T21:45:51Z",
   "pulse": [
@@ -216,7 +321,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.834623,
+  "score": 0.512581,
   "first_seen": "2026-12-05T20:00:34Z",
   "last_updated": "2026-12-05T20:00:34Z",
   "pulse": [
@@ -248,7 +353,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.834274,
+  "score": 0.51194,
   "first_seen": "2026-12-05T19:59:42Z",
   "last_updated": "2026-12-05T19:59:42Z",
   "pulse": [
@@ -280,7 +385,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.812849,
+  "score": 0.473502,
   "first_seen": "2026-12-05T19:05:39Z",
   "last_updated": "2026-12-05T19:05:39Z",
   "pulse": [
@@ -313,7 +418,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.799911,
+  "score": 0.461864,
   "first_seen": "2026-12-05T18:32:19Z",
   "last_updated": "2026-12-05T18:56:28Z",
   "pulse": [
@@ -347,7 +452,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.681537,
+  "score": 0.300436,
   "first_seen": "2026-12-04T14:19:44Z",
   "last_updated": "2026-12-05T08:28:35Z",
   "pulse": [
@@ -379,7 +484,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.67081,
+  "score": 0.295707,
   "first_seen": "2026-12-05T13:39:38Z",
   "last_updated": "2026-12-05T13:39:38Z",
   "pulse": [
@@ -411,7 +516,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.666112,
+  "score": 0.293636,
   "first_seen": "2026-12-05T13:34:46Z",
   "last_updated": "2026-12-05T13:34:46Z",
   "pulse": [
@@ -443,7 +548,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.383577,
+  "score": 0.169089,
   "first_seen": "2026-12-05T07:12:34Z",
   "last_updated": "2026-12-05T07:12:34Z",
   "pulse": [
@@ -475,7 +580,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.345416,
+  "score": 0.152267,
   "first_seen": "2026-12-05T06:00:00Z",
   "last_updated": "2026-12-05T06:00:00Z",
   "pulse": [
@@ -516,9 +621,43 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.30681,
+  "score": 0.135248,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T06:28:12Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "80d7e818f28879cf58e89b4eae737172a32a4053",
+  "article_ids": [
+   "80d7e818f28879cf58e89b4eae737172a32a4053",
+   "cde78867ff22d0c3a5b50bda6e54cad21b1aedf5",
+   "18636aec2e73ebede84b265557634386de00e7d6"
+  ],
+  "lead_article_id": "80d7e818f28879cf58e89b4eae737172a32a4053",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-joel-glazer-money-35005081",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
+  "headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
+  "rewritten": false,
+  "description": "Manchester United are struggling in the Premier League this season, but that hasn't stopped Joel Glazer from splashing serious cash away from Old Trafford",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.132494,
+  "first_seen": "2026-12-03T13:44:19Z",
+  "last_updated": "2026-12-06T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -552,7 +691,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.277728,
+  "score": 0.122428,
   "first_seen": "2026-11-30T18:28:53Z",
   "last_updated": "2026-12-04T20:00:05Z",
   "pulse": [
@@ -590,7 +729,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.265161,
+  "score": 0.116889,
   "first_seen": "2026-12-02T23:47:29Z",
   "last_updated": "2026-12-05T04:00:00Z",
   "pulse": [
@@ -622,7 +761,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.1412,
+  "score": 0.062244,
   "first_seen": "2026-12-04T19:40:31Z",
   "last_updated": "2026-12-04T19:40:31Z",
   "pulse": [
@@ -656,7 +795,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.136411,
+  "score": 0.060133,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T07:54:56Z",
   "pulse": [
@@ -690,7 +829,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.117085,
+  "score": 0.051614,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-05T10:26:34Z",
   "pulse": [
@@ -722,7 +861,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.115494,
+  "score": 0.050912,
   "first_seen": "2026-12-04T17:21:21Z",
   "last_updated": "2026-12-04T17:21:21Z",
   "pulse": [
@@ -754,80 +893,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.080432,
+  "score": 0.035456,
   "first_seen": "2026-12-04T13:10:48Z",
   "last_updated": "2026-12-04T13:10:48Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "80d7e818f28879cf58e89b4eae737172a32a4053",
-  "article_ids": [
-   "80d7e818f28879cf58e89b4eae737172a32a4053",
-   "cde78867ff22d0c3a5b50bda6e54cad21b1aedf5"
-  ],
-  "lead_article_id": "80d7e818f28879cf58e89b4eae737172a32a4053",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-joel-glazer-money-35005081",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
-  "headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
-  "rewritten": false,
-  "description": "Manchester United are struggling in the Premier League this season, but that hasn't stopped Joel Glazer from splashing serious cash away from Old Trafford",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.045153,
-  "first_seen": "2026-12-03T13:44:19Z",
-  "last_updated": "2026-12-04T14:54:19Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03",
-  "article_ids": [
-   "6eef68782236c5aba383a9bce98f8b127c5d6791",
-   "d049a188d7f609598aa2a6ca95d2596d1e5e2ce6",
-   "a88a3704cd816036d5dcfc3106d6e697adf48087",
-   "431230357fe3ed49f13baac260e2d33585917cfa",
-   "0bbe28e801abe634ba18325b14d6b444e75a7ec2",
-   "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03"
-  ],
-  "lead_article_id": "6eef68782236c5aba383a9bce98f8b127c5d6791",
-  "url": "https://strettynews.com/2026/12/02/wilcox-exits-as-united-director-of-football-leaving-pochettino-without-a-recruitment-chief",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Wilcox exits as United director of football, leaving Pochettino without a recruitment chief",
-  "headline": "Wilcox exits as United director of football, leaving Pochettino without a recruitment chief",
-  "rewritten": false,
-  "description": "Manchester United, second from bottom of the league, have parted company with director of football Jason Wilcox by mutual agreement.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.033098,
-  "first_seen": "2026-12-01T12:21:35Z",
-  "last_updated": "2026-12-04T08:25:07Z",
   "pulse": [
    0,
    0,
@@ -857,9 +925,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025728,
+  "score": 0.011342,
   "first_seen": "2026-12-04T00:01:29Z",
   "last_updated": "2026-12-04T00:01:29Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03",
+  "article_ids": [
+   "a88a3704cd816036d5dcfc3106d6e697adf48087",
+   "431230357fe3ed49f13baac260e2d33585917cfa",
+   "0bbe28e801abe634ba18325b14d6b444e75a7ec2",
+   "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03"
+  ],
+  "lead_article_id": "a88a3704cd816036d5dcfc3106d6e697adf48087",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-responds-jason-wilcox-35001781",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino responds to Jason Wilcox leaving Manchester United - 'Crazy'",
+  "headline": "Mauricio Pochettino responds to Jason Wilcox leaving Manchester United - 'Crazy'",
+  "rewritten": false,
+  "description": "Man Utd are in turmoil and the drama off the pitch continued with the axing of director of football Jason Wilcox on Tuesday.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.009008,
+  "first_seen": "2026-12-01T12:21:35Z",
+  "last_updated": "2026-12-04T08:25:07Z",
   "pulse": [
    0,
    0,
@@ -891,7 +994,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020377,
+  "score": 0.008983,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-04T05:00:00Z",
   "pulse": [
@@ -929,7 +1032,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.016304,
+  "score": 0.007187,
   "first_seen": "2026-12-02T22:18:21Z",
   "last_updated": "2026-12-03T07:15:26Z",
   "pulse": [
@@ -961,7 +1064,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013853,
+  "score": 0.006107,
   "first_seen": "2026-12-03T16:52:46Z",
   "last_updated": "2026-12-03T16:52:46Z",
   "pulse": [
@@ -994,7 +1097,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011816,
+  "score": 0.005209,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-03T18:07:18Z",
   "pulse": [
@@ -1027,7 +1130,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011626,
+  "score": 0.005125,
   "first_seen": "2026-12-03T10:34:08Z",
   "last_updated": "2026-12-03T17:00:00Z",
   "pulse": [
@@ -1059,7 +1162,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007719,
+  "score": 0.003403,
   "first_seen": "2026-12-03T10:07:49Z",
   "last_updated": "2026-12-03T10:07:49Z",
   "pulse": [
@@ -1092,7 +1195,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007101,
+  "score": 0.00313,
   "first_seen": "2026-12-03T06:30:00Z",
   "last_updated": "2026-12-03T10:29:59Z",
   "pulse": [
@@ -1109,23 +1212,24 @@
  {
   "id": "c8e0b3e76960bcb4a1225175b68c706bc6808aac",
   "article_ids": [
+   "d049a188d7f609598aa2a6ca95d2596d1e5e2ce6",
    "c8e0b3e76960bcb4a1225175b68c706bc6808aac"
   ],
-  "lead_article_id": "c8e0b3e76960bcb4a1225175b68c706bc6808aac",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/luke-shaw-questions-manchester-united-35000491",
+  "lead_article_id": "d049a188d7f609598aa2a6ca95d2596d1e5e2ce6",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/luke-shaw-reveals-impact-jason-35001812",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Luke Shaw questions Manchester United teammates after dreadful defeat to Newcastle",
-  "headline": "Luke Shaw questions Manchester United teammates after dreadful defeat to Newcastle",
+  "original_headline": "Luke Shaw reveals impact Jason Wilcox sacking had on Man United squad",
+  "headline": "Luke Shaw reveals impact Jason Wilcox sacking had on Man United squad",
   "rewritten": false,
-  "description": "Luke Shaw spoke after Man Utd's defeat to Newcastle in the Premier League on Wednesday night.",
+  "description": "Jason Wilcox was sacked as Manchester United's director of football ahead of the Newcastle defeat",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002947,
-  "first_seen": "2026-12-02T23:00:54Z",
+  "score": 0.001294,
+  "first_seen": "2026-12-01T12:21:35Z",
   "last_updated": "2026-12-02T23:00:54Z",
   "pulse": [
    0,
@@ -1156,41 +1260,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001286,
+  "score": 0.000567,
   "first_seen": "2026-12-02T13:26:56Z",
   "last_updated": "2026-12-02T13:26:56Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d40ff8440fd2edbcd7b4e8ac68a7a78723828487",
-  "article_ids": [
-   "d40ff8440fd2edbcd7b4e8ac68a7a78723828487"
-  ],
-  "lead_article_id": "d40ff8440fd2edbcd7b4e8ac68a7a78723828487",
-  "url": "https://www.theguardian.com/football/2026/dec/02/toxic-and-ludicrous-dire-form-is-feeding-manchester-united-fans-sense-of-doom",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
-  "headline": "‘Toxic’ and ‘ludicrous’: dire form is feeding Manchester United fans’ sense of doom",
-  "rewritten": false,
-  "description": "Fury is growing in the stands at Old Trafford with two successive 4-0 defeats fuelling talk of relegation Twelve Premier League games in, Manchester United are in the miserable position of 19th, on to their second head…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000803,
-  "first_seen": "2026-12-02T08:00:26Z",
-  "last_updated": "2026-12-02T08:00:26Z",
   "pulse": [
    0,
    0,
