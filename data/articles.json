@@ -1,5 +1,96 @@
 [
  {
+  "id": "23f24cec505cae4e94a80410ce247b9516f6c3d6",
+  "url": "https://thepeoplesperson.com/2026/12/06/kobbie-mainoo-illness-explains-man-united-coventry-absence-324480",
+  "title": "Pochettino dealt blow as Man United source unveils reason for Kobbie Mainoo’s Coventry absence",
+  "summary": "Kobbie Mainoo missed Manchester United's win over Coventry through illness as Andrey Santos impressed in midfield.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-06T18:28:37Z",
+  "fetched": "2026-12-06T20:22:10.911079Z"
+ },
+ {
+  "id": "dc39c6ae7ffb8bd6d14520986629b9d6b439f8be",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-man-united-protest-35019042",
+  "title": "Unseen Mauricio Pochettino moment with protester shows exactly why he's right Man United manager",
+  "summary": "Mauricio Pochettino did not shy away on Saturday when his Manchester United team were impacted by fan protests and one moment sums him up",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-06T16:55:49Z",
+  "fetched": "2026-12-06T20:22:10.911079Z"
+ },
+ {
+  "id": "7d979cf51fa1f151a6f33afabeac885ea0b5ff57",
+  "url": "https://thepeoplesperson.com/2026/12/06/mauricio-pochettino-wants-man-united-to-sign-santiago-beltran-324477",
+  "title": "Mauricio Pochettino wants Man United to sign £12m Argentine ace to address key squad issue",
+  "summary": "Manchester United are reportedly considering River Plate goalkeeper Santiago Beltran to provide competition for Senne Lammens.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-06T16:00:08Z",
+  "fetched": "2026-12-06T20:22:10.911079Z"
+ },
+ {
+  "id": "21b72689dd9e08d05e97a896c659f3acae2d2705",
+  "url": "https://thepeoplesperson.com/2026/12/06/bruno-fernandes-reaches-75-goals-75-assists-for-man-united-324474",
+  "title": "Bruno Fernandes: Man United skipper joins elite Premier League group after Saturday masterclass",
+  "summary": "Bruno Fernandes reached 75 Premier League goals and 75 assists as Manchester United beat Coventry City 3-1, matching a Wayne Rooney feat.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-06T14:55:59Z",
+  "fetched": "2026-12-06T20:22:10.911079Z"
+ },
+ {
+  "id": "4555d0d42be7b36e94521df7b3a68c13ec516d56",
+  "url": "https://thepeoplesperson.com/2026/12/06/ac-milan-plan-david-raum-free-transfer-as-man-united-hesitate-324471",
+  "title": "David Raum: INEOS must finally act after worrying transfer update from Italy - report",
+  "summary": "Manchester United are urged to pursue David Raum as his RB Leipzig contract nears expiry, with AC Milan also interested.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-06T13:00:41Z",
+  "fetched": "2026-12-06T20:22:10.911079Z"
+ },
+ {
+  "id": "05136c8bf668059f995683ce2a8355b545d2ef3b",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/government-minister-says-manchester-united-35017882",
+  "title": "Government minister says Manchester United protest 'not something we want to see'",
+  "summary": "Stalybridge and Hyde MP Joanthan Reynolds said he understood fans' frustrations but condemned the protest",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-06T12:38:52Z",
+  "fetched": "2026-12-06T20:22:10.911079Z"
+ },
+ {
+  "id": "0a08cc31a767eac71dfdf049e50fc878a37b9460",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno",
+  "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+  "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+  "source_id": "bbc-sport",
+  "source_name": "BBC Sport",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-06T11:59:19Z",
+  "fetched": "2026-12-06T20:22:10.911079Z"
+ },
+ {
   "id": "4f24ff0921194536355df73f7ee15500224daa2e",
   "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
   "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
@@ -2129,19 +2220,6 @@
   "kind": "news",
   "topics": [],
   "published": "2026-12-02T22:18:21Z",
-  "fetched": "2026-12-03T22:49:58.031791Z"
- },
- {
-  "id": "929e18d40246e947b264fdf3c1283c709f01084e",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po",
-  "title": "Premier League panel backs Yoro red card",
-  "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
-  "source_id": "bbc-sport",
-  "source_name": "BBC Sport",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-02T13:26:56Z",
   "fetched": "2026-12-03T22:49:58.031791Z"
  }
 ]

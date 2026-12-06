@@ -11,7 +11,8 @@
    "23c1b9ef9ffe18ea0182b714a7451fae5b5f7a50",
    "20d71073fe3f30f893bb49a73b8d38095e49738b",
    "915aa00a3fc3180936acb0e0889ddf7ba01adf40",
-   "4f24ff0921194536355df73f7ee15500224daa2e"
+   "4f24ff0921194536355df73f7ee15500224daa2e",
+   "0a08cc31a767eac71dfdf049e50fc878a37b9460"
   ],
   "lead_article_id": "9731940fa12a72481d246026eb3b4b07f14c3780",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-protest-fernandes-35015808",
@@ -29,15 +30,47 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 2.775545,
+  "score": 2.162147,
   "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-06T10:51:43Z",
+  "last_updated": "2026-12-06T11:59:19Z",
   "pulse": [
    0,
    0,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "05136c8bf668059f995683ce2a8355b545d2ef3b",
+  "article_ids": [
+   "05136c8bf668059f995683ce2a8355b545d2ef3b"
+  ],
+  "lead_article_id": "05136c8bf668059f995683ce2a8355b545d2ef3b",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/government-minister-says-manchester-united-35017882",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Government minister says Manchester United protest 'not something we want to see'",
+  "headline": "Government minister says Manchester United protest 'not something we want to see'",
+  "rewritten": false,
+  "description": "Stalybridge and Hyde MP Joanthan Reynolds said he understood fans' frustrations but condemned the protest",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.800094,
+  "first_seen": "2026-12-06T12:38:52Z",
+  "last_updated": "2026-12-06T12:38:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -77,9 +110,114 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.605417,
+  "score": 0.758924,
   "first_seen": "2026-12-05T11:24:05Z",
   "last_updated": "2026-12-05T22:58:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a19266c257ff19106ed91cfb9c36ed38b9378d30",
+  "article_ids": [
+   "a19266c257ff19106ed91cfb9c36ed38b9378d30"
+  ],
+  "lead_article_id": "a19266c257ff19106ed91cfb9c36ed38b9378d30",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-man-united-fan-protest-35017339",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What the Glazers want to walk away from Man United after fan protests",
+  "headline": "What the Glazers want to walk away from Man United after fan protests",
+  "rewritten": false,
+  "description": "The Glazer family have owned Manchester United for more than two decades - but many fans are desperate for the Americans to sell the club",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.755424,
+  "first_seen": "2026-12-06T10:39:31Z",
+  "last_updated": "2026-12-06T10:39:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100",
+  "article_ids": [
+   "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100"
+  ],
+  "lead_article_id": "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100",
+  "url": "https://www.bbc.co.uk/news/articles/cm98xjx408l6o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Cantona moved to tears by Ferguson's words in new film",
+  "headline": "Cantona moved to tears by Ferguson's words in new film",
+  "rewritten": false,
+  "description": "Cantona was speaking ahead of the premiere of his new film",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.657298,
+  "first_seen": "2026-12-06T07:31:37Z",
+  "last_updated": "2026-12-06T07:31:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "62a5ac66ff59837a367bec1db6e497e40671d305",
+  "article_ids": [
+   "62a5ac66ff59837a367bec1db6e497e40671d305",
+   "3433f0fd15f868fd087fc3c5ad8afe504f0d3bae",
+   "c170be84d1f12b5e095333bbec6513d4c163611c",
+   "764b2a136160a236f518aed76a599a53af87958d",
+   "f876e9ed6fc126ed72891027d3b8748e623876c1",
+   "e01f849f9c56eb3b6dde4283c96605b223e24ed8",
+   "8d861b3a60adb984821b94c63ae8a38a5c689c55",
+   "406bfb0706ee4b7118b258d74de7f9e60f29d6d6"
+  ],
+  "lead_article_id": "62a5ac66ff59837a367bec1db6e497e40671d305",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-appears-confirm-gary-35006234",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
+  "headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
+  "rewritten": false,
+  "description": "Mauricio Pochettino's Manchester United selection decisions have left Gary Neville scratching his head",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.654926,
+  "first_seen": "2026-11-30T15:00:02Z",
+  "last_updated": "2026-12-06T06:30:00Z",
   "pulse": [
    0,
    0,
@@ -117,117 +255,9 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.266257,
+  "score": 0.598594,
   "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-05T19:27:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a19266c257ff19106ed91cfb9c36ed38b9378d30",
-  "article_ids": [
-   "a19266c257ff19106ed91cfb9c36ed38b9378d30"
-  ],
-  "lead_article_id": "a19266c257ff19106ed91cfb9c36ed38b9378d30",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-man-united-fan-protest-35017339",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What the Glazers want to walk away from Man United after fan protests",
-  "headline": "What the Glazers want to walk away from Man United after fan protests",
-  "rewritten": false,
-  "description": "The Glazer family have owned Manchester United for more than two decades - but many fans are desperate for the Americans to sell the club",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.969737,
-  "first_seen": "2026-12-06T10:39:31Z",
-  "last_updated": "2026-12-06T10:39:31Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
-  "article_ids": [
-   "62a5ac66ff59837a367bec1db6e497e40671d305",
-   "3433f0fd15f868fd087fc3c5ad8afe504f0d3bae",
-   "c170be84d1f12b5e095333bbec6513d4c163611c",
-   "764b2a136160a236f518aed76a599a53af87958d",
-   "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
-   "f876e9ed6fc126ed72891027d3b8748e623876c1",
-   "cc8806992ad46243ad0e96cc4131d25d397844eb",
-   "e01f849f9c56eb3b6dde4283c96605b223e24ed8",
-   "8d861b3a60adb984821b94c63ae8a38a5c689c55",
-   "a778699294be284c5b9896323deca23cb399ee63",
-   "406bfb0706ee4b7118b258d74de7f9e60f29d6d6"
-  ],
-  "lead_article_id": "62a5ac66ff59837a367bec1db6e497e40671d305",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-appears-confirm-gary-35006234",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
-  "headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
-  "rewritten": false,
-  "description": "Mauricio Pochettino's Manchester United selection decisions have left Gary Neville scratching his head",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.936625,
-  "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-06T06:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100",
-  "article_ids": [
-   "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100"
-  ],
-  "lead_article_id": "f430e2e3df8c5eaf7b2f88a194ecae5b433fa100",
-  "url": "https://www.bbc.co.uk/news/articles/cm98xjx408l6o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Cantona moved to tears by Ferguson's words in new film",
-  "headline": "Cantona moved to tears by Ferguson's words in new film",
-  "rewritten": false,
-  "description": "Cantona was speaking ahead of the premiere of his new film",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.885878,
-  "first_seen": "2026-12-06T07:31:37Z",
-  "last_updated": "2026-12-06T07:31:37Z",
   "pulse": [
    0,
    0,
@@ -257,9 +287,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.84766,
+  "score": 0.575844,
   "first_seen": "2026-12-06T06:00:00Z",
   "last_updated": "2026-12-06T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+  "article_ids": [
+   "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+   "cc8806992ad46243ad0e96cc4131d25d397844eb",
+   "a778699294be284c5b9896323deca23cb399ee63",
+   "dc39c6ae7ffb8bd6d14520986629b9d6b439f8be"
+  ],
+  "lead_article_id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+  "headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+  "rewritten": false,
+  "description": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.330163,
+  "first_seen": "2026-11-30T15:00:02Z",
+  "last_updated": "2026-12-06T16:55:49Z",
   "pulse": [
    0,
    0,
@@ -289,7 +354,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.596747,
+  "score": 0.282099,
   "first_seen": "2026-12-05T21:45:51Z",
   "last_updated": "2026-12-05T21:45:51Z",
   "pulse": [
@@ -321,7 +386,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.512581,
+  "score": 0.242311,
   "first_seen": "2026-12-05T20:00:34Z",
   "last_updated": "2026-12-05T20:00:34Z",
   "pulse": [
@@ -353,7 +418,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.51194,
+  "score": 0.242008,
   "first_seen": "2026-12-05T19:59:42Z",
   "last_updated": "2026-12-05T19:59:42Z",
   "pulse": [
@@ -385,7 +450,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.473502,
+  "score": 0.223837,
   "first_seen": "2026-12-05T19:05:39Z",
   "last_updated": "2026-12-05T19:05:39Z",
   "pulse": [
@@ -418,7 +483,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.461864,
+  "score": 0.218336,
   "first_seen": "2026-12-05T18:32:19Z",
   "last_updated": "2026-12-05T18:56:28Z",
   "pulse": [
@@ -452,7 +517,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.300436,
+  "score": 0.142024,
   "first_seen": "2026-12-04T14:19:44Z",
   "last_updated": "2026-12-05T08:28:35Z",
   "pulse": [
@@ -484,7 +549,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.295707,
+  "score": 0.139789,
   "first_seen": "2026-12-05T13:39:38Z",
   "last_updated": "2026-12-05T13:39:38Z",
   "pulse": [
@@ -516,9 +581,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.293636,
+  "score": 0.13881,
   "first_seen": "2026-12-05T13:34:46Z",
   "last_updated": "2026-12-05T13:34:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "80d7e818f28879cf58e89b4eae737172a32a4053",
+  "article_ids": [
+   "80d7e818f28879cf58e89b4eae737172a32a4053",
+   "cde78867ff22d0c3a5b50bda6e54cad21b1aedf5",
+   "18636aec2e73ebede84b265557634386de00e7d6"
+  ],
+  "lead_article_id": "80d7e818f28879cf58e89b4eae737172a32a4053",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-joel-glazer-money-35005081",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
+  "headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
+  "rewritten": false,
+  "description": "Manchester United are struggling in the Premier League this season, but that hasn't stopped Joel Glazer from splashing serious cash away from Old Trafford",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.084956,
+  "first_seen": "2026-12-03T13:44:19Z",
+  "last_updated": "2026-12-06T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -548,7 +647,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.169089,
+  "score": 0.079933,
   "first_seen": "2026-12-05T07:12:34Z",
   "last_updated": "2026-12-05T07:12:34Z",
   "pulse": [
@@ -580,7 +679,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.152267,
+  "score": 0.071981,
   "first_seen": "2026-12-05T06:00:00Z",
   "last_updated": "2026-12-05T06:00:00Z",
   "pulse": [
@@ -621,43 +720,9 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.135248,
+  "score": 0.063936,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T06:28:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "80d7e818f28879cf58e89b4eae737172a32a4053",
-  "article_ids": [
-   "80d7e818f28879cf58e89b4eae737172a32a4053",
-   "cde78867ff22d0c3a5b50bda6e54cad21b1aedf5",
-   "18636aec2e73ebede84b265557634386de00e7d6"
-  ],
-  "lead_article_id": "80d7e818f28879cf58e89b4eae737172a32a4053",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-joel-glazer-money-35005081",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
-  "headline": "Man United co-owner Joel Glazer makes stunning £52m personal purchase",
-  "rewritten": false,
-  "description": "Manchester United are struggling in the Premier League this season, but that hasn't stopped Joel Glazer from splashing serious cash away from Old Trafford",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.132494,
-  "first_seen": "2026-12-03T13:44:19Z",
-  "last_updated": "2026-12-06T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -691,7 +756,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.122428,
+  "score": 0.057875,
   "first_seen": "2026-11-30T18:28:53Z",
   "last_updated": "2026-12-04T20:00:05Z",
   "pulse": [
@@ -729,7 +794,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.116889,
+  "score": 0.055256,
   "first_seen": "2026-12-02T23:47:29Z",
   "last_updated": "2026-12-05T04:00:00Z",
   "pulse": [
@@ -761,7 +826,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.062244,
+  "score": 0.029424,
   "first_seen": "2026-12-04T19:40:31Z",
   "last_updated": "2026-12-04T19:40:31Z",
   "pulse": [
@@ -795,7 +860,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.060133,
+  "score": 0.028427,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T07:54:56Z",
   "pulse": [
@@ -829,7 +894,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.051614,
+  "score": 0.024399,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-05T10:26:34Z",
   "pulse": [
@@ -861,7 +926,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.050912,
+  "score": 0.024068,
   "first_seen": "2026-12-04T17:21:21Z",
   "last_updated": "2026-12-04T17:21:21Z",
   "pulse": [
@@ -893,7 +958,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.035456,
+  "score": 0.016761,
   "first_seen": "2026-12-04T13:10:48Z",
   "last_updated": "2026-12-04T13:10:48Z",
   "pulse": [
@@ -925,7 +990,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011342,
+  "score": 0.005361,
   "first_seen": "2026-12-04T00:01:29Z",
   "last_updated": "2026-12-04T00:01:29Z",
   "pulse": [
@@ -960,7 +1025,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009008,
+  "score": 0.004259,
   "first_seen": "2026-12-01T12:21:35Z",
   "last_updated": "2026-12-04T08:25:07Z",
   "pulse": [
@@ -994,7 +1059,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008983,
+  "score": 0.004246,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-04T05:00:00Z",
   "pulse": [
@@ -1032,7 +1097,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.007187,
+  "score": 0.003398,
   "first_seen": "2026-12-02T22:18:21Z",
   "last_updated": "2026-12-03T07:15:26Z",
   "pulse": [
@@ -1064,7 +1129,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006107,
+  "score": 0.002887,
   "first_seen": "2026-12-03T16:52:46Z",
   "last_updated": "2026-12-03T16:52:46Z",
   "pulse": [
@@ -1097,7 +1162,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005209,
+  "score": 0.002462,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-03T18:07:18Z",
   "pulse": [
@@ -1130,7 +1195,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005125,
+  "score": 0.002423,
   "first_seen": "2026-12-03T10:34:08Z",
   "last_updated": "2026-12-03T17:00:00Z",
   "pulse": [
@@ -1162,7 +1227,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003403,
+  "score": 0.001609,
   "first_seen": "2026-12-03T10:07:49Z",
   "last_updated": "2026-12-03T10:07:49Z",
   "pulse": [
@@ -1195,7 +1260,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00313,
+  "score": 0.00148,
   "first_seen": "2026-12-03T06:30:00Z",
   "last_updated": "2026-12-03T10:29:59Z",
   "pulse": [
@@ -1228,41 +1293,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001294,
+  "score": 0.000612,
   "first_seen": "2026-12-01T12:21:35Z",
   "last_updated": "2026-12-02T23:00:54Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "929e18d40246e947b264fdf3c1283c709f01084e",
-  "article_ids": [
-   "929e18d40246e947b264fdf3c1283c709f01084e"
-  ],
-  "lead_article_id": "929e18d40246e947b264fdf3c1283c709f01084e",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Premier League panel backs Yoro red card",
-  "headline": "Premier League panel backs Yoro red card",
-  "rewritten": false,
-  "description": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000567,
-  "first_seen": "2026-12-02T13:26:56Z",
-  "last_updated": "2026-12-02T13:26:56Z",
   "pulse": [
    0,
    0,
