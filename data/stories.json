@@ -15,7 +15,8 @@
    "9dc44b1702b49374242914c77ca701e512082d05",
    "07e898a61fba2c64f8c484ba544ac2f8ea3a8599",
    "3e99148b7253f5d66c78f009e3d89d8a6af847e5",
-   "ba97fa0df41bd6a09bb6cdc486826daeb508579f"
+   "ba97fa0df41bd6a09bb6cdc486826daeb508579f",
+   "e2f09a0193a5829ea51a419368e5b18b7ce89400"
   ],
   "lead_article_id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-reveal-new-35010686",
@@ -32,17 +33,17 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.612833,
+  "score": 2.202354,
   "first_seen": "2026-12-05T11:24:05Z",
-  "last_updated": "2026-12-05T19:56:12Z",
+  "last_updated": "2026-12-05T22:58:35Z",
   "pulse": [
    0,
    0,
-   1,
-   1,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -55,7 +56,10 @@
    "18e5b5a3124c74accc52e573baa725484ff39503",
    "edaeb31812584751b4db00817a14f8a6a78a2227",
    "22e8e2dd5fdcbd2dccd80b874409a4ba2901eddc",
-   "1dc06d8c42ff24a2d3917a89b56cbf714a3e351e"
+   "1dc06d8c42ff24a2d3917a89b56cbf714a3e351e",
+   "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
+   "ef6f679a38a21aea526131d71be8d501f3a2a0ae",
+   "b211d048c9eaf6583f562febf002088f22afff75"
   ],
   "lead_article_id": "23d41f9165ca9f960e59a84bd27f500d10c101d7",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35008689",
@@ -72,15 +76,15 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.525016,
+  "score": 2.128333,
   "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-05T19:27:35Z",
+  "last_updated": "2026-12-05T23:55:17Z",
   "pulse": [
    0,
    0,
    0,
    0,
-   1,
+   0,
    0,
    0,
    0
@@ -90,9 +94,7 @@
   "id": "9731940fa12a72481d246026eb3b4b07f14c3780",
   "article_ids": [
    "9731940fa12a72481d246026eb3b4b07f14c3780",
-   "3fa2f65589e3b73942a23174ac351853622d32a1",
-   "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
-   "ef6f679a38a21aea526131d71be8d501f3a2a0ae"
+   "3fa2f65589e3b73942a23174ac351853622d32a1"
   ],
   "lead_article_id": "9731940fa12a72481d246026eb3b4b07f14c3780",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-protest-fernandes-35015808",
@@ -108,17 +110,17 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.838946,
+  "score": 1.550046,
   "first_seen": "2026-12-05T16:04:47Z",
-  "last_updated": "2026-12-05T19:58:06Z",
+  "last_updated": "2026-12-05T18:45:25Z",
   "pulse": [
    0,
-   1,
    0,
    0,
    0,
-   1,
-   1,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -130,7 +132,6 @@
    "c170be84d1f12b5e095333bbec6513d4c163611c",
    "764b2a136160a236f518aed76a599a53af87958d",
    "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
-   "1660723e5bd6f6ff99f1cfcdafeed0dd82d4c8d5",
    "f876e9ed6fc126ed72891027d3b8748e623876c1",
    "cc8806992ad46243ad0e96cc4131d25d397844eb",
    "e01f849f9c56eb3b6dde4283c96605b223e24ed8",
@@ -151,43 +152,41 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.460055,
+  "score": 1.230679,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T20:15:35Z",
   "pulse": [
    0,
    0,
-   1,
    0,
    0,
    0,
    0,
-   1
+   0,
+   0
   ]
  },
  {
-  "id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
+  "id": "28ce4bb964b3bb6b7f8cab04215654873e0611fa",
   "article_ids": [
-   "4a605bf65037f86168505128efbbc26fe0d4dd1b",
-   "d2c4b85bb8d7f1a1378f2604230e1e4213b2eefd"
+   "28ce4bb964b3bb6b7f8cab04215654873e0611fa"
   ],
-  "lead_article_id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-benjamin-35008314",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
-  "headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
+  "lead_article_id": "28ce4bb964b3bb6b7f8cab04215654873e0611fa",
+  "url": "https://www.bbc.co.uk/sport/football/videos/crz6qeepn540o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'There was hunger, there was grit', hails Man Utd fan",
+  "headline": "'There was hunger, there was grit', hails Man Utd fan",
   "rewritten": false,
-  "description": "Benjamin Sesko will be out to the New Year for Man Utd but Mauricio Pochettino has already been in his ear at Carrington.",
+  "description": "Man Utd fan Beth Tucker was delighted with her side's 3-1 win over Coventry City.",
   "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
+   "BBC Sport"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.129848,
-  "first_seen": "2026-12-04T14:19:44Z",
-  "last_updated": "2026-12-05T08:28:35Z",
+  "score": 0.87801,
+  "first_seen": "2026-12-05T21:45:51Z",
+  "last_updated": "2026-12-05T21:45:51Z",
   "pulse": [
    0,
    0,
@@ -217,7 +216,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.990181,
+  "score": 0.834623,
   "first_seen": "2026-12-05T20:00:34Z",
   "last_updated": "2026-12-05T20:00:34Z",
   "pulse": [
@@ -227,7 +226,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0
   ]
  },
@@ -249,7 +248,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.989768,
+  "score": 0.834274,
   "first_seen": "2026-12-05T19:59:42Z",
   "last_updated": "2026-12-05T19:59:42Z",
   "pulse": [
@@ -259,7 +258,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0
   ]
  },
@@ -281,13 +280,13 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.964349,
+  "score": 0.812849,
   "first_seen": "2026-12-05T19:05:39Z",
   "last_updated": "2026-12-05T19:05:39Z",
   "pulse": [
    0,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -314,13 +313,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.949,
+  "score": 0.799911,
   "first_seen": "2026-12-05T18:32:19Z",
   "last_updated": "2026-12-05T18:56:28Z",
   "pulse": [
-   1,
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
+  "article_ids": [
+   "4a605bf65037f86168505128efbbc26fe0d4dd1b",
+   "d2c4b85bb8d7f1a1378f2604230e1e4213b2eefd"
+  ],
+  "lead_article_id": "4a605bf65037f86168505128efbbc26fe0d4dd1b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-told-benjamin-35008314",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
+  "headline": "What Mauricio Pochettino told Benjamin Sesko during Manchester United striker's rehab",
+  "rewritten": false,
+  "description": "Benjamin Sesko will be out to the New Year for Man Utd but Mauricio Pochettino has already been in his ear at Carrington.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.681537,
+  "first_seen": "2026-12-04T14:19:44Z",
+  "last_updated": "2026-12-05T08:28:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -346,7 +379,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.824292,
+  "score": 0.67081,
   "first_seen": "2026-12-05T13:39:38Z",
   "last_updated": "2026-12-05T13:39:38Z",
   "pulse": [
@@ -378,7 +411,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.822363,
+  "score": 0.666112,
   "first_seen": "2026-12-05T13:34:46Z",
   "last_updated": "2026-12-05T13:34:46Z",
   "pulse": [
@@ -410,7 +443,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.64051,
+  "score": 0.383577,
   "first_seen": "2026-12-05T07:12:34Z",
   "last_updated": "2026-12-05T07:12:34Z",
   "pulse": [
@@ -442,7 +475,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.576787,
+  "score": 0.345416,
   "first_seen": "2026-12-05T06:00:00Z",
   "last_updated": "2026-12-05T06:00:00Z",
   "pulse": [
@@ -463,9 +496,7 @@
    "84b9b0cc376b57ebaabc0e7f095eacade0df6aa6",
    "cfa0d956fbbdd9b0c035fea82a6edde3c5633690",
    "8d904401b2784f926173865ff2f67c28b7d46b3c",
-   "4bf6d1f967bd29bef246916ece934aabf8a889ab",
    "0b9f04cb7aa9e266c2bf2fbd0d6e6289199dafef",
-   "674e9a371f4b258ef29029140c455ec149496b55",
    "74c1ed002c9ab5d9712fee1c3cc1a43ece3ccc4a",
    "45f8f52a0df3f164dfb02e919681913ae40f4bad",
    "f384992b87d91c2baf47b217afe90bc6d2611c6c"
@@ -485,7 +516,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.512322,
+  "score": 0.30681,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T06:28:12Z",
   "pulse": [
@@ -521,7 +552,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.46376,
+  "score": 0.277728,
   "first_seen": "2026-11-30T18:28:53Z",
   "last_updated": "2026-12-04T20:00:05Z",
   "pulse": [
@@ -559,7 +590,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.442775,
+  "score": 0.265161,
   "first_seen": "2026-12-02T23:47:29Z",
   "last_updated": "2026-12-05T04:00:00Z",
   "pulse": [
@@ -591,7 +622,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.235781,
+  "score": 0.1412,
   "first_seen": "2026-12-04T19:40:31Z",
   "last_updated": "2026-12-04T19:40:31Z",
   "pulse": [
@@ -606,26 +637,28 @@
   ]
  },
  {
-  "id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
+  "id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
   "article_ids": [
-   "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b"
+   "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+   "674e9a371f4b258ef29029140c455ec149496b55",
+   "1660723e5bd6f6ff99f1cfcdafeed0dd82d4c8d5"
   ],
-  "lead_article_id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-injury-news-35012953",
+  "lead_article_id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-tells-mauricio-pochettino-35005170",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
-  "headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
+  "original_headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
+  "headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
   "rewritten": false,
-  "description": "Mauricio Pochettino and Frank Lampard will each be without some key players when they go head-to-head at Old Trafford on Saturday afternoon.",
+  "description": "Manchester United are on an 11-match winless run in the Premier League and sit 19th, with Mauricio Pochettino having lost his first three games since replacing Michael Carrick",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.192855,
-  "first_seen": "2026-12-04T17:21:21Z",
-  "last_updated": "2026-12-04T17:21:21Z",
+  "score": 0.136411,
+  "first_seen": "2026-11-30T15:00:02Z",
+  "last_updated": "2026-12-05T07:54:56Z",
   "pulse": [
    0,
    0,
@@ -657,9 +690,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.173262,
+  "score": 0.117085,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-05T10:26:34Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
+  "article_ids": [
+   "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b"
+  ],
+  "lead_article_id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-injury-news-35012953",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
+  "headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
+  "rewritten": false,
+  "description": "Mauricio Pochettino and Frank Lampard will each be without some key players when they go head-to-head at Old Trafford on Saturday afternoon.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.115494,
+  "first_seen": "2026-12-04T17:21:21Z",
+  "last_updated": "2026-12-04T17:21:21Z",
   "pulse": [
    0,
    0,
@@ -689,7 +754,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.134307,
+  "score": 0.080432,
   "first_seen": "2026-12-04T13:10:48Z",
   "last_updated": "2026-12-04T13:10:48Z",
   "pulse": [
@@ -722,7 +787,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.075397,
+  "score": 0.045153,
   "first_seen": "2026-12-03T13:44:19Z",
   "last_updated": "2026-12-04T14:54:19Z",
   "pulse": [
@@ -760,7 +825,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.055268,
+  "score": 0.033098,
   "first_seen": "2026-12-01T12:21:35Z",
   "last_updated": "2026-12-04T08:25:07Z",
   "pulse": [
@@ -792,7 +857,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042962,
+  "score": 0.025728,
   "first_seen": "2026-12-04T00:01:29Z",
   "last_updated": "2026-12-04T00:01:29Z",
   "pulse": [
@@ -826,7 +891,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034026,
+  "score": 0.020377,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-04T05:00:00Z",
   "pulse": [
@@ -864,7 +929,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.027225,
+  "score": 0.016304,
   "first_seen": "2026-12-02T22:18:21Z",
   "last_updated": "2026-12-03T07:15:26Z",
   "pulse": [
@@ -896,7 +961,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.023132,
+  "score": 0.013853,
   "first_seen": "2026-12-03T16:52:46Z",
   "last_updated": "2026-12-03T16:52:46Z",
   "pulse": [
@@ -929,7 +994,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019731,
+  "score": 0.011816,
   "first_seen": "2026-12-03T06:00:00Z",
   "last_updated": "2026-12-03T18:07:18Z",
   "pulse": [
@@ -962,7 +1027,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019413,
+  "score": 0.011626,
   "first_seen": "2026-12-03T10:34:08Z",
   "last_updated": "2026-12-03T17:00:00Z",
   "pulse": [
@@ -994,7 +1059,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01289,
+  "score": 0.007719,
   "first_seen": "2026-12-03T10:07:49Z",
   "last_updated": "2026-12-03T10:07:49Z",
   "pulse": [
@@ -1027,7 +1092,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011857,
+  "score": 0.007101,
   "first_seen": "2026-12-03T06:30:00Z",
   "last_updated": "2026-12-03T10:29:59Z",
   "pulse": [
@@ -1059,7 +1124,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00492,
+  "score": 0.002947,
   "first_seen": "2026-12-02T23:00:54Z",
   "last_updated": "2026-12-02T23:00:54Z",
   "pulse": [
@@ -1091,7 +1156,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002148,
+  "score": 0.001286,
   "first_seen": "2026-12-02T13:26:56Z",
   "last_updated": "2026-12-02T13:26:56Z",
   "pulse": [
@@ -1123,41 +1188,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001341,
+  "score": 0.000803,
   "first_seen": "2026-12-02T08:00:26Z",
   "last_updated": "2026-12-02T08:00:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2a0decb0a29608e14a5888578ae985b0dba0f301",
-  "article_ids": [
-   "2a0decb0a29608e14a5888578ae985b0dba0f301"
-  ],
-  "lead_article_id": "2a0decb0a29608e14a5888578ae985b0dba0f301",
-  "url": "https://www.bbc.co.uk/sport/videos/ckdd15e4dd8lo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'People are angry with him and rightly so!'",
-  "headline": "'People are angry with him and rightly so!'",
-  "rewritten": false,
-  "description": "Jay Mottershead gives his verdict on Wilcox's dismissal from Man United",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000514,
-  "first_seen": "2026-12-01T20:57:00Z",
-  "last_updated": "2026-12-01T20:57:00Z",
   "pulse": [
    0,
    0,
