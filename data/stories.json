@@ -1,9 +1,7 @@
 [
  {
-  "id": "9731940fa12a72481d246026eb3b4b07f14c3780",
+  "id": "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
   "article_ids": [
-   "9731940fa12a72481d246026eb3b4b07f14c3780",
-   "3fa2f65589e3b73942a23174ac351853622d32a1",
    "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
    "ef6f679a38a21aea526131d71be8d501f3a2a0ae",
    "b211d048c9eaf6583f562febf002088f22afff75",
@@ -12,16 +10,17 @@
    "20d71073fe3f30f893bb49a73b8d38095e49738b",
    "915aa00a3fc3180936acb0e0889ddf7ba01adf40",
    "4f24ff0921194536355df73f7ee15500224daa2e",
-   "0a08cc31a767eac71dfdf049e50fc878a37b9460"
+   "0a08cc31a767eac71dfdf049e50fc878a37b9460",
+   "493c286cea11783ca08a3709adb13657184a10dc"
   ],
-  "lead_article_id": "9731940fa12a72481d246026eb3b4b07f14c3780",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-protest-fernandes-35015808",
+  "lead_article_id": "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/frank-lampard-speaks-out-after-35015818",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
-  "headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
+  "original_headline": "Frank Lampard speaks out after Man United protest causes delay and issues simple refusal",
+  "headline": "Frank Lampard speaks out after Man United protest causes delay and issues simple refusal",
   "rewritten": false,
-  "description": "Manchester United captain Bruno Fernandes has broken his silence after his side's match against Coventry City was delayed following fan protests",
+  "description": "Coventry manager Frank Lampard reacted after his side's 3-1 defeat to Man Utd in the Premier League.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC",
@@ -30,9 +29,158 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 1.57237,
+  "score": 1.538351,
   "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-06T11:59:19Z",
+  "last_updated": "2026-12-07T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "39ca16f8a9faadb4c224b89d057c136eac067e45",
+  "article_ids": [
+   "39ca16f8a9faadb4c224b89d057c136eac067e45",
+   "3b4913bdbeeca011710247e6704428afd065568c",
+   "a21ca0a7e32900a27eb7291f3f193ecd06c82a5c"
+  ],
+  "lead_article_id": "39ca16f8a9faadb4c224b89d057c136eac067e45",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-boss-mauricio-pochettino-35016545",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
+  "headline": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
+  "rewritten": false,
+  "description": "Man Utd defender Leny Yoro picked up a hamstring injury at the start of the delayed game against Coventry after a shorter warm-up.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.300089,
+  "first_seen": "2026-12-05T19:59:42Z",
+  "last_updated": "2026-12-07T12:55:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "dd969a51778959908481ee4e52046cd265274f3e",
+  "article_ids": [
+   "dd969a51778959908481ee4e52046cd265274f3e"
+  ],
+  "lead_article_id": "dd969a51778959908481ee4e52046cd265274f3e",
+  "url": "https://strettynews.com/2026/12/07/avram-glazer-sidesteps-sale-questions-as-glazers-reportedly-seek-almost-8-billion",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Avram Glazer sidesteps sale questions as Glazers reportedly seek almost £8 billion",
+  "headline": "Avram Glazer sidesteps sale questions as Glazers reportedly seek almost £8 billion",
+  "rewritten": false,
+  "description": "Avram Glazer has spoken publicly since the Carrington blockade but would not engage on selling Manchester United.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.963433,
+  "first_seen": "2026-12-07T11:48:40Z",
+  "last_updated": "2026-12-07T11:48:40Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "51741807b69926640733543ea7d7615debb14c96",
+  "article_ids": [
+   "51741807b69926640733543ea7d7615debb14c96"
+  ],
+  "lead_article_id": "51741807b69926640733543ea7d7615debb14c96",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-injury-35019152",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United receive huge injury boost with talented defender close to returning",
+  "headline": "Manchester United receive huge injury boost with talented defender close to returning",
+  "rewritten": false,
+  "description": "Man Utd youngster Godwill Kukokni has not played since picking up an injury in an academy fixture three months ago.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.814579,
+  "first_seen": "2026-12-07T06:00:00Z",
+  "last_updated": "2026-12-07T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
+  "article_ids": [
+   "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
+   "db167474e53da6be1aad28096aeb7ea6eeee7a62",
+   "3c859d25292be9da30525642b0d801f4872f0867",
+   "d8a6f34792d8d55168fd7306d75a1b352cf2f810",
+   "823505c6e1c3eacade6cf566ee28ae82a5a241ae",
+   "1ffa98105e9e4ca3f3c7fb0ebde8db5c640a5135",
+   "14b540894b8a288af8f009b10eb513c5c291c075",
+   "90fba454b831c24c2b47296fb0832081d944aa41",
+   "195b0775e820629fec8d19a785e050d77fd40e79",
+   "35db9532e658abbb84b83ab0511ef44d448f8ff1",
+   "9dc44b1702b49374242914c77ca701e512082d05",
+   "07e898a61fba2c64f8c484ba544ac2f8ea3a8599",
+   "3e99148b7253f5d66c78f009e3d89d8a6af847e5",
+   "ba97fa0df41bd6a09bb6cdc486826daeb508579f",
+   "e2f09a0193a5829ea51a419368e5b18b7ce89400",
+   "0f853a2f101b00bff8bc775a9143e8eca75389d3",
+   "54a2d37cb1aa7c334797a47fc4ce7b4fa7a6ed74"
+  ],
+  "lead_article_id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-reveal-new-35010686",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United fans reveal brutal new banner at Old Trafford stadium protest",
+  "headline": "Manchester United fans reveal brutal new banner at Old Trafford stadium protest",
+  "rewritten": false,
+  "description": "Man Utd fans gathered at Old Trafford on Saturday morning to protest the club's decision to build a new stadium.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.805359,
+  "first_seen": "2026-12-05T11:24:05Z",
+  "last_updated": "2026-12-07T09:59:02Z",
   "pulse": [
    0,
    0,
@@ -62,7 +210,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.899366,
+  "score": 0.578602,
   "first_seen": "2026-12-06T22:47:10Z",
   "last_updated": "2026-12-06T22:47:10Z",
   "pulse": [
@@ -94,13 +242,54 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.86569,
+  "score": 0.51601,
   "first_seen": "2026-12-06T21:27:53Z",
   "last_updated": "2026-12-06T21:27:53Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+  "article_ids": [
+   "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+   "cc8806992ad46243ad0e96cc4131d25d397844eb",
+   "8d861b3a60adb984821b94c63ae8a38a5c689c55",
+   "a778699294be284c5b9896323deca23cb399ee63",
+   "406bfb0706ee4b7118b258d74de7f9e60f29d6d6",
+   "dc39c6ae7ffb8bd6d14520986629b9d6b439f8be",
+   "e9443ec423e3172fc8a19262faea8c651cb67513",
+   "56718f52d70a9dd829f961c0380cbd5ec00ac5c3",
+   "9a3d90a0b6f56a3f0b025e78faf18a8c688c33e8"
+  ],
+  "lead_article_id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+  "headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
+  "rewritten": false,
+  "description": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.511064,
+  "first_seen": "2026-11-30T15:00:02Z",
+  "last_updated": "2026-12-07T11:45:12Z",
+  "pulse": [
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -126,7 +315,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.60443,
+  "score": 0.240374,
   "first_seen": "2026-12-06T12:38:52Z",
   "last_updated": "2026-12-06T12:38:52Z",
   "pulse": [
@@ -158,103 +347,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.508741,
+  "score": 0.202319,
   "first_seen": "2026-12-06T10:39:31Z",
   "last_updated": "2026-12-06T10:39:31Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
-  "article_ids": [
-   "a56ed0b21d094b75eb66843a358a3733b0685e13",
-   "cfa0d956fbbdd9b0c035fea82a6edde3c5633690",
-   "4bf6d1f967bd29bef246916ece934aabf8a889ab",
-   "3433f0fd15f868fd087fc3c5ad8afe504f0d3bae",
-   "c170be84d1f12b5e095333bbec6513d4c163611c",
-   "764b2a136160a236f518aed76a599a53af87958d",
-   "45f8f52a0df3f164dfb02e919681913ae40f4bad",
-   "1660723e5bd6f6ff99f1cfcdafeed0dd82d4c8d5",
-   "f876e9ed6fc126ed72891027d3b8748e623876c1",
-   "e01f849f9c56eb3b6dde4283c96605b223e24ed8",
-   "8d861b3a60adb984821b94c63ae8a38a5c689c55",
-   "406bfb0706ee4b7118b258d74de7f9e60f29d6d6"
-  ],
-  "lead_article_id": "a56ed0b21d094b75eb66843a358a3733b0685e13",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-defends-manchester-united-35001786",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino defends his Manchester United record - 'It's time NOT to talk'",
-  "headline": "Mauricio Pochettino defends his Manchester United record - 'It's time NOT to talk'",
-  "rewritten": false,
-  "description": "Manchester United have been beaten in Mauricio Pochettino's first three Premier League games to remain 19th in the table.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 4,
-  "topics": [],
-  "score": 0.499315,
-  "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-06T06:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
-  "article_ids": [
-   "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
-   "db167474e53da6be1aad28096aeb7ea6eeee7a62",
-   "3c859d25292be9da30525642b0d801f4872f0867",
-   "d8a6f34792d8d55168fd7306d75a1b352cf2f810",
-   "823505c6e1c3eacade6cf566ee28ae82a5a241ae",
-   "1ffa98105e9e4ca3f3c7fb0ebde8db5c640a5135",
-   "14b540894b8a288af8f009b10eb513c5c291c075",
-   "90fba454b831c24c2b47296fb0832081d944aa41",
-   "195b0775e820629fec8d19a785e050d77fd40e79",
-   "35db9532e658abbb84b83ab0511ef44d448f8ff1",
-   "9dc44b1702b49374242914c77ca701e512082d05",
-   "07e898a61fba2c64f8c484ba544ac2f8ea3a8599",
-   "3e99148b7253f5d66c78f009e3d89d8a6af847e5",
-   "ba97fa0df41bd6a09bb6cdc486826daeb508579f",
-   "e2f09a0193a5829ea51a419368e5b18b7ce89400"
-  ],
-  "lead_article_id": "e3601c8ce04a9572c1c2cc1740978bc4b088d494",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-reveal-new-35010686",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United fans reveal brutal new banner at Old Trafford stadium protest",
-  "headline": "Manchester United fans reveal brutal new banner at Old Trafford stadium protest",
-  "rewritten": false,
-  "description": "Man Utd fans gathered at Old Trafford on Saturday morning to protest the club's decision to build a new stadium.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.447808,
-  "first_seen": "2026-12-05T11:24:05Z",
-  "last_updated": "2026-12-05T22:58:35Z",
   "pulse": [
    0,
    0,
@@ -284,7 +379,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.387843,
+  "score": 0.15424,
   "first_seen": "2026-12-06T07:31:37Z",
   "last_updated": "2026-12-06T07:31:37Z",
   "pulse": [
@@ -292,6 +387,40 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
+  "article_ids": [
+   "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
+   "a8a3f21c4551fd2fb5e89f067edee698da715c4d",
+   "269d88074f8975eed202e595562da3c2868118c0"
+  ],
+  "lead_article_id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-injury-news-35012953",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
+  "headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
+  "rewritten": false,
+  "description": "Mauricio Pochettino and Frank Lampard will each be without some key players when they go head-to-head at Old Trafford on Saturday afternoon.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.141344,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-07T12:06:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -307,6 +436,7 @@
    "18e5b5a3124c74accc52e573baa725484ff39503",
    "edaeb31812584751b4db00817a14f8a6a78a2227",
    "22e8e2dd5fdcbd2dccd80b874409a4ba2901eddc",
+   "3fa2f65589e3b73942a23174ac351853622d32a1",
    "1dc06d8c42ff24a2d3917a89b56cbf714a3e351e"
   ],
   "lead_article_id": "23d41f9165ca9f960e59a84bd27f500d10c101d7",
@@ -324,7 +454,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.353204,
+  "score": 0.140465,
   "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-05T19:27:35Z",
   "pulse": [
@@ -356,44 +486,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.339781,
+  "score": 0.135126,
   "first_seen": "2026-12-06T06:00:00Z",
   "last_updated": "2026-12-06T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
-  "article_ids": [
-   "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
-   "cc8806992ad46243ad0e96cc4131d25d397844eb",
-   "a778699294be284c5b9896323deca23cb399ee63",
-   "dc39c6ae7ffb8bd6d14520986629b9d6b439f8be"
-  ],
-  "lead_article_id": "c819b0c339fbf8eb78eb513a8d9e68a9ddecb1bb",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-paz-transfer-35013788",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
-  "headline": "Man United latest: Mauricio Pochettino reveals private chat as Nico Paz 'talks held'",
-  "rewritten": false,
-  "description": "Mauricio Pochettino will be hoping for multiple boosts in the New Year to turn Manchester United's fortunes around",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.276923,
-  "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-06T16:55:49Z",
   "pulse": [
    0,
    0,
@@ -423,9 +518,52 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.166454,
+  "score": 0.066197,
   "first_seen": "2026-12-05T21:45:51Z",
   "last_updated": "2026-12-05T21:45:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8d904401b2784f926173865ff2f67c28b7d46b3c",
+  "article_ids": [
+   "cfa0d956fbbdd9b0c035fea82a6edde3c5633690",
+   "62a5ac66ff59837a367bec1db6e497e40671d305",
+   "8d904401b2784f926173865ff2f67c28b7d46b3c",
+   "3433f0fd15f868fd087fc3c5ad8afe504f0d3bae",
+   "74c1ed002c9ab5d9712fee1c3cc1a43ece3ccc4a",
+   "c170be84d1f12b5e095333bbec6513d4c163611c",
+   "764b2a136160a236f518aed76a599a53af87958d",
+   "45f8f52a0df3f164dfb02e919681913ae40f4bad",
+   "f876e9ed6fc126ed72891027d3b8748e623876c1"
+  ],
+  "lead_article_id": "cfa0d956fbbdd9b0c035fea82a6edde3c5633690",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-makes-surprise-statement-35004126",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino makes surprise statement about Manchester United improvements",
+  "headline": "Mauricio Pochettino makes surprise statement about Manchester United improvements",
+  "rewritten": false,
+  "description": "Mauricio Pochettino is yet to claim his first win in charge of Man Utd, but he believes he can see improvements.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 0.060432,
+  "first_seen": "2026-11-30T15:00:02Z",
+  "last_updated": "2026-12-05T12:15:00Z",
   "pulse": [
    0,
    0,
@@ -455,41 +593,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.142977,
+  "score": 0.05686,
   "first_seen": "2026-12-05T20:00:34Z",
   "last_updated": "2026-12-05T20:00:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "39ca16f8a9faadb4c224b89d057c136eac067e45",
-  "article_ids": [
-   "39ca16f8a9faadb4c224b89d057c136eac067e45"
-  ],
-  "lead_article_id": "39ca16f8a9faadb4c224b89d057c136eac067e45",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-boss-mauricio-pochettino-35016545",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
-  "headline": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
-  "rewritten": false,
-  "description": "Man Utd defender Leny Yoro picked up a hamstring injury at the start of the delayed game against Coventry after a shorter warm-up.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.142798,
-  "first_seen": "2026-12-05T19:59:42Z",
-  "last_updated": "2026-12-05T19:59:42Z",
   "pulse": [
    0,
    0,
@@ -519,7 +625,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.132077,
+  "score": 0.052525,
   "first_seen": "2026-12-05T19:05:39Z",
   "last_updated": "2026-12-05T19:05:39Z",
   "pulse": [
@@ -537,6 +643,7 @@
   "id": "e727b259933e3f3e96b08aa15a4475b2f4937653",
   "article_ids": [
    "e727b259933e3f3e96b08aa15a4475b2f4937653",
+   "e01f849f9c56eb3b6dde4283c96605b223e24ed8",
    "5e08dc9be81e83494ed1f9de81d33bea4549e7c2"
   ],
   "lead_article_id": "e727b259933e3f3e96b08aa15a4475b2f4937653",
@@ -552,8 +659,8 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.12883,
-  "first_seen": "2026-12-05T18:32:19Z",
+  "score": 0.051234,
+  "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T18:56:28Z",
   "pulse": [
    0,
@@ -586,7 +693,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.083802,
+  "score": 0.033327,
   "first_seen": "2026-12-04T14:19:44Z",
   "last_updated": "2026-12-05T08:28:35Z",
   "pulse": [
@@ -618,7 +725,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.082483,
+  "score": 0.032802,
   "first_seen": "2026-12-05T13:39:38Z",
   "last_updated": "2026-12-05T13:39:38Z",
   "pulse": [
@@ -650,9 +757,77 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.081906,
+  "score": 0.032573,
   "first_seen": "2026-12-05T13:34:46Z",
   "last_updated": "2026-12-05T13:34:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b135417bf35dd96368fd1fece4aca474fd4304bf",
+  "article_ids": [
+   "b135417bf35dd96368fd1fece4aca474fd4304bf",
+   "b28245921fe7fd131763ada6e4bcdc3b9b044153",
+   "f048895009de7dcd7ee722ba9cbfac39d9d52762"
+  ],
+  "lead_article_id": "b135417bf35dd96368fd1fece4aca474fd4304bf",
+  "url": "https://www.bbc.co.uk/sport/football/videos/ck1wrzvnwgy8o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Pochettino defends Fernandes' outbursts",
+  "headline": "Pochettino defends Fernandes' outbursts",
+  "rewritten": false,
+  "description": "Manchester United head coach Mauricio Pochettino defends the 'emotional' behaviour of captain Bruno Fernandes after criticism of his behaviour towards match officials.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.024025,
+  "first_seen": "2026-12-02T23:47:29Z",
+  "last_updated": "2026-12-05T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9731940fa12a72481d246026eb3b4b07f14c3780",
+  "article_ids": [
+   "94617c9666c40070a74792394953d6002cb5019a",
+   "9731940fa12a72481d246026eb3b4b07f14c3780"
+  ],
+  "lead_article_id": "94617c9666c40070a74792394953d6002cb5019a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-bobby-madley-outburst-35012324",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Bruno Fernandes 'yelled at officials' in X-rated outburst before Bobby Madley bust-up",
+  "headline": "What Bruno Fernandes 'yelled at officials' in X-rated outburst before Bobby Madley bust-up",
+  "rewritten": false,
+  "description": "Red mist descended on Bruno Fernandes following Manchester United’s 2-1 defeat to Newcastle at St. James’ Park on Wednesday night.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.020182,
+  "first_seen": "2026-12-02T23:47:29Z",
+  "last_updated": "2026-12-05T16:04:47Z",
   "pulse": [
    0,
    0,
@@ -684,7 +859,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.050129,
+  "score": 0.019936,
   "first_seen": "2026-12-03T13:44:19Z",
   "last_updated": "2026-12-06T05:00:00Z",
   "pulse": [
@@ -716,7 +891,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.047165,
+  "score": 0.018757,
   "first_seen": "2026-12-05T07:12:34Z",
   "last_updated": "2026-12-05T07:12:34Z",
   "pulse": [
@@ -748,7 +923,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.044238,
+  "score": 0.017593,
   "first_seen": "2026-11-30T15:00:02Z",
   "last_updated": "2026-12-05T06:28:12Z",
   "pulse": [
@@ -780,46 +955,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042473,
+  "score": 0.016891,
   "first_seen": "2026-12-05T06:00:00Z",
   "last_updated": "2026-12-05T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6ea008dbc425d05792d7d351d5f81f401fe10fe5",
-  "article_ids": [
-   "6ea008dbc425d05792d7d351d5f81f401fe10fe5",
-   "b135417bf35dd96368fd1fece4aca474fd4304bf",
-   "b28245921fe7fd131763ada6e4bcdc3b9b044153",
-   "94617c9666c40070a74792394953d6002cb5019a",
-   "f048895009de7dcd7ee722ba9cbfac39d9d52762"
-  ],
-  "lead_article_id": "6ea008dbc425d05792d7d351d5f81f401fe10fe5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/fa-decide-bruno-fernandes-charge-35003982",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "FA decide on Bruno Fernandes charge after Man United captain's bust up with fourth official",
-  "headline": "FA decide on Bruno Fernandes charge after Man United captain's bust up with fourth official",
-  "rewritten": false,
-  "description": "Manchester United captain Bruno Fernandes was involved in a heated row with the fourth official, Bobby Madley, after his side were beaten at Newcastle.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.035932,
-  "first_seen": "2026-12-02T23:47:29Z",
-  "last_updated": "2026-12-05T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -853,7 +991,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.03415,
+  "score": 0.013581,
   "first_seen": "2026-11-30T18:28:53Z",
   "last_updated": "2026-12-04T20:00:05Z",
   "pulse": [
@@ -885,7 +1023,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017362,
+  "score": 0.006905,
   "first_seen": "2026-12-04T19:40:31Z",
   "last_updated": "2026-12-04T19:40:31Z",
   "pulse": [
@@ -900,102 +1038,29 @@
   ]
  },
  {
-  "id": "8d904401b2784f926173865ff2f67c28b7d46b3c",
+  "id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
   "article_ids": [
-   "12241edded8a1cacecb3bb51ca87a8c310ede477",
-   "b8a693b681a0773d86165d922f70eef9c56f7cda",
-   "a0fe28c5f73b16fbe6f45a4fe0a6b44bbb09ca5f",
-   "84b9b0cc376b57ebaabc0e7f095eacade0df6aa6",
-   "8d904401b2784f926173865ff2f67c28b7d46b3c",
-   "ae8bf3c763e99d5433d45da361a492abad861e81",
+   "4bf6d1f967bd29bef246916ece934aabf8a889ab",
    "0b9f04cb7aa9e266c2bf2fbd0d6e6289199dafef",
    "674e9a371f4b258ef29029140c455ec149496b55",
-   "74c1ed002c9ab5d9712fee1c3cc1a43ece3ccc4a"
+   "1660723e5bd6f6ff99f1cfcdafeed0dd82d4c8d5"
   ],
-  "lead_article_id": "12241edded8a1cacecb3bb51ca87a8c310ede477",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/unseen-mauricio-pochettino-reaction-shows-35000485",
+  "lead_article_id": "4bf6d1f967bd29bef246916ece934aabf8a889ab",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-tells-mauricio-pochettino-35005170",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Unseen Mauricio Pochettino reaction shows what he already thinks of Manchester United crisis",
-  "headline": "Unseen Mauricio Pochettino reaction shows what he already thinks of Manchester United crisis",
+  "original_headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
+  "headline": "David Beckham tells Mauricio Pochettino first thing he must do to save Manchester United",
   "rewritten": false,
-  "description": "Man Utd lost 2-1 against Newcastle in the Premier League, extending Pochettino's wait for his first win in charge of the club.",
+  "description": "Manchester United are on an 11-match winless run in the Premier League and sit 19th, with Mauricio Pochettino having lost his first three games since replacing Michael Carrick",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 3,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.014956,
+  "score": 0.00667,
   "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-04T14:43:31Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
-  "article_ids": [
-   "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
-   "16a005385a3566a6815ed4f86a77ae745bdb59e3",
-   "a8a3f21c4551fd2fb5e89f067edee698da715c4d"
-  ],
-  "lead_article_id": "e10479072cc1edbcf7cbaad374cce941d3ed9db5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-pochettino-cunha-mbeumo-35002147",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
-  "headline": "Mauricio Pochettino explains why he won't start Matheus Cunha or Bryan Mbeumo for Man United",
-  "rewritten": false,
-  "description": "Matheus Cunha or Bryan Mbeumo were on the bench at Newcastle before making an impact in the second half",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.014397,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-05T10:26:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
-  "article_ids": [
-   "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b"
-  ],
-  "lead_article_id": "80ba35fa7c5ca06524bbff55e6bbc2b198542b3b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-injury-news-35012953",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
-  "headline": "The 12 players set to miss Man United vs Coventry as Mauricio Pochettino dealt huge injury blow",
-  "rewritten": false,
-  "description": "Mauricio Pochettino and Frank Lampard will each be without some key players when they go head-to-head at Old Trafford on Saturday afternoon.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.014201,
-  "first_seen": "2026-12-04T17:21:21Z",
-  "last_updated": "2026-12-04T17:21:21Z",
+  "last_updated": "2026-12-05T07:54:56Z",
   "pulse": [
    0,
    0,
@@ -1025,9 +1090,106 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00989,
+  "score": 0.003933,
   "first_seen": "2026-12-04T13:10:48Z",
   "last_updated": "2026-12-04T13:10:48Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03",
+  "article_ids": [
+   "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03"
+  ],
+  "lead_article_id": "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-director-of-football-35008158",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United consider wild 'double appointment' that could shake up club's hierarchy",
+  "headline": "Man United consider wild 'double appointment' that could shake up club's hierarchy",
+  "rewritten": false,
+  "description": "Manchester United are weighing up various options following the departure of Jason Wilcox",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.002604,
+  "first_seen": "2026-12-01T12:21:35Z",
+  "last_updated": "2026-12-04T08:25:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "16a005385a3566a6815ed4f86a77ae745bdb59e3",
+  "article_ids": [
+   "16a005385a3566a6815ed4f86a77ae745bdb59e3"
+  ],
+  "lead_article_id": "16a005385a3566a6815ed4f86a77ae745bdb59e3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-set-alarm-bells-35002855",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino has set alarm bells ringing with £127.5m pair at Manchester United",
+  "headline": "Mauricio Pochettino has set alarm bells ringing with £127.5m pair at Manchester United",
+  "rewritten": false,
+  "description": "Bryan Mbeumo and Matheus Cunha were both named on the bench again as Man Utd played Newcastle in the Premier League on Wednesday night",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.002111,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-04T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e8b34a0cdbcb04ac495776ca10d9daf7f8f02d47",
+  "article_ids": [
+   "e8b34a0cdbcb04ac495776ca10d9daf7f8f02d47",
+   "ae8bf3c763e99d5433d45da361a492abad861e81"
+  ],
+  "lead_article_id": "e8b34a0cdbcb04ac495776ca10d9daf7f8f02d47",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-must-address-elephant-35004154",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United must address the elephant in the room before the January transfer window",
+  "headline": "Manchester United must address the elephant in the room before the January transfer window",
+  "rewritten": false,
+  "description": "Man Utd are in desperate need of reinforcements in the January transfer window, but they must secure points before it opens.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.001369,
+  "first_seen": "2026-11-30T15:00:02Z",
+  "last_updated": "2026-12-04T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -1057,7 +1219,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003164,
+  "score": 0.001258,
   "first_seen": "2026-12-04T00:01:29Z",
   "last_updated": "2026-12-04T00:01:29Z",
   "pulse": [
@@ -1072,28 +1234,26 @@
   ]
  },
  {
-  "id": "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03",
+  "id": "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3",
   "article_ids": [
-   "431230357fe3ed49f13baac260e2d33585917cfa",
-   "0bbe28e801abe634ba18325b14d6b444e75a7ec2",
-   "990f53c7bec7d6852f38e7ab036cfb3fb9a61c03"
+   "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3"
   ],
-  "lead_article_id": "431230357fe3ed49f13baac260e2d33585917cfa",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-wilcox-replacements-transfers-35001091",
+  "lead_article_id": "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-wilcox-newcastle-34996952",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United's four candidates to replace Jason Wilcox rated and slated as obvious pick becomes clear",
-  "headline": "Man United's four candidates to replace Jason Wilcox rated and slated as obvious pick becomes clear",
+  "original_headline": "Man United news LIVE: Beckham gets takeover approval as Berrada handed P45",
+  "headline": "Man United news LIVE: Beckham gets takeover approval as Berrada handed P45",
   "rewritten": false,
-  "description": "Manchester United made the decision to part ways with Jason Wilcox earlier this week, as they scramble to appoint a new director of football ahead of the January window",
+  "description": "All the Manchester United news after yet another defeat against Newcastle",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003053,
-  "first_seen": "2026-12-01T12:21:35Z",
-  "last_updated": "2026-12-04T08:25:07Z",
+  "score": 0.000754,
+  "first_seen": "2026-12-03T06:00:00Z",
+  "last_updated": "2026-12-03T18:07:18Z",
   "pulse": [
    0,
    0,
@@ -1123,204 +1283,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001703,
+  "score": 0.000677,
   "first_seen": "2026-12-03T16:52:46Z",
   "last_updated": "2026-12-03T16:52:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "62a5ac66ff59837a367bec1db6e497e40671d305",
-  "article_ids": [
-   "62a5ac66ff59837a367bec1db6e497e40671d305"
-  ],
-  "lead_article_id": "62a5ac66ff59837a367bec1db6e497e40671d305",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-appears-confirm-gary-35006234",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
-  "headline": "Mauricio Pochettino appears to confirm Gary Neville's worst fears about Man United",
-  "rewritten": false,
-  "description": "Mauricio Pochettino's Manchester United selection decisions have left Gary Neville scratching his head",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001609,
-  "first_seen": "2026-11-30T15:00:02Z",
-  "last_updated": "2026-12-03T16:13:13Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3",
-  "article_ids": [
-   "4232f186bda7bfc9a5efba2afd83d481c72f220a",
-   "45df76b4dc7f3ddac5608d819e5718c3bb8cdec3"
-  ],
-  "lead_article_id": "4232f186bda7bfc9a5efba2afd83d481c72f220a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-berrada-newcastle-p45-35002563",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Omar Berrada’s angry reaction at being handed P45 after Man United’s loss to Newcastle",
-  "headline": "Omar Berrada’s angry reaction at being handed P45 after Man United’s loss to Newcastle",
-  "rewritten": false,
-  "description": "Omar Berrada has found himself under growing pressure with Manchester United as a result of a poor start to the new Premier League season",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001453,
-  "first_seen": "2026-12-03T06:00:00Z",
-  "last_updated": "2026-12-03T18:07:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "44591165722944202741c69ffab639e673aeccca",
-  "article_ids": [
-   "44591165722944202741c69ffab639e673aeccca",
-   "e8b34a0cdbcb04ac495776ca10d9daf7f8f02d47"
-  ],
-  "lead_article_id": "44591165722944202741c69ffab639e673aeccca",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-newcastle-35003154",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United 'immediately sanction £15m transfer' after Newcastle loss",
-  "headline": "Man United 'immediately sanction £15m transfer' after Newcastle loss",
-  "rewritten": false,
-  "description": "Manchester United are closing in on their first January transfer",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001429,
-  "first_seen": "2026-12-03T10:34:08Z",
-  "last_updated": "2026-12-03T17:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2a369b4f2f79ed517ca07bb2ae51d4d393fea4b3",
-  "article_ids": [
-   "2a369b4f2f79ed517ca07bb2ae51d4d393fea4b3"
-  ],
-  "lead_article_id": "2a369b4f2f79ed517ca07bb2ae51d4d393fea4b3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-neville-de-ligt-35002952",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Gary Neville furious with Man United stars over behaviour not shown on Sky Sports",
-  "headline": "Gary Neville furious with Man United stars over behaviour not shown on Sky Sports",
-  "rewritten": false,
-  "description": "The ex-Manchester United defender wasn't happy with something he saw off the pitch during the defeat at Newcastle",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000949,
-  "first_seen": "2026-12-03T10:07:49Z",
-  "last_updated": "2026-12-03T10:07:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6db68be3d850e6e395c630f185b2aa8144b2c483",
-  "article_ids": [
-   "6db68be3d850e6e395c630f185b2aa8144b2c483",
-   "24db605750c8ef1cff0ab6c817238bb85ada9ffb"
-  ],
-  "lead_article_id": "6db68be3d850e6e395c630f185b2aa8144b2c483",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-jj-gabriel-transfer-35001290",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Four things holding up JJ Gabriel transfer and how much money Man United will make",
-  "headline": "Four things holding up JJ Gabriel transfer and how much money Man United will make",
-  "rewritten": false,
-  "description": "JJ Gabriel announced his departure from Manchester United back in November ahead of a potential transfer to Real Madrid, but he’s yet to swap Old Trafford for the Santiago Bernabeu.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000873,
-  "first_seen": "2026-12-03T06:30:00Z",
-  "last_updated": "2026-12-03T10:29:59Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8e27566f8e0a5a07dd9e59d7691e468cfcf2f7ce",
-  "article_ids": [
-   "8e27566f8e0a5a07dd9e59d7691e468cfcf2f7ce"
-  ],
-  "lead_article_id": "8e27566f8e0a5a07dd9e59d7691e468cfcf2f7ce",
-  "url": "https://strettynews.com/2026/12/03/barnes-scores-twice-as-newcastle-beat-manchester-united-at-st-james-park",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Barnes double at St James’ Park hands Pochettino a third straight Premier League defeat",
-  "headline": "Barnes double at St James’ Park hands Pochettino a third straight Premier League defeat",
-  "rewritten": false,
-  "description": "Harvey Barnes scored twice as Newcastle beat Manchester United 2-1, leaving Mauricio Pochettino without a point from his first three league games.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00074,
-  "first_seen": "2026-12-02T22:18:21Z",
-  "last_updated": "2026-12-03T07:15:26Z",
   "pulse": [
    0,
    0,
