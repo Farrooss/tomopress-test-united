@@ -1,33 +1,44 @@
 [
  {
-  "id": "b529867352c2992d51e6ecd87aacf2d0f3081772",
+  "id": "269d88074f8975eed202e595562da3c2868118c0",
   "article_ids": [
+   "269d88074f8975eed202e595562da3c2868118c0",
+   "d14c3c65c1abd1f853062996e47f0b3522b8b18e",
+   "63f1a1c645ee53f326a5d53adf0f15d49a1c89db",
+   "bc5894093e4c87c5357dc82e71ab9cdf5712bdc4",
+   "2b54d9656eeb864715c5c200f17c5ca0a59b7107",
+   "b55f31a2b39dd76656ea05a3148b49f8d889b3fb",
+   "d41322a24f22e80ed49e41e56a1b4e01a51cde05",
    "b529867352c2992d51e6ecd87aacf2d0f3081772",
+   "5294a27fb7e9954fd1f0b7ae7c77760dada3f479",
    "6a9dcc392700b73b4c7d67ac6f0c59951dea5782",
+   "22823f2b79e9b249f83c9b75f8a64b950c0c9a99",
    "9e65ec06490069e4a63001a8b8d2edb1e4396d61",
    "7c6523b958a940188d993e872700a05ef829d139",
    "8a8757cbd13c2e2c9faf370bb0f75b112e8ffc8c",
    "33d547081ead920bcac817008013e1778c7d46cf",
-   "e75a661563c1f59ce2e3433681af42c139093d10"
+   "e75a661563c1f59ce2e3433681af42c139093d10",
+   "6352b7d393fd843f38d53de4640d8161705b969f"
   ],
-  "lead_article_id": "b529867352c2992d51e6ecd87aacf2d0f3081772",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-sir-alex-ferguson-told-35028869",
+  "lead_article_id": "269d88074f8975eed202e595562da3c2868118c0",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-27-man-training-35020068",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino opens up on Sir Alex Ferguson chat about Man United transfers",
-  "headline": "Mauricio Pochettino opens up on Sir Alex Ferguson chat about Man United transfers",
+  "original_headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
+  "headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
   "rewritten": false,
-  "description": "Pochettino is looking to make it two wins in a row today as Manchester United host RB Leipzig in the Champions League and he opened up on a recent chat with Sir Alex Ferguson ahead of kick-off.",
+  "description": "Man Utd have trained at Carrington ahead of Mauricio Pochettino's first Champions League game at Old Trafford against RB Leipzig.",
   "outlets": [
+   "BBC Sport",
    "MEN - Manchester United FC",
    "Manchester United | The Guardian",
    "Stretty News"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [],
-  "score": 2.002632,
-  "first_seen": "2026-12-08T19:34:07Z",
-  "last_updated": "2026-12-09T07:14:35Z",
+  "score": 1.878416,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-09T21:59:33Z",
   "pulse": [
    0,
    0,
@@ -35,6 +46,38 @@
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
+  "article_ids": [
+   "2bc8ef5136e1583d01a0cb243517ba6cb0309007"
+  ],
+  "lead_article_id": "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/two-more-players-responded-mauricio-35030341",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Two more players have responded to Mauricio Pochettino demand at Manchester United",
+  "headline": "Two more players have responded to Mauricio Pochettino demand at Manchester United",
+  "rewritten": false,
+  "description": "Man Utd boss Mauricio Pochettino wants competition for places in his squad and some players are delivering in that regard.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.981197,
+  "first_seen": "2026-12-10T05:00:00Z",
+  "last_updated": "2026-12-10T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0
   ]
@@ -59,7 +102,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.881629,
+  "score": 0.914586,
   "first_seen": "2026-12-09T12:31:18Z",
   "last_updated": "2026-12-09T12:38:52Z",
   "pulse": [
@@ -93,9 +136,170 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.850399,
+  "score": 0.866904,
   "first_seen": "2026-12-09T12:00:00Z",
   "last_updated": "2026-12-09T12:00:38Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c9b3978f9b7a0e561c40c9e39794ee4d0468f13a",
+  "article_ids": [
+   "c9b3978f9b7a0e561c40c9e39794ee4d0468f13a"
+  ],
+  "lead_article_id": "c9b3978f9b7a0e561c40c9e39794ee4d0468f13a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/massive-amount-money-man-united-35034647",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Massive amount of money Man United 'will demand' in compensation over Man City charges",
+  "headline": "Massive amount of money Man United 'will demand' in compensation over Man City charges",
+  "rewritten": false,
+  "description": "Manchester United, Arsenal, Liverpool and Tottenham Hotspur are reportedly preparing to recoup an eye-watering sum of money if Manchester City lose their appeal against the 114 charges verdict",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.796334,
+  "first_seen": "2026-12-09T21:46:19Z",
+  "last_updated": "2026-12-09T21:46:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4491d73fa84fb823e0a15d644335b371293b00af",
+  "article_ids": [
+   "4491d73fa84fb823e0a15d644335b371293b00af"
+  ],
+  "lead_article_id": "4491d73fa84fb823e0a15d644335b371293b00af",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-snubbed-harry-kane-35034481",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Why Man United snubbed Harry Kane transfer finally explained by ex-Reds coach",
+  "headline": "Why Man United snubbed Harry Kane transfer finally explained by ex-Reds coach",
+  "rewritten": false,
+  "description": "Steve McClaren has shed light on Manchester United's decision to pass on deals for Harry Kane and Declan Rice, claiming Kane was deemed 'too old' to sign",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.768375,
+  "first_seen": "2026-12-09T20:32:04Z",
+  "last_updated": "2026-12-09T20:32:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "92c6b07496aff33626a0fa45b2e4a8481b2cf726",
+  "article_ids": [
+   "92c6b07496aff33626a0fa45b2e4a8481b2cf726"
+  ],
+  "lead_article_id": "92c6b07496aff33626a0fa45b2e4a8481b2cf726",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/peter-schmeichel-explains-backed-out-35034294",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Peter Schmeichel explains why he backed out of fight with Rio Ferdinand",
+  "headline": "Peter Schmeichel explains why he backed out of fight with Rio Ferdinand",
+  "rewritten": false,
+  "description": "Manchester United legends Peter Schmeichel and Rio Ferdinand almost came to blows in the ring when the defender aimed to become a professional boxer",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.745915,
+  "first_seen": "2026-12-09T19:30:26Z",
+  "last_updated": "2026-12-09T19:30:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bea3c540bb0c33c0f7060842cc69368696c00490",
+  "article_ids": [
+   "bea3c540bb0c33c0f7060842cc69368696c00490"
+  ],
+  "lead_article_id": "bea3c540bb0c33c0f7060842cc69368696c00490",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/wayne-rooneys-reaction-says-hes-35033521",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney's reaction says it all as he's told Man United results after I'm A Celeb exit",
+  "headline": "Wayne Rooney's reaction says it all as he's told Man United results after I'm A Celeb exit",
+  "rewritten": false,
+  "description": "Manchester United legend Wayne Rooney was crowned King of the Jungle on I'm a Celebrity... Get Me Out of Here! on Monday night",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.65161,
+  "first_seen": "2026-12-09T16:42:50Z",
+  "last_updated": "2026-12-09T16:42:50Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "750687c0f68b5f9de403be0a5d95ef936ff7cdb1",
+  "article_ids": [
+   "750687c0f68b5f9de403be0a5d95ef936ff7cdb1",
+   "cd213218d16b414e8c64ab9248058470001ff614"
+  ],
+  "lead_article_id": "750687c0f68b5f9de403be0a5d95ef936ff7cdb1",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-accelerate-transfer-plan-35030928",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United have to accelerate transfer plan in January to fix chronic issue",
+  "headline": "Manchester United have to accelerate transfer plan in January to fix chronic issue",
+  "rewritten": false,
+  "description": "Man Utd have a dismal defensive record this season and unless they tighten up at the back their season is going to be one of struggle.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.645315,
+  "first_seen": "2026-12-09T15:00:00Z",
+  "last_updated": "2026-12-09T17:24:10Z",
   "pulse": [
    0,
    0,
@@ -127,7 +331,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.323574,
+  "score": 0.619711,
   "first_seen": "2026-12-07T16:03:11Z",
   "last_updated": "2026-12-09T12:00:00Z",
   "pulse": [
@@ -142,75 +346,26 @@
   ]
  },
  {
-  "id": "269d88074f8975eed202e595562da3c2868118c0",
+  "id": "0ef0db1849264d255f0f84bec7a0f711f6bfd443",
   "article_ids": [
-   "269d88074f8975eed202e595562da3c2868118c0",
-   "d14c3c65c1abd1f853062996e47f0b3522b8b18e",
-   "3a1ca1336efecd038b2a0a3e833b5b14d32fe497",
-   "63f1a1c645ee53f326a5d53adf0f15d49a1c89db",
-   "bc5894093e4c87c5357dc82e71ab9cdf5712bdc4",
-   "569ec8132e774d2b9303c81ea8ebb663c122c85a",
-   "3187b3eedce73172e5a3e384195362a2f765f0b1",
-   "2b54d9656eeb864715c5c200f17c5ca0a59b7107",
-   "57d88a40a073e159668468ccbb781ffc6d685436",
-   "651ccdad6da0cf9c55eddf019ae73672a06347f5",
-   "b55f31a2b39dd76656ea05a3148b49f8d889b3fb",
-   "d41322a24f22e80ed49e41e56a1b4e01a51cde05",
-   "4e0e07399d9ce1e201a2fea0998068b15e241c17",
-   "5294a27fb7e9954fd1f0b7ae7c77760dada3f479",
-   "22823f2b79e9b249f83c9b75f8a64b950c0c9a99",
-   "59239dae5bf4ca626138dece6dadb70c88ebdd0a"
+   "0ef0db1849264d255f0f84bec7a0f711f6bfd443"
   ],
-  "lead_article_id": "269d88074f8975eed202e595562da3c2868118c0",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-27-man-training-35020068",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
-  "headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
-  "rewritten": false,
-  "description": "Man Utd have trained at Carrington ahead of Mauricio Pochettino's first Champions League game at Old Trafford against RB Leipzig.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 1.036618,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-08T23:51:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6b20d76333b49132360d50eb5229b40db9c53e86",
-  "article_ids": [
-   "6b20d76333b49132360d50eb5229b40db9c53e86"
-  ],
-  "lead_article_id": "6b20d76333b49132360d50eb5229b40db9c53e86",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm5y1xwj7wj2o",
+  "lead_article_id": "0ef0db1849264d255f0f84bec7a0f711f6bfd443",
+  "url": "https://www.bbc.co.uk/sport/videos/ck879qnj12edo",
   "source_name": "BBC Sport",
   "first_reported_by": "BBC Sport",
-  "original_headline": "Yoro should have been sent off in defeat to Brentford - panel",
-  "headline": "Yoro should have been sent off in defeat to Brentford - panel",
+  "original_headline": "Could we really see Man United playing in the Championship next season?",
+  "headline": "Could we really see Man United playing in the Championship next season?",
   "rewritten": false,
-  "description": "The KMI Panel says that Manchester United defender Leny Yoro should have conceded a penalty in the 4-0 defeat to Brentford - and received a second yellow card.",
+  "description": "Albrighton says Man United could 'sleepwalk' into relegation if they are not careful",
   "outlets": [
    "BBC Sport"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.925407,
-  "first_seen": "2026-12-09T12:00:47Z",
-  "last_updated": "2026-12-09T12:00:47Z",
+  "score": 0.576314,
+  "first_seen": "2026-12-09T15:17:48Z",
+  "last_updated": "2026-12-09T15:17:48Z",
   "pulse": [
    0,
    0,
@@ -240,7 +395,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.91483,
+  "score": 0.418912,
   "first_seen": "2026-12-09T11:36:54Z",
   "last_updated": "2026-12-09T11:36:54Z",
   "pulse": [
@@ -273,7 +428,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.825212,
+  "score": 0.353828,
   "first_seen": "2026-12-09T08:02:43Z",
   "last_updated": "2026-12-09T10:28:36Z",
   "pulse": [
@@ -305,7 +460,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.814112,
+  "score": 0.295226,
   "first_seen": "2026-12-09T07:34:35Z",
   "last_updated": "2026-12-09T07:34:35Z",
   "pulse": [
@@ -337,9 +492,118 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.800672,
+  "score": 0.280845,
   "first_seen": "2026-12-09T07:00:00Z",
   "last_updated": "2026-12-09T07:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "aa3b292e22e0daa3c56fbbae27d16d1081a573a1",
+  "article_ids": [
+   "aa3b292e22e0daa3c56fbbae27d16d1081a573a1"
+  ],
+  "lead_article_id": "aa3b292e22e0daa3c56fbbae27d16d1081a573a1",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35029379",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Why David Beckham is leading Man United takeover race among club legends as 'talks held'",
+  "headline": "Why David Beckham is leading Man United takeover race among club legends as 'talks held'",
+  "rewritten": false,
+  "description": "David Beckham has been endorsed to launch a Manchester United takeover bid. But is he qualified for the job?",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.246617,
+  "first_seen": "2026-12-08T06:00:00Z",
+  "last_updated": "2026-12-09T05:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "12f3466b9981b9b1487355260aeb280ee6dda167",
+  "article_ids": [
+   "12f3466b9981b9b1487355260aeb280ee6dda167",
+   "3a1ca1336efecd038b2a0a3e833b5b14d32fe497",
+   "569ec8132e774d2b9303c81ea8ebb663c122c85a",
+   "3187b3eedce73172e5a3e384195362a2f765f0b1",
+   "57d88a40a073e159668468ccbb781ffc6d685436",
+   "651ccdad6da0cf9c55eddf019ae73672a06347f5",
+   "4e0e07399d9ce1e201a2fea0998068b15e241c17",
+   "59239dae5bf4ca626138dece6dadb70c88ebdd0a"
+  ],
+  "lead_article_id": "12f3466b9981b9b1487355260aeb280ee6dda167",
+  "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
+  "headline": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
+  "rewritten": false,
+  "description": "Mauricio Pochettino: ‘We are going to follow our plan’ Leny Yoro sustained muscle injury against Coventry Manchester United will not alter travel plans despite their win against Coventry on Saturday being delayed by 95…",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.23483,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-08T23:51:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6b20d76333b49132360d50eb5229b40db9c53e86",
+  "article_ids": [
+   "3b4913bdbeeca011710247e6704428afd065568c",
+   "a21ca0a7e32900a27eb7291f3f193ecd06c82a5c",
+   "ab693781c81cd75db8e129d6a7f7ef127548a926",
+   "6b20d76333b49132360d50eb5229b40db9c53e86"
+  ],
+  "lead_article_id": "3b4913bdbeeca011710247e6704428afd065568c",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-complain-premier-league-35021537",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United complain to Premier League after Leny Yoro injury diagnosis",
+  "headline": "Manchester United complain to Premier League after Leny Yoro injury diagnosis",
+  "rewritten": false,
+  "description": "Man Utd centre-back Leny Yoro is set for a spell on the sidelines after picking up a hamstring injury during the win against Coventry.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.222345,
+  "first_seen": "2026-12-05T19:59:42Z",
+  "last_updated": "2026-12-09T12:00:47Z",
   "pulse": [
    0,
    0,
@@ -370,7 +634,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.646001,
+  "score": 0.20187,
   "first_seen": "2026-12-08T23:34:04Z",
   "last_updated": "2026-12-09T05:00:00Z",
   "pulse": [
@@ -385,27 +649,27 @@
   ]
  },
  {
-  "id": "b53a5691e575da1a28908d35425050aa2f4f1a5e",
+  "id": "651475f0117b0e6595e660f19b89572921f6afab",
   "article_ids": [
-   "b53a5691e575da1a28908d35425050aa2f4f1a5e",
-   "aa3b292e22e0daa3c56fbbae27d16d1081a573a1"
+   "651475f0117b0e6595e660f19b89572921f6afab",
+   "ee3ba8949cc25d89260186229c51f1ffcdd88b9f"
   ],
-  "lead_article_id": "b53a5691e575da1a28908d35425050aa2f4f1a5e",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-saudi-sale-glazers-35027987",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United 'takeover talks held' as stunning details of £7.7bn Saudi bid emerge",
-  "headline": "Man United 'takeover talks held' as stunning details of £7.7bn Saudi bid emerge",
+  "lead_article_id": "651475f0117b0e6595e660f19b89572921f6afab",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+  "headline": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
   "rewritten": false,
-  "description": "Manchester United are reportedly the target of Saudi Arabian bidders, with preliminary talks held for a staggering £7.7billion sale",
+  "description": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
   "outlets": [
-   "MEN - Manchester United FC"
+   "BBC Sport"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.525465,
-  "first_seen": "2026-12-08T06:00:00Z",
-  "last_updated": "2026-12-09T05:30:00Z",
+  "score": 0.188005,
+  "first_seen": "2026-12-08T08:59:42Z",
+  "last_updated": "2026-12-09T11:03:16Z",
   "pulse": [
    0,
    0,
@@ -435,7 +699,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.462326,
+  "score": 0.12648,
   "first_seen": "2026-12-08T21:47:35Z",
   "last_updated": "2026-12-08T21:47:35Z",
   "pulse": [
@@ -467,42 +731,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.447341,
+  "score": 0.12238,
   "first_seen": "2026-12-08T21:24:46Z",
   "last_updated": "2026-12-08T21:24:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "651475f0117b0e6595e660f19b89572921f6afab",
-  "article_ids": [
-   "651475f0117b0e6595e660f19b89572921f6afab",
-   "ee3ba8949cc25d89260186229c51f1ffcdd88b9f"
-  ],
-  "lead_article_id": "651475f0117b0e6595e660f19b89572921f6afab",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-  "headline": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-  "rewritten": false,
-  "description": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.42408,
-  "first_seen": "2026-12-08T08:59:42Z",
-  "last_updated": "2026-12-09T11:03:16Z",
   "pulse": [
    0,
    0,
@@ -532,7 +763,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.392727,
+  "score": 0.107439,
   "first_seen": "2026-12-08T19:54:36Z",
   "last_updated": "2026-12-08T19:54:36Z",
   "pulse": [
@@ -564,7 +795,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.363109,
+  "score": 0.099337,
   "first_seen": "2026-12-08T19:00:18Z",
   "last_updated": "2026-12-08T19:00:18Z",
   "pulse": [
@@ -596,7 +827,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.335006,
+  "score": 0.091648,
   "first_seen": "2026-12-08T18:04:31Z",
   "last_updated": "2026-12-08T18:04:31Z",
   "pulse": [
@@ -628,7 +859,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.301743,
+  "score": 0.082548,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-08T16:52:06Z",
   "pulse": [
@@ -660,7 +891,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.297954,
+  "score": 0.081512,
   "first_seen": "2026-12-08T16:43:21Z",
   "last_updated": "2026-12-08T16:43:21Z",
   "pulse": [
@@ -694,9 +925,42 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.239221,
+  "score": 0.065444,
   "first_seen": "2026-12-07T19:13:05Z",
   "last_updated": "2026-12-08T08:08:34Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b53a5691e575da1a28908d35425050aa2f4f1a5e",
+  "article_ids": [
+   "02063168111d81f779f2ce50c284c83ef4798a87",
+   "b53a5691e575da1a28908d35425050aa2f4f1a5e"
+  ],
+  "lead_article_id": "02063168111d81f779f2ce50c284c83ef4798a87",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/saudi-arabia-takeover-links-manchester-35020683",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Saudi Arabia takeover links at Manchester United prove one thing",
+  "headline": "Saudi Arabia takeover links at Manchester United prove one thing",
+  "rewritten": false,
+  "description": "Man Utd fans forced the team's kick-off against Coventry to be delayed as they protested against the club's ownership.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.058759,
+  "first_seen": "2026-12-05T05:00:00Z",
+  "last_updated": "2026-12-08T16:25:02Z",
   "pulse": [
    0,
    0,
@@ -730,7 +994,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.209351,
+  "score": 0.057273,
   "first_seen": "2026-12-07T14:18:52Z",
   "last_updated": "2026-12-08T10:16:54Z",
   "pulse": [
@@ -762,7 +1026,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.187663,
+  "score": 0.051339,
   "first_seen": "2026-12-08T11:23:13Z",
   "last_updated": "2026-12-08T11:23:13Z",
   "pulse": [
@@ -777,38 +1041,28 @@
   ]
  },
  {
-  "id": "cc8806992ad46243ad0e96cc4131d25d397844eb",
+  "id": "f12275875045f76a4e07ed6265b6c79a6c529399",
   "article_ids": [
-   "cc8806992ad46243ad0e96cc4131d25d397844eb",
-   "8d861b3a60adb984821b94c63ae8a38a5c689c55",
-   "a778699294be284c5b9896323deca23cb399ee63",
-   "406bfb0706ee4b7118b258d74de7f9e60f29d6d6",
-   "dc39c6ae7ffb8bd6d14520986629b9d6b439f8be",
-   "e9443ec423e3172fc8a19262faea8c651cb67513",
-   "56718f52d70a9dd829f961c0380cbd5ec00ac5c3",
-   "9a3d90a0b6f56a3f0b025e78faf18a8c688c33e8",
-   "c38c50262eea5824d7c94dd280ecea13d7333bb2",
-   "867866bfc58071a37ed3606894a399142c7438a7",
-   "20cef09f38023e0883299745e7ce2eeda0c2bd00"
+   "f12275875045f76a4e07ed6265b6c79a6c529399",
+   "b850d36fd81b8931708410105bc7a8b53d5e8073"
   ],
-  "lead_article_id": "cc8806992ad46243ad0e96cc4131d25d397844eb",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/what-mauricio-pochettino-said-manchester-35015861",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Mauricio Pochettino said to Manchester United protester during Carrington talks",
-  "headline": "What Mauricio Pochettino said to Manchester United protester during Carrington talks",
+  "lead_article_id": "f12275875045f76a4e07ed6265b6c79a6c529399",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cjg460g6yd1no",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Tell the truth!' - Pochettino interrupts Cunha answer",
+  "headline": "'Tell the truth!' - Pochettino interrupts Cunha answer",
   "rewritten": false,
-  "description": "Manchester United head coach Mauricio Pochettino had animated discussions with one fan during a protest at Carrington.",
+  "description": "Manchester United head coach Mauricio Pochettino jokingly interrupts forward Matheus Cunha's press conference answer on his playing time.",
   "outlets": [
    "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.16984,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-08T11:57:26Z",
+  "score": 0.046787,
+  "first_seen": "2026-12-05T19:05:39Z",
+  "last_updated": "2026-12-08T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -838,7 +1092,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.16741,
+  "score": 0.045799,
   "first_seen": "2026-12-08T10:04:08Z",
   "last_updated": "2026-12-08T10:04:08Z",
   "pulse": [
@@ -870,9 +1124,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.15432,
+  "score": 0.042218,
   "first_seen": "2026-12-08T09:07:45Z",
   "last_updated": "2026-12-08T09:07:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "915aa00a3fc3180936acb0e0889ddf7ba01adf40",
+  "article_ids": [
+   "915aa00a3fc3180936acb0e0889ddf7ba01adf40",
+   "4f24ff0921194536355df73f7ee15500224daa2e",
+   "0a08cc31a767eac71dfdf049e50fc878a37b9460",
+   "0f853a2f101b00bff8bc775a9143e8eca75389d3",
+   "20cef09f38023e0883299745e7ce2eeda0c2bd00"
+  ],
+  "lead_article_id": "915aa00a3fc3180936acb0e0889ddf7ba01adf40",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/avram-glazer-man-united-protests-35017242",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Avram Glazer breaks silence on Man United protests as he's asked about takeover",
+  "headline": "Avram Glazer breaks silence on Man United protests as he's asked about takeover",
+  "rewritten": false,
+  "description": "Avram Glazer has responded to the protests at Carrington that caused significantly delays to Manchester United vs Coventry on Saturday afternoon",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.038527,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-08T11:57:26Z",
   "pulse": [
    0,
    0,
@@ -902,7 +1194,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.137183,
+  "score": 0.037529,
   "first_seen": "2026-12-08T07:46:14Z",
   "last_updated": "2026-12-08T07:46:14Z",
   "pulse": [
@@ -917,71 +1209,25 @@
   ]
  },
  {
-  "id": "cba8b5acded28dd5e052154b25a068255fbf176b",
+  "id": "54ee8a5ce23a5b088810889f72ef8c35cd9a2030",
   "article_ids": [
-   "cba8b5acded28dd5e052154b25a068255fbf176b",
-   "f12275875045f76a4e07ed6265b6c79a6c529399",
-   "b850d36fd81b8931708410105bc7a8b53d5e8073"
-  ],
-  "lead_article_id": "cba8b5acded28dd5e052154b25a068255fbf176b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-protest-coventry-cunha-35016599",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United star Matheus Cunha shares true thoughts on 'common' fan protest",
-  "headline": "Man United star Matheus Cunha shares true thoughts on 'common' fan protest",
-  "rewritten": false,
-  "description": "Matheus Cunha laughed when discussing the Manchester United protest",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.0912,
-  "first_seen": "2026-12-05T19:05:39Z",
-  "last_updated": "2026-12-08T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "14b540894b8a288af8f009b10eb513c5c291c075",
-  "article_ids": [
-   "14b540894b8a288af8f009b10eb513c5c291c075",
-   "90fba454b831c24c2b47296fb0832081d944aa41",
-   "195b0775e820629fec8d19a785e050d77fd40e79",
-   "35db9532e658abbb84b83ab0511ef44d448f8ff1",
-   "9dc44b1702b49374242914c77ca701e512082d05",
-   "07e898a61fba2c64f8c484ba544ac2f8ea3a8599",
-   "3e99148b7253f5d66c78f009e3d89d8a6af847e5",
-   "ba97fa0df41bd6a09bb6cdc486826daeb508579f",
-   "0f853a2f101b00bff8bc775a9143e8eca75389d3",
    "54ee8a5ce23a5b088810889f72ef8c35cd9a2030",
    "a8620b29dcf68b50a6f980ecdd5e47203e40a44c"
   ],
-  "lead_article_id": "14b540894b8a288af8f009b10eb513c5c291c075",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cmy0xdvy2g7yo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Protest at Manchester United's training ground",
-  "headline": "Protest at Manchester United's training ground",
+  "lead_article_id": "54ee8a5ce23a5b088810889f72ef8c35cd9a2030",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-update-after-man-arrested-35023154",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
+  "headline": "Police update after man arrested in disturbance outside Manchester United's Carrington training ground",
   "rewritten": false,
-  "description": "Hugh Ferris on the protests at Manchester United's Carrington training ground",
+  "description": "It comes following a protest outside Manchester United's Carrington training complex",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 3,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.085488,
+  "score": 0.031428,
   "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-08T11:54:38Z",
   "pulse": [
@@ -996,76 +1242,37 @@
   ]
  },
  {
-  "id": "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
+  "id": "406bfb0706ee4b7118b258d74de7f9e60f29d6d6",
   "article_ids": [
-   "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
-   "ef6f679a38a21aea526131d71be8d501f3a2a0ae",
-   "e2f09a0193a5829ea51a419368e5b18b7ce89400",
-   "b211d048c9eaf6583f562febf002088f22afff75",
-   "142fdfc62fd0cd3cd59219438ad70b3535ebaba8",
+   "406bfb0706ee4b7118b258d74de7f9e60f29d6d6",
+   "23c1b9ef9ffe18ea0182b714a7451fae5b5f7a50",
    "20d71073fe3f30f893bb49a73b8d38095e49738b",
-   "915aa00a3fc3180936acb0e0889ddf7ba01adf40",
-   "4f24ff0921194536355df73f7ee15500224daa2e",
-   "0a08cc31a767eac71dfdf049e50fc878a37b9460",
-   "493c286cea11783ca08a3709adb13657184a10dc",
-   "54a2d37cb1aa7c334797a47fc4ce7b4fa7a6ed74",
-   "798cdd5c2450e4fa0d9a7e01d402a0569f245db3",
-   "02063168111d81f779f2ce50c284c83ef4798a87"
+   "dc39c6ae7ffb8bd6d14520986629b9d6b439f8be",
+   "e9443ec423e3172fc8a19262faea8c651cb67513",
+   "56718f52d70a9dd829f961c0380cbd5ec00ac5c3",
+   "9a3d90a0b6f56a3f0b025e78faf18a8c688c33e8",
+   "c38c50262eea5824d7c94dd280ecea13d7333bb2",
+   "867866bfc58071a37ed3606894a399142c7438a7"
   ],
-  "lead_article_id": "c6df44cbd69570a656eb9b9b06ab47c4d44a2882",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/frank-lampard-speaks-out-after-35015818",
+  "lead_article_id": "406bfb0706ee4b7118b258d74de7f9e60f29d6d6",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-mauricio-pochettino-owners-35017063",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Frank Lampard speaks out after Man United protest causes delay and issues simple refusal",
-  "headline": "Frank Lampard speaks out after Man United protest causes delay and issues simple refusal",
+  "original_headline": "Man United latest: Mauricio Pochettino sends telling message to fans as boss plays blame game",
+  "headline": "Man United latest: Mauricio Pochettino sends telling message to fans as boss plays blame game",
   "rewritten": false,
-  "description": "Coventry manager Frank Lampard reacted after his side's 3-1 defeat to Man Utd in the Premier League.",
+  "description": "Mauricio Pochettino claimed his first Manchester United win as his team beat Coventry City 3-1, though the match was delayed by fan protests",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "Manchester United | The Guardian",
+   "Stretty News"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [],
-  "score": 0.079746,
-  "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-08T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "39ca16f8a9faadb4c224b89d057c136eac067e45",
-  "article_ids": [
-   "39ca16f8a9faadb4c224b89d057c136eac067e45",
-   "3b4913bdbeeca011710247e6704428afd065568c",
-   "a21ca0a7e32900a27eb7291f3f193ecd06c82a5c",
-   "ab693781c81cd75db8e129d6a7f7ef127548a926"
-  ],
-  "lead_article_id": "39ca16f8a9faadb4c224b89d057c136eac067e45",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-boss-mauricio-pochettino-35016545",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
-  "headline": "Manchester United boss Mauricio Pochettino slams Premier League over Leny Yoro injury",
-  "rewritten": false,
-  "description": "Man Utd defender Leny Yoro picked up a hamstring injury at the start of the delayed game against Coventry after a shorter warm-up.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.039484,
-  "first_seen": "2026-12-05T19:59:42Z",
-  "last_updated": "2026-12-07T15:00:03Z",
+  "score": 0.024606,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-07T16:03:11Z",
   "pulse": [
    0,
    0,
@@ -1080,23 +1287,28 @@
  {
   "id": "e126cbe8ca1614ee847806bb5a6bcc476912a2ca",
   "article_ids": [
+   "142fdfc62fd0cd3cd59219438ad70b3535ebaba8",
+   "493c286cea11783ca08a3709adb13657184a10dc",
+   "54a2d37cb1aa7c334797a47fc4ce7b4fa7a6ed74",
+   "798cdd5c2450e4fa0d9a7e01d402a0569f245db3",
    "e126cbe8ca1614ee847806bb5a6bcc476912a2ca"
   ],
-  "lead_article_id": "e126cbe8ca1614ee847806bb5a6bcc476912a2ca",
-  "url": "https://www.theguardian.com/commentisfree/2026/dec/07/manchester-united-protests-football-tale-of-our-times",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Exploitation, discontent, rebellion: the Manchester United protests go beyond football and have become a tale for our times | Jonathan Liew",
-  "headline": "Exploitation, discontent, rebellion: the Manchester United protests go beyond football and have become a tale for our times | Jonathan Liew",
+  "lead_article_id": "142fdfc62fd0cd3cd59219438ad70b3535ebaba8",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-players-showed-true-35015848",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United players showed their true colours with protest reaction",
+  "headline": "Manchester United players showed their true colours with protest reaction",
   "rewritten": false,
-  "description": "This is an age when people feel anger and powerlessness. It manifested this time among sports fans, but where next?",
+  "description": "Man Utd comfortably won 3-1 against Coventry in the Premier League, overcoming a delayed kick-off after protests.",
   "outlets": [
+   "MEN - Manchester United FC",
    "Manchester United | The Guardian"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.038969,
-  "first_seen": "2026-12-07T17:14:42Z",
+  "score": 0.014513,
+  "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-07T17:14:42Z",
   "pulse": [
    0,
@@ -1127,49 +1339,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.035013,
+  "score": 0.009579,
   "first_seen": "2026-12-07T16:00:34Z",
   "last_updated": "2026-12-07T16:00:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "53f36270e72c19940ba10c363582d23a6f683e49",
-  "article_ids": [
-   "53f36270e72c19940ba10c363582d23a6f683e49",
-   "512072d930e1fcb6c6ceb9d3e43c1a32f964e2c3",
-   "18e5b5a3124c74accc52e573baa725484ff39503",
-   "edaeb31812584751b4db00817a14f8a6a78a2227",
-   "22e8e2dd5fdcbd2dccd80b874409a4ba2901eddc",
-   "1dc06d8c42ff24a2d3917a89b56cbf714a3e351e",
-   "12f3466b9981b9b1487355260aeb280ee6dda167"
-  ],
-  "lead_article_id": "53f36270e72c19940ba10c363582d23a6f683e49",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/what-happen-manchester-united-vs-35015408",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What will happen if the Manchester United vs Coventry game is abandoned?",
-  "headline": "What will happen if the Manchester United vs Coventry game is abandoned?",
-  "rewritten": false,
-  "description": "The game, which was set to kick off at 3pm, has now been pushed back",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.027494,
-  "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-07T16:10:45Z",
   "pulse": [
    0,
    0,
@@ -1199,7 +1371,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024336,
+  "score": 0.006658,
   "first_seen": "2026-12-07T11:48:40Z",
   "last_updated": "2026-12-07T11:48:40Z",
   "pulse": [
@@ -1231,7 +1403,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014709,
+  "score": 0.004024,
   "first_seen": "2026-12-07T06:00:00Z",
   "last_updated": "2026-12-07T06:00:00Z",
   "pulse": [
@@ -1264,7 +1436,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012994,
+  "score": 0.003555,
   "first_seen": "2026-12-06T10:39:31Z",
   "last_updated": "2026-12-07T13:31:28Z",
   "pulse": [
@@ -1296,7 +1468,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007873,
+  "score": 0.002154,
   "first_seen": "2026-12-06T22:47:10Z",
   "last_updated": "2026-12-06T22:47:10Z",
   "pulse": [
@@ -1328,45 +1500,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007021,
+  "score": 0.001921,
   "first_seen": "2026-12-06T21:27:53Z",
   "last_updated": "2026-12-06T21:27:53Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9731940fa12a72481d246026eb3b4b07f14c3780",
-  "article_ids": [
-   "9731940fa12a72481d246026eb3b4b07f14c3780",
-   "3fa2f65589e3b73942a23174ac351853622d32a1",
-   "23c1b9ef9ffe18ea0182b714a7451fae5b5f7a50"
-  ],
-  "lead_article_id": "9731940fa12a72481d246026eb3b4b07f14c3780",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-coventry-protest-fernandes-35015808",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
-  "headline": "Bruno Fernandes breaks silence with apology after Man United fans delayed Coventry kick-off",
-  "rewritten": false,
-  "description": "Manchester United captain Bruno Fernandes has broken his silence after his side's match against Coventry City was delayed following fan protests",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.004877,
-  "first_seen": "2026-12-02T23:47:29Z",
-  "last_updated": "2026-12-06T07:28:49Z",
   "pulse": [
    0,
    0,
@@ -1396,7 +1532,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003271,
+  "score": 0.000895,
   "first_seen": "2026-12-06T12:38:52Z",
   "last_updated": "2026-12-06T12:38:52Z",
   "pulse": [
@@ -1428,7 +1564,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002099,
+  "score": 0.000574,
   "first_seen": "2026-12-06T07:31:37Z",
   "last_updated": "2026-12-06T07:31:37Z",
   "pulse": [
@@ -1460,139 +1596,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001839,
+  "score": 0.000503,
   "first_seen": "2026-12-06T06:00:00Z",
   "last_updated": "2026-12-06T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "18636aec2e73ebede84b265557634386de00e7d6",
-  "article_ids": [
-   "18636aec2e73ebede84b265557634386de00e7d6"
-  ],
-  "lead_article_id": "18636aec2e73ebede84b265557634386de00e7d6",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35013798",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham already called for Glazers to sell as Man United legend backed for takeover",
-  "headline": "David Beckham already called for Glazers to sell as Man United legend backed for takeover",
-  "rewritten": false,
-  "description": "David Beckham has left the door open to a potential takeover bid for Manchester United after calling for the Glazers to sell up.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001686,
-  "first_seen": "2026-12-03T13:44:19Z",
-  "last_updated": "2026-12-06T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "28ce4bb964b3bb6b7f8cab04215654873e0611fa",
-  "article_ids": [
-   "28ce4bb964b3bb6b7f8cab04215654873e0611fa"
-  ],
-  "lead_article_id": "28ce4bb964b3bb6b7f8cab04215654873e0611fa",
-  "url": "https://www.bbc.co.uk/sport/football/videos/crz6qeepn540o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'There was hunger, there was grit', hails Man Utd fan",
-  "headline": "'There was hunger, there was grit', hails Man Utd fan",
-  "rewritten": false,
-  "description": "Man Utd fan Beth Tucker was delighted with her side's 3-1 win over Coventry City.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000901,
-  "first_seen": "2026-12-05T21:45:51Z",
-  "last_updated": "2026-12-05T21:45:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "996190234b5041365bebb73ad8716e83333fceee",
-  "article_ids": [
-   "996190234b5041365bebb73ad8716e83333fceee"
-  ],
-  "lead_article_id": "996190234b5041365bebb73ad8716e83333fceee",
-  "url": "https://www.theguardian.com/football/2026/dec/05/jason-wilcoxs-directors-box-expendable-as-managers",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
-  "headline": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
-  "rewritten": false,
-  "description": "Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout “I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected former player said to me a couple of weeks ago.",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000774,
-  "first_seen": "2026-12-05T20:00:34Z",
-  "last_updated": "2026-12-05T20:00:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e727b259933e3f3e96b08aa15a4475b2f4937653",
-  "article_ids": [
-   "e727b259933e3f3e96b08aa15a4475b2f4937653",
-   "e01f849f9c56eb3b6dde4283c96605b223e24ed8",
-   "5e08dc9be81e83494ed1f9de81d33bea4549e7c2"
-  ],
-  "lead_article_id": "e727b259933e3f3e96b08aa15a4475b2f4937653",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35015980",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Coventry as FOUR players get 8/10 in massive win",
-  "headline": "Manchester United player ratings vs Coventry as FOUR players get 8/10 in massive win",
-  "rewritten": false,
-  "description": "Man Utd landed just their second Premier League win of the season as they beat Coventry City 3-1 at Old Trafford.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000697,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-05T18:56:28Z",
   "pulse": [
    0,
    0,
