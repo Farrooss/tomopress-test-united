@@ -1,9 +1,171 @@
 [
  {
+  "id": "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
+  "article_ids": [
+   "989bec998c4f65e3c8909a45bd936f6b8dd7d991"
+  ],
+  "lead_article_id": "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-intends-buy-man-35041862",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "David Beckham 'intends to buy Man United' with club legend to restore winning culture",
+  "headline": "David Beckham 'intends to buy Man United' with club legend to restore winning culture",
+  "rewritten": false,
+  "description": "Manchester United legend Sir David Beckham has been tipped by many fans as a potential saviour for the club amidst the anger at the Glazers and Ineos' ownership",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.995127,
+  "first_seen": "2026-12-11T11:49:27Z",
+  "last_updated": "2026-12-11T11:49:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
+  "article_ids": [
+   "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b"
+  ],
+  "lead_article_id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-son-issues-ineos-35040744",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
+  "headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
+  "rewritten": false,
+  "description": "Mauricio Pochettino has walked into a huge challenge at Manchester United with the Reds sitting inside the relegation zone heading towards Christmas",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.934674,
+  "first_seen": "2026-12-11T09:39:15Z",
+  "last_updated": "2026-12-11T09:39:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "de70a693c239c407bbcd8f0debe1df26883e47dd",
+  "article_ids": [
+   "de70a693c239c407bbcd8f0debe1df26883e47dd"
+  ],
+  "lead_article_id": "de70a693c239c407bbcd8f0debe1df26883e47dd",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/eamonn-holmes-manchester-united-ferguson-35040471",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
+  "headline": "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
+  "rewritten": false,
+  "description": "Manchester United have led the tributes to lifelong fan Eamonn Holmes after he passed away at the age of 67, describing him as a 'friend of the club'",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.862826,
+  "first_seen": "2026-12-11T06:53:05Z",
+  "last_updated": "2026-12-11T06:53:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e54521446868d291b20f668b8d964c28be233a02",
+  "article_ids": [
+   "e54521446868d291b20f668b8d964c28be233a02"
+  ],
+  "lead_article_id": "e54521446868d291b20f668b8d964c28be233a02",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-sale-suspicion-raised-fresh-35039981",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
+  "headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
+  "rewritten": false,
+  "description": "Unrest among Manchester United fans with The Glazers' ownership of the club has heightened this season after a poor start to the season",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.817115,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-11T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8a36c7d68bb99cdd962de97d597786d45b171acd",
+  "article_ids": [
+   "8a36c7d68bb99cdd962de97d597786d45b171acd"
+  ],
+  "lead_article_id": "8a36c7d68bb99cdd962de97d597786d45b171acd",
+  "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Premier League: 10 things to look out for this weekend",
+  "headline": "Premier League: 10 things to look out for this weekend",
+  "rewritten": false,
+  "description": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest In previous years Fulham could rely on Harry Wilson to take down Brentford.",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.707817,
+  "first_seen": "2026-12-11T00:01:41Z",
+  "last_updated": "2026-12-11T00:01:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "cc2a400fda51e2c4ef717f2f54b0c01bff51404b",
   "article_ids": [
    "cc2a400fda51e2c4ef717f2f54b0c01bff51404b",
-   "382561dc427c1ea5f75330d06eb8f1f1a9b0a60d"
+   "382561dc427c1ea5f75330d06eb8f1f1a9b0a60d",
+   "755164956bb68fb4cb39309163c0317812c5beec",
+   "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2"
   ],
   "lead_article_id": "cc2a400fda51e2c4ef717f2f54b0c01bff51404b",
   "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo",
@@ -19,9 +181,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.045845,
+  "score": 0.707562,
   "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-10T16:08:35Z",
+  "last_updated": "2026-12-11T09:30:06Z",
   "pulse": [
    0,
    0,
@@ -51,12 +213,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.956162,
+  "score": 0.541397,
   "first_seen": "2026-12-10T20:54:41Z",
   "last_updated": "2026-12-10T20:54:41Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -66,26 +228,26 @@
   ]
  },
  {
-  "id": "24236b8be034187d5b3dad388223d84d11dcfd06",
+  "id": "ea4c22b0e040d74c3789ee2cf716955149e8de07",
   "article_ids": [
-   "24236b8be034187d5b3dad388223d84d11dcfd06"
+   "ea4c22b0e040d74c3789ee2cf716955149e8de07"
   ],
-  "lead_article_id": "24236b8be034187d5b3dad388223d84d11dcfd06",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-manchester-united-record-35038039",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United captain Bruno Fernandes has four games to claim new Premier League record",
-  "headline": "Man United captain Bruno Fernandes has four games to claim new Premier League record",
+  "lead_article_id": "ea4c22b0e040d74c3789ee2cf716955149e8de07",
+  "url": "https://strettynews.com/2026/12/10/bayern-and-slavia-chiefs-honour-the-busby-babes-at-manchesterplatz-on-match-day",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Bayern and Slavia chiefs honour the Busby Babes at Manchesterplatz on match day",
+  "headline": "Bayern and Slavia chiefs honour the Busby Babes at Manchesterplatz on match day",
   "rewritten": false,
-  "description": "Manchester United have four Premier League matches remaining in 2026, with another opportunity presenting itself to Bruno Fernandes",
+  "description": "Bayern president Herbert Hainer and Slavia Prague chief executive Martin Riha laid flowers together at the Munich memorial to the Busby Babes on the morning their clubs met.",
   "outlets": [
-   "MEN - Manchester United FC"
+   "Stretty News"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.806094,
-  "first_seen": "2026-12-10T15:00:00Z",
-  "last_updated": "2026-12-10T15:00:00Z",
+  "score": 0.478123,
+  "first_seen": "2026-12-10T19:28:37Z",
+  "last_updated": "2026-12-10T19:28:37Z",
   "pulse": [
    0,
    0,
@@ -116,9 +278,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.786483,
+  "score": 0.352965,
   "first_seen": "2026-12-10T14:08:50Z",
   "last_updated": "2026-12-10T16:53:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "24236b8be034187d5b3dad388223d84d11dcfd06",
+  "article_ids": [
+   "24236b8be034187d5b3dad388223d84d11dcfd06"
+  ],
+  "lead_article_id": "24236b8be034187d5b3dad388223d84d11dcfd06",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/bruno-fernandes-manchester-united-record-35038039",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United captain Bruno Fernandes has four games to claim new Premier League record",
+  "headline": "Man United captain Bruno Fernandes has four games to claim new Premier League record",
+  "rewritten": false,
+  "description": "Manchester United have four Premier League matches remaining in 2026, with another opportunity presenting itself to Bruno Fernandes",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.324398,
+  "first_seen": "2026-12-10T15:00:00Z",
+  "last_updated": "2026-12-10T15:00:00Z",
   "pulse": [
    0,
    0,
@@ -148,7 +342,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.760918,
+  "score": 0.272857,
   "first_seen": "2026-12-10T13:00:11Z",
   "last_updated": "2026-12-10T13:00:11Z",
   "pulse": [
@@ -180,7 +374,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.760851,
+  "score": 0.272785,
   "first_seen": "2026-12-10T13:00:00Z",
   "last_updated": "2026-12-10T13:00:00Z",
   "pulse": [
@@ -212,7 +406,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.743664,
+  "score": 0.254713,
   "first_seen": "2026-12-10T12:12:32Z",
   "last_updated": "2026-12-10T12:12:32Z",
   "pulse": [
@@ -244,7 +438,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.710794,
+  "score": 0.222409,
   "first_seen": "2026-12-10T10:38:37Z",
   "last_updated": "2026-12-10T10:38:37Z",
   "pulse": [
@@ -276,92 +470,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.680399,
+  "score": 0.210696,
   "first_seen": "2026-12-10T10:01:09Z",
   "last_updated": "2026-12-10T10:01:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "269d88074f8975eed202e595562da3c2868118c0",
-  "article_ids": [
-   "269d88074f8975eed202e595562da3c2868118c0",
-   "d14c3c65c1abd1f853062996e47f0b3522b8b18e",
-   "63f1a1c645ee53f326a5d53adf0f15d49a1c89db",
-   "bc5894093e4c87c5357dc82e71ab9cdf5712bdc4",
-   "2b54d9656eeb864715c5c200f17c5ca0a59b7107",
-   "b55f31a2b39dd76656ea05a3148b49f8d889b3fb",
-   "d41322a24f22e80ed49e41e56a1b4e01a51cde05",
-   "b529867352c2992d51e6ecd87aacf2d0f3081772",
-   "5294a27fb7e9954fd1f0b7ae7c77760dada3f479",
-   "6a9dcc392700b73b4c7d67ac6f0c59951dea5782",
-   "22823f2b79e9b249f83c9b75f8a64b950c0c9a99",
-   "9e65ec06490069e4a63001a8b8d2edb1e4396d61",
-   "7c6523b958a940188d993e872700a05ef829d139",
-   "8a8757cbd13c2e2c9faf370bb0f75b112e8ffc8c",
-   "33d547081ead920bcac817008013e1778c7d46cf",
-   "e75a661563c1f59ce2e3433681af42c139093d10",
-   "6352b7d393fd843f38d53de4640d8161705b969f"
-  ],
-  "lead_article_id": "269d88074f8975eed202e595562da3c2868118c0",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-27-man-training-35020068",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
-  "headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
-  "rewritten": false,
-  "description": "Man Utd have trained at Carrington ahead of Mauricio Pochettino's first Champions League game at Old Trafford against RB Leipzig.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 4,
-  "topics": [],
-  "score": 0.56253,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-09T21:59:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4d9a81451b0bfdd291d52c9cfe0e029ea01f20e0",
-  "article_ids": [
-   "4d9a81451b0bfdd291d52c9cfe0e029ea01f20e0"
-  ],
-  "lead_article_id": "4d9a81451b0bfdd291d52c9cfe0e029ea01f20e0",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-utd-transfer-news-offer-35024940",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Get even more Manchester United transfer news & analysis for £1 with our Winter Sale",
-  "headline": "Get even more Manchester United transfer news & analysis for £1 with our Winter Sale",
-  "rewritten": false,
-  "description": "Get ready for the January transfer window with our comprehensive Premium Man Utd coverage on offer for £1 for 4 months",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.480317,
-  "first_seen": "2026-12-10T06:00:00Z",
-  "last_updated": "2026-12-10T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -393,9 +504,96 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.403047,
+  "score": 0.200892,
   "first_seen": "2026-12-09T15:00:00Z",
   "last_updated": "2026-12-10T18:42:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4d9a81451b0bfdd291d52c9cfe0e029ea01f20e0",
+  "article_ids": [
+   "4d9a81451b0bfdd291d52c9cfe0e029ea01f20e0"
+  ],
+  "lead_article_id": "4d9a81451b0bfdd291d52c9cfe0e029ea01f20e0",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-utd-transfer-news-offer-35024940",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Get even more Manchester United transfer news & analysis for £1 with our Winter Sale",
+  "headline": "Get even more Manchester United transfer news & analysis for £1 with our Winter Sale",
+  "rewritten": false,
+  "description": "Get ready for the January transfer window with our comprehensive Premium Man Utd coverage on offer for £1 for 4 months",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.148737,
+  "first_seen": "2026-12-10T06:00:00Z",
+  "last_updated": "2026-12-10T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "269d88074f8975eed202e595562da3c2868118c0",
+  "article_ids": [
+   "269d88074f8975eed202e595562da3c2868118c0",
+   "d14c3c65c1abd1f853062996e47f0b3522b8b18e",
+   "3a1ca1336efecd038b2a0a3e833b5b14d32fe497",
+   "63f1a1c645ee53f326a5d53adf0f15d49a1c89db",
+   "bc5894093e4c87c5357dc82e71ab9cdf5712bdc4",
+   "569ec8132e774d2b9303c81ea8ebb663c122c85a",
+   "3187b3eedce73172e5a3e384195362a2f765f0b1",
+   "2b54d9656eeb864715c5c200f17c5ca0a59b7107",
+   "57d88a40a073e159668468ccbb781ffc6d685436",
+   "651ccdad6da0cf9c55eddf019ae73672a06347f5",
+   "b55f31a2b39dd76656ea05a3148b49f8d889b3fb",
+   "d41322a24f22e80ed49e41e56a1b4e01a51cde05",
+   "4e0e07399d9ce1e201a2fea0998068b15e241c17",
+   "5294a27fb7e9954fd1f0b7ae7c77760dada3f479",
+   "6a9dcc392700b73b4c7d67ac6f0c59951dea5782",
+   "22823f2b79e9b249f83c9b75f8a64b950c0c9a99",
+   "9e65ec06490069e4a63001a8b8d2edb1e4396d61",
+   "7c6523b958a940188d993e872700a05ef829d139",
+   "59239dae5bf4ca626138dece6dadb70c88ebdd0a",
+   "e75a661563c1f59ce2e3433681af42c139093d10",
+   "6352b7d393fd843f38d53de4640d8161705b969f"
+  ],
+  "lead_article_id": "269d88074f8975eed202e595562da3c2868118c0",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-27-man-training-35020068",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
+  "headline": "Manchester United training squad vs RB Leipzig confirmed as key men absent",
+  "rewritten": false,
+  "description": "Man Utd have trained at Carrington ahead of Mauricio Pochettino's first Champions League game at Old Trafford against RB Leipzig.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 0.122055,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-09T21:59:33Z",
   "pulse": [
    0,
    0,
@@ -425,7 +623,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.23546,
+  "score": 0.072913,
   "first_seen": "2026-12-09T21:46:19Z",
   "last_updated": "2026-12-09T21:46:19Z",
   "pulse": [
@@ -459,7 +657,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.213219,
+  "score": 0.066026,
   "first_seen": "2026-12-09T12:31:18Z",
   "last_updated": "2026-12-09T12:38:52Z",
   "pulse": [
@@ -491,7 +689,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.21152,
+  "score": 0.0655,
   "first_seen": "2026-12-09T20:32:04Z",
   "last_updated": "2026-12-09T20:32:04Z",
   "pulse": [
@@ -525,49 +723,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.202102,
+  "score": 0.062584,
   "first_seen": "2026-12-09T12:00:00Z",
   "last_updated": "2026-12-09T12:00:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
-  "article_ids": [
-   "e9443ec423e3172fc8a19262faea8c651cb67513",
-   "56718f52d70a9dd829f961c0380cbd5ec00ac5c3",
-   "9a3d90a0b6f56a3f0b025e78faf18a8c688c33e8",
-   "c38c50262eea5824d7c94dd280ecea13d7333bb2",
-   "867866bfc58071a37ed3606894a399142c7438a7",
-   "20cef09f38023e0883299745e7ce2eeda0c2bd00",
-   "2bc8ef5136e1583d01a0cb243517ba6cb0309007"
-  ],
-  "lead_article_id": "e9443ec423e3172fc8a19262faea8c651cb67513",
-  "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League: 10 talking points from the weekend’s action",
-  "headline": "Premier League: 10 talking points from the weekend’s action",
-  "rewritten": false,
-  "description": "Manchester United win after standoff with fans, City stay stuck in purgatory and Sunderland fans’ derby joy is soured Premier League table | Top scorers | Get Football Daily Mauricio Pochettino showed fine leadership on…",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.195819,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-10T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -597,9 +755,48 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.193507,
+  "score": 0.059922,
   "first_seen": "2026-12-09T19:30:26Z",
   "last_updated": "2026-12-09T19:30:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
+  "article_ids": [
+   "867866bfc58071a37ed3606894a399142c7438a7",
+   "6f71e7d21e9008b9f124b4f53ace85006cd1528a",
+   "b529867352c2992d51e6ecd87aacf2d0f3081772",
+   "8a8757cbd13c2e2c9faf370bb0f75b112e8ffc8c",
+   "33d547081ead920bcac817008013e1778c7d46cf",
+   "8cd696f72775f8195fbd8d5b413cb8e745f0b1b2",
+   "2bc8ef5136e1583d01a0cb243517ba6cb0309007"
+  ],
+  "lead_article_id": "867866bfc58071a37ed3606894a399142c7438a7",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-happened-manchester-united-meeting-35021996",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What happened at Manchester United meeting that pleased Mauricio Pochettino",
+  "headline": "What happened at Manchester United meeting that pleased Mauricio Pochettino",
+  "rewritten": false,
+  "description": "Man Utd landed their first win under new boss Mauricio Pochettino on Saturday and the Argentine can already sense a shift in mood.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.059422,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-10T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -629,43 +826,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.151911,
+  "score": 0.047041,
   "first_seen": "2026-12-09T16:42:50Z",
   "last_updated": "2026-12-09T16:42:50Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6f71e7d21e9008b9f124b4f53ace85006cd1528a",
-  "article_ids": [
-   "6f71e7d21e9008b9f124b4f53ace85006cd1528a",
-   "8cd696f72775f8195fbd8d5b413cb8e745f0b1b2"
-  ],
-  "lead_article_id": "6f71e7d21e9008b9f124b4f53ace85006cd1528a",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Pochettino's attacking tactics need time but early signs impressive",
-  "headline": "Pochettino's attacking tactics need time but early signs impressive",
-  "rewritten": false,
-  "description": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.144474,
-  "first_seen": "2026-12-07T16:03:11Z",
-  "last_updated": "2026-12-09T12:00:00Z",
   "pulse": [
    0,
    0,
@@ -695,7 +858,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.134357,
+  "score": 0.041606,
   "first_seen": "2026-12-09T15:17:48Z",
   "last_updated": "2026-12-09T15:17:48Z",
   "pulse": [
@@ -727,7 +890,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.097661,
+  "score": 0.030242,
   "first_seen": "2026-12-09T11:36:54Z",
   "last_updated": "2026-12-09T11:36:54Z",
   "pulse": [
@@ -760,7 +923,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.082488,
+  "score": 0.025544,
   "first_seen": "2026-12-09T08:02:43Z",
   "last_updated": "2026-12-09T10:28:36Z",
   "pulse": [
@@ -792,7 +955,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.068826,
+  "score": 0.021313,
   "first_seen": "2026-12-09T07:34:35Z",
   "last_updated": "2026-12-09T07:34:35Z",
   "pulse": [
@@ -824,50 +987,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.065474,
+  "score": 0.020275,
   "first_seen": "2026-12-09T07:00:00Z",
   "last_updated": "2026-12-09T07:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "12f3466b9981b9b1487355260aeb280ee6dda167",
-  "article_ids": [
-   "12f3466b9981b9b1487355260aeb280ee6dda167",
-   "3a1ca1336efecd038b2a0a3e833b5b14d32fe497",
-   "569ec8132e774d2b9303c81ea8ebb663c122c85a",
-   "3187b3eedce73172e5a3e384195362a2f765f0b1",
-   "57d88a40a073e159668468ccbb781ffc6d685436",
-   "651ccdad6da0cf9c55eddf019ae73672a06347f5",
-   "4e0e07399d9ce1e201a2fea0998068b15e241c17",
-   "59239dae5bf4ca626138dece6dadb70c88ebdd0a"
-  ],
-  "lead_article_id": "12f3466b9981b9b1487355260aeb280ee6dda167",
-  "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
-  "headline": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
-  "rewritten": false,
-  "description": "Mauricio Pochettino: ‘We are going to follow our plan’ Leny Yoro sustained muscle injury against Coventry Manchester United will not alter travel plans despite their win against Coventry on Saturday being delayed by 95…",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.054746,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-08T23:51:39Z",
   "pulse": [
    0,
    0,
@@ -901,7 +1023,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.051836,
+  "score": 0.016052,
   "first_seen": "2026-12-05T19:59:42Z",
   "last_updated": "2026-12-09T12:00:47Z",
   "pulse": [
@@ -934,7 +1056,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.047062,
+  "score": 0.014574,
   "first_seen": "2026-12-08T23:34:04Z",
   "last_updated": "2026-12-09T05:00:00Z",
   "pulse": [
@@ -967,7 +1089,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.04383,
+  "score": 0.013573,
   "first_seen": "2026-12-08T08:59:42Z",
   "last_updated": "2026-12-09T11:03:16Z",
   "pulse": [
@@ -1000,7 +1122,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.039403,
+  "score": 0.012202,
   "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-09T05:30:00Z",
   "pulse": [
@@ -1032,7 +1154,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.029486,
+  "score": 0.009131,
   "first_seen": "2026-12-08T21:47:35Z",
   "last_updated": "2026-12-08T21:47:35Z",
   "pulse": [
@@ -1064,7 +1186,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028531,
+  "score": 0.008835,
   "first_seen": "2026-12-08T21:24:46Z",
   "last_updated": "2026-12-08T21:24:46Z",
   "pulse": [
@@ -1096,7 +1218,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025047,
+  "score": 0.007756,
   "first_seen": "2026-12-08T19:54:36Z",
   "last_updated": "2026-12-08T19:54:36Z",
   "pulse": [
@@ -1128,7 +1250,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.023158,
+  "score": 0.007171,
   "first_seen": "2026-12-08T19:00:18Z",
   "last_updated": "2026-12-08T19:00:18Z",
   "pulse": [
@@ -1160,7 +1282,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.021366,
+  "score": 0.006616,
   "first_seen": "2026-12-08T18:04:31Z",
   "last_updated": "2026-12-08T18:04:31Z",
   "pulse": [
@@ -1192,7 +1314,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019003,
+  "score": 0.005885,
   "first_seen": "2026-12-08T16:43:21Z",
   "last_updated": "2026-12-08T16:43:21Z",
   "pulse": [
@@ -1226,7 +1348,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.015257,
+  "score": 0.004725,
   "first_seen": "2026-12-07T19:13:05Z",
   "last_updated": "2026-12-08T08:08:34Z",
   "pulse": [
@@ -1262,7 +1384,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.013352,
+  "score": 0.004135,
   "first_seen": "2026-12-07T14:18:52Z",
   "last_updated": "2026-12-08T10:16:54Z",
   "pulse": [
@@ -1294,7 +1416,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011969,
+  "score": 0.003706,
   "first_seen": "2026-12-08T11:23:13Z",
   "last_updated": "2026-12-08T11:23:13Z",
   "pulse": [
@@ -1328,7 +1450,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.010908,
+  "score": 0.003378,
   "first_seen": "2026-12-05T19:05:39Z",
   "last_updated": "2026-12-08T04:00:00Z",
   "pulse": [
@@ -1360,7 +1482,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010677,
+  "score": 0.003306,
   "first_seen": "2026-12-08T10:04:08Z",
   "last_updated": "2026-12-08T10:04:08Z",
   "pulse": [
@@ -1392,7 +1514,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009842,
+  "score": 0.003048,
   "first_seen": "2026-12-08T09:07:45Z",
   "last_updated": "2026-12-08T09:07:45Z",
   "pulse": [
@@ -1424,7 +1546,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008749,
+  "score": 0.002709,
   "first_seen": "2026-12-08T07:46:14Z",
   "last_updated": "2026-12-08T07:46:14Z",
   "pulse": [
@@ -1457,9 +1579,45 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007327,
+  "score": 0.002269,
   "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-08T11:54:38Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "12f3466b9981b9b1487355260aeb280ee6dda167",
+  "article_ids": [
+   "798cdd5c2450e4fa0d9a7e01d402a0569f245db3",
+   "c38c50262eea5824d7c94dd280ecea13d7333bb2",
+   "12f3466b9981b9b1487355260aeb280ee6dda167"
+  ],
+  "lead_article_id": "798cdd5c2450e4fa0d9a7e01d402a0569f245db3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-consider-change-pre-35021770",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United consider change of pre-match routine after protests with UEFA meeting due",
+  "headline": "Manchester United consider change of pre-match routine after protests with UEFA meeting due",
+  "rewritten": false,
+  "description": "Man Utd saw their pre-match routine thrown into chaos on Saturday when protesters stopped the team coach from leaving the club's Carrington training ground.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.002091,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-07T16:10:45Z",
   "pulse": [
    0,
    0,
@@ -1475,7 +1633,8 @@
   "id": "ee90c68b5e37d0e0faea4840b1ad2e90212c2e96",
   "article_ids": [
    "ee90c68b5e37d0e0faea4840b1ad2e90212c2e96",
-   "02063168111d81f779f2ce50c284c83ef4798a87"
+   "02063168111d81f779f2ce50c284c83ef4798a87",
+   "20cef09f38023e0883299745e7ce2eeda0c2bd00"
   ],
   "lead_article_id": "ee90c68b5e37d0e0faea4840b1ad2e90212c2e96",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/saudi-consortium-exploring-man-united-35020741",
@@ -1490,9 +1649,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004663,
-  "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-08T06:00:00Z",
+  "score": 0.002037,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-08T11:57:26Z",
   "pulse": [
    0,
    0,
@@ -1522,7 +1681,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002485,
+  "score": 0.00077,
   "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-07T17:14:42Z",
   "pulse": [
@@ -1554,140 +1713,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002233,
+  "score": 0.000691,
   "first_seen": "2026-12-07T16:00:34Z",
   "last_updated": "2026-12-07T16:00:34Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "493c286cea11783ca08a3709adb13657184a10dc",
-  "article_ids": [
-   "493c286cea11783ca08a3709adb13657184a10dc",
-   "0f853a2f101b00bff8bc775a9143e8eca75389d3",
-   "54a2d37cb1aa7c334797a47fc4ce7b4fa7a6ed74",
-   "798cdd5c2450e4fa0d9a7e01d402a0569f245db3"
-  ],
-  "lead_article_id": "493c286cea11783ca08a3709adb13657184a10dc",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-protests-leipzig-coventry-35019304",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United protests could happen again this week after fans made demand clear",
-  "headline": "Man United protests could happen again this week after fans made demand clear",
-  "rewritten": false,
-  "description": "Manchester United's win against Coventry City in the Premier League on Saturday was disrupted by fan protests and the chaos may not be over",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001597,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-07T15:42:32Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "dd969a51778959908481ee4e52046cd265274f3e",
-  "article_ids": [
-   "dd969a51778959908481ee4e52046cd265274f3e"
-  ],
-  "lead_article_id": "dd969a51778959908481ee4e52046cd265274f3e",
-  "url": "https://strettynews.com/2026/12/07/avram-glazer-sidesteps-sale-questions-as-glazers-reportedly-seek-almost-8-billion",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Avram Glazer sidesteps sale questions as Glazers reportedly seek almost £8 billion",
-  "headline": "Avram Glazer sidesteps sale questions as Glazers reportedly seek almost £8 billion",
-  "rewritten": false,
-  "description": "Avram Glazer has spoken publicly since the Carrington blockade but would not engage on selling Manchester United.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001552,
-  "first_seen": "2026-12-07T11:48:40Z",
-  "last_updated": "2026-12-07T11:48:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "51741807b69926640733543ea7d7615debb14c96",
-  "article_ids": [
-   "51741807b69926640733543ea7d7615debb14c96"
-  ],
-  "lead_article_id": "51741807b69926640733543ea7d7615debb14c96",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-injury-35019152",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United receive huge injury boost with talented defender close to returning",
-  "headline": "Manchester United receive huge injury boost with talented defender close to returning",
-  "rewritten": false,
-  "description": "Man Utd youngster Godwill Kukokni has not played since picking up an injury in an academy fixture three months ago.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000938,
-  "first_seen": "2026-12-07T06:00:00Z",
-  "last_updated": "2026-12-07T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c6cae7becee762a483cab5644e3ad40f30a6c43f",
-  "article_ids": [
-   "c6cae7becee762a483cab5644e3ad40f30a6c43f"
-  ],
-  "lead_article_id": "c6cae7becee762a483cab5644e3ad40f30a6c43f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/wayne-rooney-celeb-kai-car-35019786",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
-  "headline": "Kai Rooney's first car worth £46k shows up dad Wayne after I'm A Celebrity tears",
-  "rewritten": false,
-  "description": "Kai Rooney has been spotted driving his first car, a £46,000 Audi, after passing his driving test - outdoing Manchester United legend dad Wayne",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000502,
-  "first_seen": "2026-12-06T22:47:10Z",
-  "last_updated": "2026-12-06T22:47:10Z",
   "pulse": [
    0,
    0,
