@@ -1,5 +1,75 @@
 [
  {
+  "id": "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
+  "article_ids": [
+   "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
+   "98d50a4c3e1981af9aa1adda76c8cca412629bce"
+  ],
+  "lead_article_id": "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
+  "url": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Premier League sides are falling short in the Champions League",
+  "headline": "Premier League sides are falling short in the Champions League",
+  "rewritten": false,
+  "description": "Premier League sides were winless in the Champions League for the first time since 2014",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.143811,
+  "first_seen": "2026-12-11T12:02:09Z",
+  "last_updated": "2026-12-13T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
+  "article_ids": [
+   "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
+   "10248855679449eeed050901fd579e793221c34b",
+   "946cc3b7d4336d1e307294836b716ef0bbce1e02",
+   "84f8bbef1a4b56582e0166018c9690b5cd938115"
+  ],
+  "lead_article_id": "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
+  "url": "https://www.bbc.co.uk/sport/football/videos/ck3rgy02reedo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
+  "headline": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
+  "rewritten": false,
+  "description": "BBC Sport explains why the unusual late kick-off time is being used for Crystal Palace's Premier League game against Manchester United game on Sunday.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.099955,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-13T07:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "cf0a69785d6dbb1f9a9be72676424baf3cc2ab0f",
   "article_ids": [
    "cf0a69785d6dbb1f9a9be72676424baf3cc2ab0f"
@@ -17,11 +87,119 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.944829,
+  "score": 0.616204,
   "first_seen": "2026-12-12T20:00:43Z",
   "last_updated": "2026-12-12T20:00:43Z",
   "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cc29feea38075708eb77398635cb183b3ce45984",
+  "article_ids": [
+   "cc29feea38075708eb77398635cb183b3ce45984",
+   "ef93fd92cc57f246c4aa92767186360a07332697",
+   "f7a327566a1477baae7287dbb75fadcc667373c9",
+   "0ee3c02319abbf3cbf1da1487fe5e629bc189955"
+  ],
+  "lead_article_id": "cc29feea38075708eb77398635cb183b3ce45984",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/frank-lampard-coventry-united-delay-35043819",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
+  "headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
+  "rewritten": false,
+  "description": "Coventry City are set to submit a dossier of their account of last weekend's dramatic delay to their Premier League clash with Manchester United, boss Frank Lampard confirmed",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.557071,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-12T20:39:08Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
+  "article_ids": [
+   "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
+   "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
+   "77099d0fdc6b85103a681417e30a6bedd86348a6",
+   "8bb09e0c166a2f9afaf5046596d45991e3f7fce9",
+   "fcdf26087c8f4af0f78ce78bdd0ea04724df2507",
+   "9f5d07e32659c6c4b8f8c8e1034f6e326cd9b720",
+   "43d01082e9c87b24a7c22b9c7c5583c9c0e36d25",
+   "3d6c502a17d7203a7c070dc7c643a022636a08d7"
+  ],
+  "lead_article_id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-son-issues-ineos-35040744",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
+  "headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
+  "rewritten": false,
+  "description": "Mauricio Pochettino has walked into a huge challenge at Manchester United with the Reds sitting inside the relegation zone heading towards Christmas",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.546461,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-13T07:39:01Z",
+  "pulse": [
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f56c0652bc95e954f6a3bd931f19e3b428125ecd",
+  "article_ids": [
+   "f56c0652bc95e954f6a3bd931f19e3b428125ecd"
+  ],
+  "lead_article_id": "f56c0652bc95e954f6a3bd931f19e3b428125ecd",
+  "url": "https://strettynews.com/2026/12/12/manchester-united-under-19s-drawn-away-to-porto-who-beat-city-and-liverpool-in-youth-league",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Manchester United Under-19s drawn away to Porto, who beat City and Liverpool, in Youth League",
+  "headline": "Manchester United Under-19s drawn away to Porto, who beat City and Liverpool, in Youth League",
+  "rewritten": false,
+  "description": "Manchester United's Under-19s face a one-off trip to Porto in the UEFA Youth League round of 32. Porto have already beaten both Manchester City and Liverpool this season, so Adam Lawrence's side face a demanding test.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.416075,
+  "first_seen": "2026-12-12T15:28:46Z",
+  "last_updated": "2026-12-12T15:28:46Z",
+  "pulse": [
+   0,
    0,
    0,
    0,
@@ -51,7 +229,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.942574,
+  "score": 0.386991,
   "first_seen": "2026-12-10T13:00:11Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -66,26 +244,26 @@
   ]
  },
  {
-  "id": "f56c0652bc95e954f6a3bd931f19e3b428125ecd",
+  "id": "3b163872d2cbcf1044c3df202467cfebc0c1bf04",
   "article_ids": [
-   "f56c0652bc95e954f6a3bd931f19e3b428125ecd"
+   "3b163872d2cbcf1044c3df202467cfebc0c1bf04"
   ],
-  "lead_article_id": "f56c0652bc95e954f6a3bd931f19e3b428125ecd",
-  "url": "https://strettynews.com/2026/12/12/manchester-united-under-19s-drawn-away-to-porto-who-beat-city-and-liverpool-in-youth-league",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Manchester United Under-19s drawn away to Porto, who beat City and Liverpool, in Youth League",
-  "headline": "Manchester United Under-19s drawn away to Porto, who beat City and Liverpool, in Youth League",
+  "lead_article_id": "3b163872d2cbcf1044c3df202467cfebc0c1bf04",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-verdict-manchester-35044700",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino gives verdict on Manchester United wonderkid and academy",
+  "headline": "Mauricio Pochettino gives verdict on Manchester United wonderkid and academy",
   "rewritten": false,
-  "description": "Manchester United's Under-19s face a one-off trip to Porto in the UEFA Youth League round of 32. Porto have already beaten both Manchester City and Liverpool this season, so Adam Lawrence's side face a demanding test.",
+  "description": "Mauricio Pochettino gave his verdict on Man Utd's academy after naming six young players on the bench this week.",
   "outlets": [
-   "Stretty News"
+   "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.828901,
-  "first_seen": "2026-12-12T15:28:46Z",
-  "last_updated": "2026-12-12T15:28:46Z",
+  "score": 0.307783,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
    0,
    0,
@@ -98,35 +276,28 @@
   ]
  },
  {
-  "id": "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
+  "id": "e54521446868d291b20f668b8d964c28be233a02",
   "article_ids": [
-   "8cd696f72775f8195fbd8d5b413cb8e745f0b1b2",
-   "e45782c6a99e067c02a9a0623bf5b777565af0ae",
-   "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
-   "77099d0fdc6b85103a681417e30a6bedd86348a6",
-   "8bb09e0c166a2f9afaf5046596d45991e3f7fce9",
-   "9f5d07e32659c6c4b8f8c8e1034f6e326cd9b720",
-   "9d0d15e91ddec42f39c1413d28697dbe6f8ee8f0",
-   "3b163872d2cbcf1044c3df202467cfebc0c1bf04"
+   "e54521446868d291b20f668b8d964c28be233a02",
+   "1b17f1bf189d2879681de90538792224b8732710",
+   "f2fc02273333bc747b8e1b63161e1c257c5d4b24"
   ],
-  "lead_article_id": "8cd696f72775f8195fbd8d5b413cb8e745f0b1b2",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/de-ligt-pochettino-man-united-35030660",
+  "lead_article_id": "e54521446868d291b20f668b8d964c28be233a02",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-sale-suspicion-raised-fresh-35039981",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
-  "headline": "Manchester United star reacts to Mauricio Pochettino's start as head coach - 'Not a magician'",
+  "original_headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
+  "headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
   "rewritten": false,
-  "description": "Mauricio Pochettino's Man Utd side were held to another draw in the Champions League on Tuesday night.",
+  "description": "Unrest among Manchester United fans with The Glazers' ownership of the club has heightened this season after a poor start to the season",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 3,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.601616,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-12T12:00:00Z",
+  "score": 0.218898,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-13T07:27:46Z",
   "pulse": [
    0,
    0,
@@ -156,9 +327,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.479759,
+  "score": 0.17525,
   "first_seen": "2026-12-12T05:30:00Z",
   "last_updated": "2026-12-12T05:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "26f07c59842a484c88371fe64dd0ddac74539ecd",
+  "article_ids": [
+   "26f07c59842a484c88371fe64dd0ddac74539ecd",
+   "9d0d15e91ddec42f39c1413d28697dbe6f8ee8f0"
+  ],
+  "lead_article_id": "26f07c59842a484c88371fe64dd0ddac74539ecd",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/how-bruno-fernandes-impressed-mauricio-35044613",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as one hour meeting held",
+  "headline": "How Bruno Fernandes has impressed Mauricio Pochettino at Manchester United as one hour meeting held",
+  "rewritten": false,
+  "description": "Man Utd captain Bruno Fernandes has made a big impact on new head coach Mauricio Pochettino over the last three weeks.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.163042,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-12T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -189,116 +393,13 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.327352,
+  "score": 0.119577,
   "first_seen": "2026-12-11T14:15:53Z",
   "last_updated": "2026-12-12T06:30:00Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e54521446868d291b20f668b8d964c28be233a02",
-  "article_ids": [
-   "e54521446868d291b20f668b8d964c28be233a02",
-   "1b17f1bf189d2879681de90538792224b8732710"
-  ],
-  "lead_article_id": "e54521446868d291b20f668b8d964c28be233a02",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-sale-suspicion-raised-fresh-35039981",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
-  "headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
-  "rewritten": false,
-  "description": "Unrest among Manchester United fans with The Glazers' ownership of the club has heightened this season after a poor start to the season",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.306217,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-12T21:16:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0
-  ]
- },
- {
-  "id": "cc29feea38075708eb77398635cb183b3ce45984",
-  "article_ids": [
-   "cc29feea38075708eb77398635cb183b3ce45984",
-   "ef93fd92cc57f246c4aa92767186360a07332697",
-   "f7a327566a1477baae7287dbb75fadcc667373c9"
-  ],
-  "lead_article_id": "cc29feea38075708eb77398635cb183b3ce45984",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/frank-lampard-coventry-united-delay-35043819",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
-  "headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
-  "rewritten": false,
-  "description": "Coventry City are set to submit a dossier of their account of last weekend's dramatic delay to their Premier League clash with Manchester United, boss Frank Lampard confirmed",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.294924,
-  "first_seen": "2026-12-11T14:27:36Z",
-  "last_updated": "2026-12-11T16:12:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "382561dc427c1ea5f75330d06eb8f1f1a9b0a60d",
-  "article_ids": [
-   "382561dc427c1ea5f75330d06eb8f1f1a9b0a60d",
-   "755164956bb68fb4cb39309163c0317812c5beec",
-   "43d01082e9c87b24a7c22b9c7c5583c9c0e36d25",
-   "0ee3c02319abbf3cbf1da1487fe5e629bc189955"
-  ],
-  "lead_article_id": "382561dc427c1ea5f75330d06eb8f1f1a9b0a60d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-glazer-takeover-35034845",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United news LIVE: Glazers get green light to sell club as two more players issue a response",
-  "headline": "Man United news LIVE: Glazers get green light to sell club as two more players issue a response",
-  "rewritten": false,
-  "description": "Manchester United are just days away from another crucial Premier League clash as bottom-placed Crystal Palace prepare to host Mauricio Pochettino's side",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.211235,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-12T20:39:08Z",
-  "pulse": [
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -324,7 +425,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.165659,
+  "score": 0.060513,
   "first_seen": "2026-12-11T17:13:38Z",
   "last_updated": "2026-12-11T17:13:38Z",
   "pulse": [
@@ -356,106 +457,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.142352,
+  "score": 0.051999,
   "first_seen": "2026-12-11T15:28:38Z",
   "last_updated": "2026-12-11T15:28:38Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
-  "article_ids": [
-   "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
-   "fcdf26087c8f4af0f78ce78bdd0ea04724df2507"
-  ],
-  "lead_article_id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-son-issues-ineos-35040744",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
-  "headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
-  "rewritten": false,
-  "description": "Mauricio Pochettino has walked into a huge challenge at Manchester United with the Reds sitting inside the relegation zone heading towards Christmas",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.126294,
-  "first_seen": "2026-12-11T09:39:15Z",
-  "last_updated": "2026-12-11T16:19:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
-  "article_ids": [
-   "1ec7c6d54baf61a1116a55d7e4033dea17bd615f"
-  ],
-  "lead_article_id": "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-telling-demand-35042502",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
-  "headline": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
-  "rewritten": false,
-  "description": "Man Utd head coach Mauricio Pochettino has told the club's injured players they need to spend 12 hours a day at Carrington.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.12525,
-  "first_seen": "2026-12-11T09:39:15Z",
-  "last_updated": "2026-12-11T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
-  "article_ids": [
-   "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd"
-  ],
-  "lead_article_id": "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
-  "url": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Premier League sides are falling short in the Champions League",
-  "headline": "Premier League sides are falling short in the Champions League",
-  "rewritten": false,
-  "description": "Premier League sides were winless in the Champions League for the first time since 2014",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.10565,
-  "first_seen": "2026-12-11T12:02:09Z",
-  "last_updated": "2026-12-11T12:02:09Z",
   "pulse": [
    0,
    0,
@@ -473,6 +477,7 @@
    "750687c0f68b5f9de403be0a5d95ef936ff7cdb1",
    "cd213218d16b414e8c64ab9248058470001ff614",
    "9bf2aa2f1f7a988867f18a2d4c4350c978d73d66",
+   "755164956bb68fb4cb39309163c0317812c5beec",
    "703aa70a09832a60b1867722a050180b99046d60",
    "dde6cf7c76e796eef020a5d7258271c6267a741d"
   ],
@@ -489,8 +494,8 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.102188,
-  "first_seen": "2026-12-09T15:00:00Z",
+  "score": 0.048786,
+  "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-12T14:36:41Z",
   "pulse": [
    0,
@@ -504,26 +509,27 @@
   ]
  },
  {
-  "id": "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
+  "id": "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
   "article_ids": [
-   "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2"
+   "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
+   "dd7f191a8270fbc91f642f0f90f5b5fceccd8586"
   ],
-  "lead_article_id": "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
-  "url": "https://www.bbc.co.uk/sport/football/videos/ck3rgy02reedo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
-  "headline": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
+  "lead_article_id": "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-intends-buy-man-35041862",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "David Beckham 'intends to buy Man United' with club legend to restore winning culture",
+  "headline": "David Beckham 'intends to buy Man United' with club legend to restore winning culture",
   "rewritten": false,
-  "description": "BBC Sport explains why the unusual late kick-off time is being used for Crystal Palace's Premier League game against Manchester United game on Sunday.",
+  "description": "Manchester United legend Sir David Beckham has been tipped by many fans as a potential saviour for the club amidst the anger at the Glazers and Ineos' ownership",
   "outlets": [
-   "BBC Sport"
+   "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.084823,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-11T09:30:06Z",
+  "score": 0.045042,
+  "first_seen": "2026-12-05T05:00:00Z",
+  "last_updated": "2026-12-11T14:49:02Z",
   "pulse": [
    0,
    0,
@@ -553,43 +559,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.067614,
+  "score": 0.024699,
   "first_seen": "2026-12-11T06:53:05Z",
   "last_updated": "2026-12-11T06:53:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "368642cc080c12316970284fb289c1769ebbe927",
-  "article_ids": [
-   "368642cc080c12316970284fb289c1769ebbe927",
-   "0594bde5cb753e3ab7b7f781b565c888c89610f5",
-   "26f07c59842a484c88371fe64dd0ddac74539ecd"
-  ],
-  "lead_article_id": "368642cc080c12316970284fb289c1769ebbe927",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-bruno-fernandes-fan-35029798",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Bruno Fernandes fumes at Man United supporters as he comes to young fan's aid",
-  "headline": "Bruno Fernandes fumes at Man United supporters as he comes to young fan's aid",
-  "rewritten": false,
-  "description": "Manchester United captain Bruno Fernandes appeared to clash with fans outside Old Trafford following his side's 1-1 draw against RB Leipzig",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.059187,
-  "first_seen": "2026-12-09T08:02:43Z",
-  "last_updated": "2026-12-12T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -619,7 +591,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.037328,
+  "score": 0.013635,
   "first_seen": "2026-12-11T00:01:41Z",
   "last_updated": "2026-12-11T00:01:41Z",
   "pulse": [
@@ -651,43 +623,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028494,
+  "score": 0.010409,
   "first_seen": "2026-12-10T20:54:41Z",
   "last_updated": "2026-12-10T20:54:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
-  "article_ids": [
-   "aa3b292e22e0daa3c56fbbae27d16d1081a573a1",
-   "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
-   "dd7f191a8270fbc91f642f0f90f5b5fceccd8586"
-  ],
-  "lead_article_id": "aa3b292e22e0daa3c56fbbae27d16d1081a573a1",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35029379",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Why David Beckham is leading Man United takeover race among club legends as 'talks held'",
-  "headline": "Why David Beckham is leading Man United takeover race among club legends as 'talks held'",
-  "rewritten": false,
-  "description": "David Beckham has been endorsed to launch a Manchester United takeover bid. But is he qualified for the job?",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.025681,
-  "first_seen": "2026-12-05T05:00:00Z",
-  "last_updated": "2026-12-11T14:49:02Z",
   "pulse": [
    0,
    0,
@@ -717,7 +655,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025164,
+  "score": 0.009192,
   "first_seen": "2026-12-10T19:28:37Z",
   "last_updated": "2026-12-10T19:28:37Z",
   "pulse": [
@@ -750,7 +688,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018577,
+  "score": 0.006786,
   "first_seen": "2026-12-10T14:08:50Z",
   "last_updated": "2026-12-10T16:53:15Z",
   "pulse": [
@@ -782,7 +720,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017073,
+  "score": 0.006237,
   "first_seen": "2026-12-10T15:00:00Z",
   "last_updated": "2026-12-10T15:00:00Z",
   "pulse": [
@@ -814,7 +752,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014357,
+  "score": 0.005244,
   "first_seen": "2026-12-10T13:00:00Z",
   "last_updated": "2026-12-10T13:00:00Z",
   "pulse": [
@@ -846,7 +784,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013406,
+  "score": 0.004897,
   "first_seen": "2026-12-10T12:12:32Z",
   "last_updated": "2026-12-10T12:12:32Z",
   "pulse": [
@@ -878,7 +816,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011706,
+  "score": 0.004276,
   "first_seen": "2026-12-10T10:38:37Z",
   "last_updated": "2026-12-10T10:38:37Z",
   "pulse": [
@@ -910,7 +848,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011089,
+  "score": 0.004051,
   "first_seen": "2026-12-10T10:01:09Z",
   "last_updated": "2026-12-10T10:01:09Z",
   "pulse": [
@@ -925,37 +863,29 @@
   ]
  },
  {
-  "id": "6a9dcc392700b73b4c7d67ac6f0c59951dea5782",
+  "id": "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
   "article_ids": [
-   "6a9dcc392700b73b4c7d67ac6f0c59951dea5782",
-   "22823f2b79e9b249f83c9b75f8a64b950c0c9a99",
-   "9e65ec06490069e4a63001a8b8d2edb1e4396d61",
-   "7c6523b958a940188d993e872700a05ef829d139",
-   "59239dae5bf4ca626138dece6dadb70c88ebdd0a",
-   "8a8757cbd13c2e2c9faf370bb0f75b112e8ffc8c",
-   "33d547081ead920bcac817008013e1778c7d46cf",
-   "e75a661563c1f59ce2e3433681af42c139093d10",
-   "6352b7d393fd843f38d53de4640d8161705b969f"
+   "0594bde5cb753e3ab7b7f781b565c888c89610f5",
+   "8cd696f72775f8195fbd8d5b413cb8e745f0b1b2",
+   "2bc8ef5136e1583d01a0cb243517ba6cb0309007",
+   "382561dc427c1ea5f75330d06eb8f1f1a9b0a60d"
   ],
-  "lead_article_id": "6a9dcc392700b73b4c7d67ac6f0c59951dea5782",
-  "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
-  "headline": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+  "lead_article_id": "0594bde5cb753e3ab7b7f781b565c888c89610f5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-live-pochettino-glazers-35029645",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United news LIVE: Mauricio Pochettino singles out one player as Bruno Fernandes fumes",
+  "headline": "Man United news LIVE: Mauricio Pochettino singles out one player as Bruno Fernandes fumes",
   "rewritten": false,
-  "description": "Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost.",
+  "description": "Manchester United held on to draw 1-1 with RB Leipzig in the Champions League just days after their chaotic Premier League win over Coventry City",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 4,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.008555,
+  "score": 0.002923,
   "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-09T21:59:33Z",
+  "last_updated": "2026-12-10T16:08:35Z",
   "pulse": [
    0,
    0,
@@ -985,7 +915,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007828,
+  "score": 0.00286,
   "first_seen": "2026-12-10T06:00:00Z",
   "last_updated": "2026-12-10T06:00:00Z",
   "pulse": [
@@ -1017,7 +947,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003837,
+  "score": 0.001402,
   "first_seen": "2026-12-09T21:46:19Z",
   "last_updated": "2026-12-09T21:46:19Z",
   "pulse": [
@@ -1051,7 +981,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.003475,
+  "score": 0.001269,
   "first_seen": "2026-12-09T12:31:18Z",
   "last_updated": "2026-12-09T12:38:52Z",
   "pulse": [
@@ -1083,9 +1013,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003447,
+  "score": 0.001259,
   "first_seen": "2026-12-09T20:32:04Z",
   "last_updated": "2026-12-09T20:32:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c225f4e34cbac7f46bd041247ac85c366adc60b0",
+  "article_ids": [
+   "c225f4e34cbac7f46bd041247ac85c366adc60b0",
+   "e45782c6a99e067c02a9a0623bf5b777565af0ae"
+  ],
+  "lead_article_id": "c225f4e34cbac7f46bd041247ac85c366adc60b0",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-defender-matthijs-de-35030666",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United defender Matthijs de Ligt responds to criticism",
+  "headline": "Manchester United defender Matthijs de Ligt responds to criticism",
+  "rewritten": false,
+  "description": "Man Utd defender Matthijs de Ligt has improved as he nears full fitness after a long spell on the sidelines with an injury.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.001203,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-09T12:00:38Z",
   "pulse": [
    0,
    0,
@@ -1115,9 +1079,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003154,
+  "score": 0.001152,
   "first_seen": "2026-12-09T19:30:26Z",
   "last_updated": "2026-12-09T19:30:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ee3ba8949cc25d89260186229c51f1ffcdd88b9f",
+  "article_ids": [
+   "ee3ba8949cc25d89260186229c51f1ffcdd88b9f",
+   "6352b7d393fd843f38d53de4640d8161705b969f"
+  ],
+  "lead_article_id": "ee3ba8949cc25d89260186229c51f1ffcdd88b9f",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cqpv9pxg11m7o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Nusa and Gruda walk into Manchester United's side'",
+  "headline": "'Nusa and Gruda walk into Manchester United's side'",
+  "rewritten": false,
+  "description": "Man Utd fan Beth Tucker on her side's 1-1 draw to RB Leipzig in the Champions League.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.001042,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-09T21:59:33Z",
   "pulse": [
    0,
    0,
@@ -1147,7 +1144,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002476,
+  "score": 0.000904,
   "first_seen": "2026-12-09T16:42:50Z",
   "last_updated": "2026-12-09T16:42:50Z",
   "pulse": [
@@ -1179,7 +1176,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00219,
+  "score": 0.0008,
   "first_seen": "2026-12-09T15:17:48Z",
   "last_updated": "2026-12-09T15:17:48Z",
   "pulse": [
@@ -1211,41 +1208,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001648,
+  "score": 0.000602,
   "first_seen": "2026-12-05T19:59:42Z",
   "last_updated": "2026-12-09T12:00:47Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c225f4e34cbac7f46bd041247ac85c366adc60b0",
-  "article_ids": [
-   "c225f4e34cbac7f46bd041247ac85c366adc60b0"
-  ],
-  "lead_article_id": "c225f4e34cbac7f46bd041247ac85c366adc60b0",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-defender-matthijs-de-35030666",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United defender Matthijs de Ligt responds to criticism",
-  "headline": "Manchester United defender Matthijs de Ligt responds to criticism",
-  "rewritten": false,
-  "description": "Man Utd defender Matthijs de Ligt has improved as he nears full fitness after a long spell on the sidelines with an injury.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001646,
-  "first_seen": "2026-12-09T12:00:00Z",
-  "last_updated": "2026-12-09T12:00:00Z",
   "pulse": [
    0,
    0,
@@ -1275,138 +1240,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001592,
+  "score": 0.000581,
   "first_seen": "2026-12-09T11:36:54Z",
   "last_updated": "2026-12-09T11:36:54Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ee3ba8949cc25d89260186229c51f1ffcdd88b9f",
-  "article_ids": [
-   "ee3ba8949cc25d89260186229c51f1ffcdd88b9f"
-  ],
-  "lead_article_id": "ee3ba8949cc25d89260186229c51f1ffcdd88b9f",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cqpv9pxg11m7o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'Nusa and Gruda walk into Manchester United's side'",
-  "headline": "'Nusa and Gruda walk into Manchester United's side'",
-  "rewritten": false,
-  "description": "Man Utd fan Beth Tucker on her side's 1-1 draw to RB Leipzig in the Champions League.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001516,
-  "first_seen": "2026-12-08T08:59:42Z",
-  "last_updated": "2026-12-09T11:03:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "eba1c400c5f0145cae834f5dff85643112b7161f",
-  "article_ids": [
-   "eba1c400c5f0145cae834f5dff85643112b7161f"
-  ],
-  "lead_article_id": "eba1c400c5f0145cae834f5dff85643112b7161f",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/seb-coe-manchester-united-stadium-35029655",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
-  "headline": "Seb Coe speaks out on Manchester United's new stadium plan amid fan protests and relegation fears",
-  "rewritten": false,
-  "description": "Lord Coe is the chairman of a group launched to support the wider Old Trafford redevelopment plan",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001122,
-  "first_seen": "2026-12-09T07:34:35Z",
-  "last_updated": "2026-12-09T07:34:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6d62f20e4f10e78cab229c0094a0708361d0e987",
-  "article_ids": [
-   "6d62f20e4f10e78cab229c0094a0708361d0e987"
-  ],
-  "lead_article_id": "6d62f20e4f10e78cab229c0094a0708361d0e987",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-tottenham-striker-deal-35028771",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United presented with chance for Spurs transfer revenge by signing 91-Prem-goal striker",
-  "headline": "Man United presented with chance for Spurs transfer revenge by signing 91-Prem-goal striker",
-  "rewritten": false,
-  "description": "Tottenham might've got one over Manchester United in the summer transfer window, but the tables could turn when January arrives",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001067,
-  "first_seen": "2026-12-09T07:00:00Z",
-  "last_updated": "2026-12-09T07:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d7c4417c54a1f7beca6af7d0a4d9787c2daacd2b",
-  "article_ids": [
-   "d7c4417c54a1f7beca6af7d0a4d9787c2daacd2b",
-   "12faa9199549cd7a8dc4b38e0b0e3d1ec27a15af"
-  ],
-  "lead_article_id": "d7c4417c54a1f7beca6af7d0a4d9787c2daacd2b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-finally-see-best-mason-35029533",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Poll: Are we finally about to see the best of Mason Mount at Manchester United?",
-  "headline": "Poll: Are we finally about to see the best of Mason Mount at Manchester United?",
-  "rewritten": false,
-  "description": "Mason Mount was Man United's best player on Tuesday as they drew 1-1 with RB Leipzig in the Champions League.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000767,
-  "first_seen": "2026-12-08T23:34:04Z",
-  "last_updated": "2026-12-09T05:00:00Z",
   "pulse": [
    0,
    0,
