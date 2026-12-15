@@ -1,32 +1,413 @@
 [
  {
-  "id": "317e61bd9ec2e723b875dc34758d5ab210a0c467",
+  "id": "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
   "article_ids": [
-   "317e61bd9ec2e723b875dc34758d5ab210a0c467",
-   "f0ef3aa46ca7bc3b88d81a813ef235158025e63f",
-   "2dd9e9a883d87db3d19f033d66800f3fa72b296c",
-   "dfbea6d0efb036844c71797b577d21f891dddb4e",
-   "46938ade8c6bd81e756d290d3f634e4311802aa6",
-   "4f78988083f0ab950df91bc079d14bd08ccda7a2"
+   "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
+   "a9aacc01e77938c2fa6d0712c35347ff7f33e5fb"
   ],
-  "lead_article_id": "317e61bd9ec2e723b875dc34758d5ab210a0c467",
-  "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+  "lead_article_id": "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
+  "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
   "source_name": "Manchester United | The Guardian",
   "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
-  "headline": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+  "original_headline": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+  "headline": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
   "rewritten": false,
-  "description": "Mauricio Pochettino insisted there had been good signs, including on the training pitch. The improvement from his Manchester United players had been “massive”.",
+  "description": "Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find…",
   "outlets": [
-   "MEN - Manchester United FC",
    "Manchester United | The Guardian",
    "Stretty News"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [],
-  "score": 1.209918,
-  "first_seen": "2026-12-13T21:06:06Z",
-  "last_updated": "2026-12-13T23:22:47Z",
+  "score": 1.222228,
+  "first_seen": "2026-12-13T23:05:05Z",
+  "last_updated": "2026-12-15T10:03:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f2e45fd0298cf87cad620d5d57312406893d5148",
+  "article_ids": [
+   "f2e45fd0298cf87cad620d5d57312406893d5148"
+  ],
+  "lead_article_id": "f2e45fd0298cf87cad620d5d57312406893d5148",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+  "headline": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+  "rewritten": false,
+  "description": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.973437,
+  "first_seen": "2026-12-15T12:55:52Z",
+  "last_updated": "2026-12-15T12:55:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "11b9325b02f879486b9e873d5383c7eb063dc9de",
+  "article_ids": [
+   "11b9325b02f879486b9e873d5383c7eb063dc9de"
+  ],
+  "lead_article_id": "11b9325b02f879486b9e873d5383c7eb063dc9de",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-fall-hidden-35052313",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United could fall into hidden January transfer window trap",
+  "headline": "Manchester United could fall into hidden January transfer window trap",
+  "rewritten": false,
+  "description": "Man Utd will look to strengthen their squad in the January transfer window to help steer them into the top half.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.96425,
+  "first_seen": "2026-12-15T12:36:10Z",
+  "last_updated": "2026-12-15T12:36:10Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c3da742ea4f3c87523bd9de6b15548c0688fa33d",
+  "article_ids": [
+   "c3da742ea4f3c87523bd9de6b15548c0688fa33d"
+  ],
+  "lead_article_id": "c3da742ea4f3c87523bd9de6b15548c0688fa33d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-joshua-zirkzee-dropped-35057764",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
+  "headline": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
+  "rewritten": false,
+  "description": "Joshua Zirkzee has scored two goals in 17 games for Man United this season but has been trusted to lead the line by Mauricio Pochettino.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.949069,
+  "first_seen": "2026-12-15T12:03:12Z",
+  "last_updated": "2026-12-15T12:03:12Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fffedb231973d77b919e845f651dcae62c6b5340",
+  "article_ids": [
+   "fffedb231973d77b919e845f651dcae62c6b5340"
+  ],
+  "lead_article_id": "fffedb231973d77b919e845f651dcae62c6b5340",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-bosses-ignored-best-35054755",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it",
+  "headline": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it",
+  "rewritten": false,
+  "description": "Manchester United need a new director of football and the solution might be the person who pointed out the club's problems almost five years ago.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.947608,
+  "first_seen": "2026-12-15T12:00:00Z",
+  "last_updated": "2026-12-15T12:00:00Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a588fd6ade68ddf4255d072e395994b6c7a137ca",
+  "article_ids": [
+   "a588fd6ade68ddf4255d072e395994b6c7a137ca",
+   "6cf0cc1d5bc7089114dbb38b51b6e96cde2cecf6"
+  ],
+  "lead_article_id": "a588fd6ade68ddf4255d072e395994b6c7a137ca",
+  "url": "https://www.bbc.co.uk/sport/videos/cq62pkwwppp0o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Could Gibbs-White replace Fernandes?",
+  "headline": "Could Gibbs-White replace Fernandes?",
+  "rewritten": false,
+  "description": "Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United?",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.942415,
+  "first_seen": "2026-12-14T10:14:30Z",
+  "last_updated": "2026-12-14T23:07:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1a024149ba215aabe076c4fbfffb9e672b01812d",
+  "article_ids": [
+   "1a024149ba215aabe076c4fbfffb9e672b01812d"
+  ],
+  "lead_article_id": "1a024149ba215aabe076c4fbfffb9e672b01812d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/surprise-transfer-response-uncovers-manchester-35056822",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Surprise transfer response uncovers Manchester United dilemma",
+  "headline": "Surprise transfer response uncovers Manchester United dilemma",
+  "rewritten": false,
+  "description": "A double from Jean-Philippe Mateta ensured Man United failed to make it back-to-back Premier League wins under Mauricio Pochettino.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.9403,
+  "first_seen": "2026-12-15T11:43:55Z",
+  "last_updated": "2026-12-15T11:43:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "85eb992d8bd0a1ea5619aa292243a689c7152c2f",
+  "article_ids": [
+   "85eb992d8bd0a1ea5619aa292243a689c7152c2f"
+  ],
+  "lead_article_id": "85eb992d8bd0a1ea5619aa292243a689c7152c2f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rooney-glazers-ratcliffe-35056612",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Kai Rooney caught up in Man United protests as fuming dad speaks out on Glazers and Ineos",
+  "headline": "Kai Rooney caught up in Man United protests as fuming dad speaks out on Glazers and Ineos",
+  "rewritten": false,
+  "description": "Manchester United fans blockaded their team bus at Carrington delaying kick off against Coventry by 95 minutes on Saturday, December 5",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.893347,
+  "first_seen": "2026-12-15T09:57:30Z",
+  "last_updated": "2026-12-15T09:57:30Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4889eaa4288d631624a8d7d7d36993ba05187172",
+  "article_ids": [
+   "4889eaa4288d631624a8d7d7d36993ba05187172"
+  ],
+  "lead_article_id": "4889eaa4288d631624a8d7d7d36993ba05187172",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-add-three-players-35056348",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United will add three players to their strongest starting team this week",
+  "headline": "Manchester United will add three players to their strongest starting team this week",
+  "rewritten": false,
+  "description": "Man United are preparing for a huge clash with Arsenal on Sunday as they look to avoid the ignominy of being bottom of the Premier League table at Christmas.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.882166,
+  "first_seen": "2026-12-15T09:31:20Z",
+  "last_updated": "2026-12-15T09:31:20Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9cfb274e83598c4b7037c34cb9bac205ed115032",
+  "article_ids": [
+   "9cfb274e83598c4b7037c34cb9bac205ed115032"
+  ],
+  "lead_article_id": "9cfb274e83598c4b7037c34cb9bac205ed115032",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-wayne-rooney-quit-35056453",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney rips into Man United ‘babies’ and tells Bruno Fernandes and three others to quit",
+  "headline": "Wayne Rooney rips into Man United ‘babies’ and tells Bruno Fernandes and three others to quit",
+  "rewritten": false,
+  "description": "Manchester United legend Wayne Rooney was speaking for the first time since winning I'm a Celebrity... Get Me Out of Here!",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.865996,
+  "first_seen": "2026-12-15T08:52:54Z",
+  "last_updated": "2026-12-15T08:52:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "31968f9a40cd63d32675c2622bb67f475d52bf6b",
+  "article_ids": [
+   "31968f9a40cd63d32675c2622bb67f475d52bf6b"
+  ],
+  "lead_article_id": "31968f9a40cd63d32675c2622bb67f475d52bf6b",
+  "url": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/jungle-king-wayne-rooney-next-35055464",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney on life after the jungle, family and Man United's relegation woes",
+  "headline": "Wayne Rooney on life after the jungle, family and Man United's relegation woes",
+  "rewritten": false,
+  "description": "Speaking exclusively to Dianne Bourne, \"King of the Jungle\" Rooney talks Manchester, Chrsitmas, what comes next and how Angry Ginge updated him on United's plight.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.423884,
+  "first_seen": "2026-12-14T19:57:26Z",
+  "last_updated": "2026-12-14T19:57:26Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a60ef3fdc456ed0ea2c0df131f491058fae387a8",
+  "article_ids": [
+   "a60ef3fdc456ed0ea2c0df131f491058fae387a8"
+  ],
+  "lead_article_id": "a60ef3fdc456ed0ea2c0df131f491058fae387a8",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Charity renews calls for temporary concussion subs",
+  "headline": "Charity renews calls for temporary concussion subs",
+  "rewritten": false,
+  "description": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.375481,
+  "first_seen": "2026-12-14T18:33:28Z",
+  "last_updated": "2026-12-14T18:33:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "002aeb35bb83ce44618b78165acb198fdf97c0a7",
+  "article_ids": [
+   "002aeb35bb83ce44618b78165acb198fdf97c0a7"
+  ],
+  "lead_article_id": "002aeb35bb83ce44618b78165acb198fdf97c0a7",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-gerrard-crystal-palace-35055382",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United's 'toxic behaviours' called out with finger pointed at struggling star",
+  "headline": "Man United's 'toxic behaviours' called out with finger pointed at struggling star",
+  "rewritten": false,
+  "description": "Manchester United's misery continued against Crystal Palace on Sunday and Liverpool icon Steven Gerrard couldn't help but produce a barb",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.357671,
+  "first_seen": "2026-12-14T17:59:49Z",
+  "last_updated": "2026-12-14T17:59:49Z",
   "pulse": [
    0,
    0,
@@ -56,7 +437,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.987932,
+  "score": 0.323097,
   "first_seen": "2026-12-14T16:49:25Z",
   "last_updated": "2026-12-14T16:49:25Z",
   "pulse": [
@@ -66,7 +447,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0
   ]
  },
@@ -88,14 +469,14 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.967375,
+  "score": 0.303345,
   "first_seen": "2026-12-14T16:05:44Z",
   "last_updated": "2026-12-14T16:05:44Z",
   "pulse": [
    0,
    0,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -120,11 +501,52 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.944947,
+  "score": 0.282732,
   "first_seen": "2026-12-14T15:17:00Z",
   "last_updated": "2026-12-14T15:17:00Z",
   "pulse": [
-   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "946cc3b7d4336d1e307294836b716ef0bbce1e02",
+  "article_ids": [
+   "10248855679449eeed050901fd579e793221c34b",
+   "946cc3b7d4336d1e307294836b716ef0bbce1e02",
+   "84f8bbef1a4b56582e0166018c9690b5cd938115",
+   "c6e69a53ff035910e1a3441650008dee1f9f57b8",
+   "be9241619023a533c19253f790ffa3c8b21fd1b3",
+   "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
+   "da0c143c8d124bd132d2f79124f656d89faba8e6",
+   "ae3613851e334e406613cdfec8cd05e161728feb",
+   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b"
+  ],
+  "lead_article_id": "10248855679449eeed050901fd579e793221c34b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35035169",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "How Manchester United should line up vs Crystal Palace in Premier League fixture",
+  "headline": "How Manchester United should line up vs Crystal Palace in Premier League fixture",
+  "rewritten": false,
+  "description": "Man Utd play Crystal Palace in the Premier League on Sunday and here is how our writers think they should line up.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.259406,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-14T14:39:36Z",
+  "pulse": [
+   0,
    0,
    0,
    0,
@@ -152,7 +574,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.864798,
+  "score": 0.216718,
   "first_seen": "2026-12-14T12:12:52Z",
   "last_updated": "2026-12-14T12:12:52Z",
   "pulse": [
@@ -184,7 +606,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.860949,
+  "score": 0.213838,
   "first_seen": "2026-12-14T12:03:36Z",
   "last_updated": "2026-12-14T12:03:36Z",
   "pulse": [
@@ -216,73 +638,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.855201,
+  "score": 0.209583,
   "first_seen": "2026-12-14T11:49:41Z",
   "last_updated": "2026-12-14T11:49:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
-  "article_ids": [
-   "fa3939bcb1b8271f0e2ff43843769a3366d934fc"
-  ],
-  "lead_article_id": "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-transfer-priority-obvious-35051914",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United transfer priority is obvious after what happened at Crystal Palace",
-  "headline": "Manchester United transfer priority is obvious after what happened at Crystal Palace",
-  "rewritten": false,
-  "description": "Joshua Zirkzee is yet to score for Man Utd under Mauricio Pochettino but looks set to continue to play a big role for the club.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.846097,
-  "first_seen": "2026-12-14T11:27:27Z",
-  "last_updated": "2026-12-14T11:27:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a588fd6ade68ddf4255d072e395994b6c7a137ca",
-  "article_ids": [
-   "a588fd6ade68ddf4255d072e395994b6c7a137ca"
-  ],
-  "lead_article_id": "a588fd6ade68ddf4255d072e395994b6c7a137ca",
-  "url": "https://www.bbc.co.uk/sport/videos/cq62pkwwppp0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Could Gibbs-White replace Fernandes?",
-  "headline": "Could Gibbs-White replace Fernandes?",
-  "rewritten": false,
-  "description": "Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United?",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.816903,
-  "first_seen": "2026-12-14T10:14:30Z",
-  "last_updated": "2026-12-14T10:14:30Z",
   "pulse": [
    0,
    0,
@@ -312,173 +670,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.787798,
+  "score": 0.163831,
   "first_seen": "2026-12-14T08:59:08Z",
   "last_updated": "2026-12-14T08:59:08Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ad5eb348f05008347e152d476b7ea7c3d302298e",
-  "article_ids": [
-   "ad5eb348f05008347e152d476b7ea7c3d302298e"
-  ],
-  "lead_article_id": "ad5eb348f05008347e152d476b7ea7c3d302298e",
-  "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League: 10 talking points from the weekend’s action",
-  "headline": "Premier League: 10 talking points from the weekend’s action",
-  "rewritten": false,
-  "description": "Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.765862,
-  "first_seen": "2026-12-14T08:00:28Z",
-  "last_updated": "2026-12-14T08:00:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "90100f67b5918faa20c38143797a8dec3b5b6380",
-  "article_ids": [
-   "90100f67b5918faa20c38143797a8dec3b5b6380"
-  ],
-  "lead_article_id": "90100f67b5918faa20c38143797a8dec3b5b6380",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/thomas-frank-sends-warning-mauricio-35050835",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
-  "headline": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
-  "rewritten": false,
-  "description": "Crystal Palace manager Thomas Frank spoke after his side's 2-1 win over Man Utd in the Premier League on Sunday.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.733228,
-  "first_seen": "2026-12-14T06:30:00Z",
-  "last_updated": "2026-12-14T06:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
-  "article_ids": [
-   "02874c50c0201a4a38a6256d0ffa6795e4e85045",
-   "e28ce258ed23e12d826cfc111ba6841b2490054f"
-  ],
-  "lead_article_id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/bryan-mbeumo-gives-awkward-interview-35049791",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
-  "headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
-  "rewritten": false,
-  "description": "Man Utd forward Bryan Mbeumo spoke after his side's disappointing 2-1 defeat to Crystal Palace in the Premier League.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.722715,
-  "first_seen": "2026-12-14T06:00:00Z",
-  "last_updated": "2026-12-14T07:55:30Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
-  "article_ids": [
-   "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
-   "da0c143c8d124bd132d2f79124f656d89faba8e6",
-   "ae3613851e334e406613cdfec8cd05e161728feb"
-  ],
-  "lead_article_id": "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35050522",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Crystal Palace as two get 4/10 but Rashford and Lacey good",
-  "headline": "Manchester United player ratings vs Crystal Palace as two get 4/10 but Rashford and Lacey good",
-  "rewritten": false,
-  "description": "Man United's miserable season hit a new low as they lost 2-1 to the Premier League's bottom club Crystal Palace.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.69251,
-  "first_seen": "2026-12-13T20:53:35Z",
-  "last_updated": "2026-12-13T21:01:31Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2215997f60b67aec6ee9dab0d19852603b18a899",
-  "article_ids": [
-   "2215997f60b67aec6ee9dab0d19852603b18a899"
-  ],
-  "lead_article_id": "2215997f60b67aec6ee9dab0d19852603b18a899",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/bruno-fernandes-reaction-teammate-shows-35049785",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Bruno Fernandes' reaction to teammate shows who Manchester United exodus must start with",
-  "headline": "Bruno Fernandes' reaction to teammate shows who Manchester United exodus must start with",
-  "rewritten": false,
-  "description": "Man Utd lost 2-1 against Crystal Palace in the Premier League on Sunday, another miserable result in a dismal season.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.692314,
-  "first_seen": "2026-12-14T05:00:00Z",
-  "last_updated": "2026-12-14T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -509,7 +703,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.597255,
+  "score": 0.157682,
   "first_seen": "2026-12-13T23:23:53Z",
   "last_updated": "2026-12-14T13:07:01Z",
   "pulse": [
@@ -542,9 +736,282 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.59463,
+  "score": 0.155647,
   "first_seen": "2026-12-13T23:14:44Z",
   "last_updated": "2026-12-14T12:58:06Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1b17f1bf189d2879681de90538792224b8732710",
+  "article_ids": [
+   "1b17f1bf189d2879681de90538792224b8732710",
+   "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
+   "f6827533e9c6b0aa15af9af74b302dfe81b47f4a"
+  ],
+  "lead_article_id": "1b17f1bf189d2879681de90538792224b8732710",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-rare-praise-rival-chief-35048650",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Glazers get rare praise as rival chief aims to copy Man United owners",
+  "headline": "Glazers get rare praise as rival chief aims to copy Man United owners",
+  "rewritten": false,
+  "description": "Manchester United supporters have been critical of the Glazers' ownership of the club since they obtained full ownership in 2005",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.154834,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-15T08:22:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ad5eb348f05008347e152d476b7ea7c3d302298e",
+  "article_ids": [
+   "ad5eb348f05008347e152d476b7ea7c3d302298e"
+  ],
+  "lead_article_id": "ad5eb348f05008347e152d476b7ea7c3d302298e",
+  "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Premier League: 10 talking points from the weekend’s action",
+  "headline": "Premier League: 10 talking points from the weekend’s action",
+  "rewritten": false,
+  "description": "Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour?",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.150523,
+  "first_seen": "2026-12-14T08:00:28Z",
+  "last_updated": "2026-12-14T08:00:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "43d01082e9c87b24a7c22b9c7c5583c9c0e36d25",
+  "article_ids": [
+   "43d01082e9c87b24a7c22b9c7c5583c9c0e36d25",
+   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c"
+  ],
+  "lead_article_id": "43d01082e9c87b24a7c22b9c7c5583c9c0e36d25",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/kobbie-mainoo-explains-mauricio-pochettinos-35048423",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Kobbie Mainoo explains Mauricio Pochettino's biggest impact as message to squad revealed",
+  "headline": "Kobbie Mainoo explains Mauricio Pochettino's biggest impact as message to squad revealed",
+  "rewritten": false,
+  "description": "Mauricio Pochettino is approaching a month in charge of Manchester United and faces a must win trip to Crystal Palace on Sunday evening",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.145168,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-15T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
+  "article_ids": [
+   "02874c50c0201a4a38a6256d0ffa6795e4e85045",
+   "e28ce258ed23e12d826cfc111ba6841b2490054f"
+  ],
+  "lead_article_id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/bryan-mbeumo-gives-awkward-interview-35049791",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
+  "headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
+  "rewritten": false,
+  "description": "Man Utd forward Bryan Mbeumo spoke after his side's disappointing 2-1 defeat to Crystal Palace in the Premier League.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.141366,
+  "first_seen": "2026-12-14T06:00:00Z",
+  "last_updated": "2026-12-14T07:55:30Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "90100f67b5918faa20c38143797a8dec3b5b6380",
+  "article_ids": [
+   "90100f67b5918faa20c38143797a8dec3b5b6380"
+  ],
+  "lead_article_id": "90100f67b5918faa20c38143797a8dec3b5b6380",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/thomas-frank-sends-warning-mauricio-35050835",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
+  "headline": "Thomas Frank sends warning to Mauricio Pochettino and Manchester United",
+  "rewritten": false,
+  "description": "Crystal Palace manager Thomas Frank spoke after his side's 2-1 win over Man Utd in the Premier League on Sunday.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.13209,
+  "first_seen": "2026-12-14T06:30:00Z",
+  "last_updated": "2026-12-14T06:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2215997f60b67aec6ee9dab0d19852603b18a899",
+  "article_ids": [
+   "2215997f60b67aec6ee9dab0d19852603b18a899"
+  ],
+  "lead_article_id": "2215997f60b67aec6ee9dab0d19852603b18a899",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/bruno-fernandes-reaction-teammate-shows-35049785",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Bruno Fernandes' reaction to teammate shows who Manchester United exodus must start with",
+  "headline": "Bruno Fernandes' reaction to teammate shows who Manchester United exodus must start with",
+  "rewritten": false,
+  "description": "Man Utd lost 2-1 against Crystal Palace in the Premier League on Sunday, another miserable result in a dismal season.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.115991,
+  "first_seen": "2026-12-14T05:00:00Z",
+  "last_updated": "2026-12-14T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
+  "article_ids": [
+   "703aa70a09832a60b1867722a050180b99046d60",
+   "dde6cf7c76e796eef020a5d7258271c6267a741d",
+   "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
+   "f61632a7a7438c4ee2faa3cd2f052681d2c5802e"
+  ],
+  "lead_article_id": "703aa70a09832a60b1867722a050180b99046d60",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/left-back-target-january-market-35033404",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Left-back target, January market and Pochettino power - Manchester United Notebook",
+  "headline": "Left-back target, January market and Pochettino power - Manchester United Notebook",
+  "rewritten": false,
+  "description": "Man Utd are gearing up for the January transfer window but one potential target is already off the table.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.099605,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-15T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "317e61bd9ec2e723b875dc34758d5ab210a0c467",
+  "article_ids": [
+   "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
+   "77099d0fdc6b85103a681417e30a6bedd86348a6",
+   "8bb09e0c166a2f9afaf5046596d45991e3f7fce9",
+   "98d50a4c3e1981af9aa1adda76c8cca412629bce",
+   "317e61bd9ec2e723b875dc34758d5ab210a0c467",
+   "f0ef3aa46ca7bc3b88d81a813ef235158025e63f",
+   "2dd9e9a883d87db3d19f033d66800f3fa72b296c",
+   "dfbea6d0efb036844c71797b577d21f891dddb4e",
+   "4f78988083f0ab950df91bc079d14bd08ccda7a2"
+  ],
+  "lead_article_id": "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-telling-demand-35042502",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
+  "headline": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
+  "rewritten": false,
+  "description": "Man Utd head coach Mauricio Pochettino has told the club's injured players they need to spend 12 hours a day at Carrington.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.094502,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-13T23:22:47Z",
   "pulse": [
    0,
    0,
@@ -575,7 +1042,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.544151,
+  "score": 0.091168,
   "first_seen": "2026-12-13T21:39:43Z",
   "last_updated": "2026-12-14T04:30:00Z",
   "pulse": [
@@ -608,7 +1075,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.512869,
+  "score": 0.085927,
   "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-14T04:00:00Z",
   "pulse": [
@@ -640,7 +1107,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.43795,
+  "score": 0.073375,
   "first_seen": "2026-12-13T23:42:53Z",
   "last_updated": "2026-12-13T23:42:53Z",
   "pulse": [
@@ -655,61 +1122,26 @@
   ]
  },
  {
-  "id": "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
+  "id": "46938ade8c6bd81e756d290d3f634e4311802aa6",
   "article_ids": [
-   "88ee89637a50f25ce3c878338dc9c2abe4d4302e"
+   "46938ade8c6bd81e756d290d3f634e4311802aa6"
   ],
-  "lead_article_id": "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
-  "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
-  "headline": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+  "lead_article_id": "46938ade8c6bd81e756d290d3f634e4311802aa6",
+  "url": "https://strettynews.com/2026/12/13/osorio-sets-up-mateta-twice-as-crystal-palace-beat-united-despite-25-shots",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Palace beat 25-shot United 2-1 as Osorio sets up Mateta twice at Selhurst Park",
+  "headline": "Palace beat 25-shot United 2-1 as Osorio sets up Mateta twice at Selhurst Park",
   "rewritten": false,
-  "description": "Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find…",
+  "description": "Manchester United created far more chances than Crystal Palace but still left Selhurst Park beaten. Mauricio Pochettino's side are now level on points with the 20th-placed hosts, with a trip to leaders Arsenal next.",
   "outlets": [
-   "Manchester United | The Guardian"
+   "Stretty News"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.414685,
-  "first_seen": "2026-12-13T23:05:05Z",
-  "last_updated": "2026-12-13T23:05:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "946cc3b7d4336d1e307294836b716ef0bbce1e02",
-  "article_ids": [
-   "946cc3b7d4336d1e307294836b716ef0bbce1e02",
-   "c6e69a53ff035910e1a3441650008dee1f9f57b8",
-   "be9241619023a533c19253f790ffa3c8b21fd1b3",
-   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b"
-  ],
-  "lead_article_id": "946cc3b7d4336d1e307294836b716ef0bbce1e02",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/january-sales-shea-laceys-role-35008333",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "January sales, Shea Lacey's role and Matheus Cunha call - Manchester United questions answered",
-  "headline": "January sales, Shea Lacey's role and Matheus Cunha call - Manchester United questions answered",
-  "rewritten": false,
-  "description": "Man Utd have finally tasted victory under Mauricio Pochettino but they face a crucial Premier League match against Crystal Palace on Sunday.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.351071,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-14T14:39:36Z",
+  "score": 0.064661,
+  "first_seen": "2026-12-13T21:06:06Z",
+  "last_updated": "2026-12-13T22:15:20Z",
   "pulse": [
    0,
    0,
@@ -739,7 +1171,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.339679,
+  "score": 0.05691,
   "first_seen": "2026-12-13T20:46:55Z",
   "last_updated": "2026-12-13T20:46:55Z",
   "pulse": [
@@ -754,32 +1186,30 @@
   ]
  },
  {
-  "id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
+  "id": "fcdf26087c8f4af0f78ce78bdd0ea04724df2507",
   "article_ids": [
-   "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
    "fcdf26087c8f4af0f78ce78bdd0ea04724df2507",
    "9f5d07e32659c6c4b8f8c8e1034f6e326cd9b720",
    "26f07c59842a484c88371fe64dd0ddac74539ecd",
    "9d0d15e91ddec42f39c1413d28697dbe6f8ee8f0",
-   "43d01082e9c87b24a7c22b9c7c5583c9c0e36d25",
    "3d6c502a17d7203a7c070dc7c643a022636a08d7",
    "efece2820587528897f9fd867a2bb77063b29fb2"
   ],
-  "lead_article_id": "d4f70ee32044aaea86bd0607dd6b5a79a0c36e2b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-son-issues-ineos-35040744",
+  "lead_article_id": "fcdf26087c8f4af0f78ce78bdd0ea04724df2507",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-repeats-one-word-35044380",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
-  "headline": "Mauricio Pochettino's son issues Ineos plea as Man United problem pointed out",
+  "original_headline": "Mauricio Pochettino repeats one word four times to hammer home his Manchester United mantra",
+  "headline": "Mauricio Pochettino repeats one word four times to hammer home his Manchester United mantra",
   "rewritten": false,
-  "description": "Mauricio Pochettino has walked into a huge challenge at Manchester United with the Reds sitting inside the relegation zone heading towards Christmas",
+  "description": "Mauricio Pochettino has taken over a Man Utd side flirting with a relegation battle and he knows the most important aspect of his job at the moment.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.222119,
+  "score": 0.042603,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-14T06:00:00Z",
   "pulse": [
@@ -811,7 +1241,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.188744,
+  "score": 0.031622,
   "first_seen": "2026-12-13T14:00:00Z",
   "last_updated": "2026-12-13T14:00:00Z",
   "pulse": [
@@ -843,7 +1273,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.182525,
+  "score": 0.03058,
   "first_seen": "2026-12-13T13:36:48Z",
   "last_updated": "2026-12-13T13:36:48Z",
   "pulse": [
@@ -875,78 +1305,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.177009,
+  "score": 0.029656,
   "first_seen": "2026-12-13T13:15:33Z",
   "last_updated": "2026-12-13T13:15:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
-  "article_ids": [
-   "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
-   "10248855679449eeed050901fd579e793221c34b",
-   "84f8bbef1a4b56582e0166018c9690b5cd938115"
-  ],
-  "lead_article_id": "6bd4ee9c0bac9d877958f2cb582e42a905a9a7a2",
-  "url": "https://www.bbc.co.uk/sport/football/videos/ck3rgy02reedo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
-  "headline": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
-  "rewritten": false,
-  "description": "BBC Sport explains why the unusual late kick-off time is being used for Crystal Palace's Premier League game against Manchester United game on Sunday.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.122028,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-13T07:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
-  "article_ids": [
-   "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
-   "98d50a4c3e1981af9aa1adda76c8cca412629bce"
-  ],
-  "lead_article_id": "57fdb19d33d1fe7b95f7ac5c88d89a64b0185ebd",
-  "url": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Premier League sides are falling short in the Champions League",
-  "headline": "Premier League sides are falling short in the Champions League",
-  "rewritten": false,
-  "description": "Premier League sides were winless in the Champions League for the first time since 2014",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.113049,
-  "first_seen": "2026-12-11T12:02:09Z",
-  "last_updated": "2026-12-13T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -976,9 +1337,45 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.03972,
+  "score": 0.006655,
   "first_seen": "2026-12-12T20:00:43Z",
   "last_updated": "2026-12-12T20:00:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cc29feea38075708eb77398635cb183b3ce45984",
+  "article_ids": [
+   "cc29feea38075708eb77398635cb183b3ce45984",
+   "ef93fd92cc57f246c4aa92767186360a07332697",
+   "f7a327566a1477baae7287dbb75fadcc667373c9",
+   "0ee3c02319abbf3cbf1da1487fe5e629bc189955"
+  ],
+  "lead_article_id": "cc29feea38075708eb77398635cb183b3ce45984",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/frank-lampard-coventry-united-delay-35043819",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
+  "headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
+  "rewritten": false,
+  "description": "Coventry City are set to submit a dossier of their account of last weekend's dramatic delay to their Premier League clash with Manchester United, boss Frank Lampard confirmed",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.006016,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-12T20:39:08Z",
   "pulse": [
    0,
    0,
@@ -1008,43 +1405,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02682,
+  "score": 0.004493,
   "first_seen": "2026-12-12T15:28:46Z",
   "last_updated": "2026-12-12T15:28:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e54521446868d291b20f668b8d964c28be233a02",
-  "article_ids": [
-   "e54521446868d291b20f668b8d964c28be233a02",
-   "1b17f1bf189d2879681de90538792224b8732710",
-   "f2fc02273333bc747b8e1b63161e1c257c5d4b24"
-  ],
-  "lead_article_id": "e54521446868d291b20f668b8d964c28be233a02",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-sale-suspicion-raised-fresh-35039981",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
-  "headline": "Glazers sale suspicion raised as fresh assessment could provide major Man United boost",
-  "rewritten": false,
-  "description": "Unrest among Manchester United fans with The Glazers' ownership of the club has heightened this season after a poor start to the season",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.024942,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-13T07:27:46Z",
   "pulse": [
    0,
    0,
@@ -1074,7 +1437,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019839,
+  "score": 0.003324,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -1106,7 +1469,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019839,
+  "score": 0.003324,
   "first_seen": "2026-12-10T13:00:11Z",
   "last_updated": "2026-12-12T12:00:00Z",
   "pulse": [
@@ -1138,45 +1501,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011296,
+  "score": 0.001893,
   "first_seen": "2026-12-12T05:30:00Z",
   "last_updated": "2026-12-12T05:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9bf2aa2f1f7a988867f18a2d4c4350c978d73d66",
-  "article_ids": [
-   "9bf2aa2f1f7a988867f18a2d4c4350c978d73d66",
-   "755164956bb68fb4cb39309163c0317812c5beec",
-   "703aa70a09832a60b1867722a050180b99046d60",
-   "dde6cf7c76e796eef020a5d7258271c6267a741d",
-   "0ee3c02319abbf3cbf1da1487fe5e629bc189955"
-  ],
-  "lead_article_id": "9bf2aa2f1f7a988867f18a2d4c4350c978d73d66",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-uniteds-five-january-transfer-35039758",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United's five January transfer targets named as Mauricio Pochettino gets very good news",
-  "headline": "Man United's five January transfer targets named as Mauricio Pochettino gets very good news",
-  "rewritten": false,
-  "description": "Manchester United fans are hoping for a big January transfer window as they aim to drag themselves out of a Premier League relegation battle",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.009922,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-12T20:39:08Z",
   "pulse": [
    0,
    0,
@@ -1207,79 +1534,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007708,
+  "score": 0.001291,
   "first_seen": "2026-12-11T14:15:53Z",
   "last_updated": "2026-12-12T06:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cc29feea38075708eb77398635cb183b3ce45984",
-  "article_ids": [
-   "cc29feea38075708eb77398635cb183b3ce45984",
-   "ef93fd92cc57f246c4aa92767186360a07332697",
-   "f7a327566a1477baae7287dbb75fadcc667373c9"
-  ],
-  "lead_article_id": "cc29feea38075708eb77398635cb183b3ce45984",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/frank-lampard-coventry-united-delay-35043819",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
-  "headline": "Frank Lampard reveals Coventry's 'dossier' on Man United delay for Premier League",
-  "rewritten": false,
-  "description": "Coventry City are set to submit a dossier of their account of last weekend's dramatic delay to their Premier League clash with Manchester United, boss Frank Lampard confirmed",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.006944,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-11T16:12:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
-  "article_ids": [
-   "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
-   "77099d0fdc6b85103a681417e30a6bedd86348a6",
-   "8bb09e0c166a2f9afaf5046596d45991e3f7fce9"
-  ],
-  "lead_article_id": "1ec7c6d54baf61a1116a55d7e4033dea17bd615f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-telling-demand-35042502",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
-  "headline": "Mauricio Pochettino makes telling demand of Manchester United injured players amid fine threat",
-  "rewritten": false,
-  "description": "Man Utd head coach Mauricio Pochettino has told the club's injured players they need to spend 12 hours a day at Carrington.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.006798,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-11T16:05:26Z",
   "pulse": [
    0,
    0,
@@ -1309,7 +1566,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003901,
+  "score": 0.000654,
   "first_seen": "2026-12-11T17:13:38Z",
   "last_updated": "2026-12-11T17:13:38Z",
   "pulse": [
@@ -1341,7 +1598,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003352,
+  "score": 0.000562,
   "first_seen": "2026-12-11T15:28:38Z",
   "last_updated": "2026-12-11T15:28:38Z",
   "pulse": [
@@ -1356,155 +1613,26 @@
   ]
  },
  {
-  "id": "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
+  "id": "dd7f191a8270fbc91f642f0f90f5b5fceccd8586",
   "article_ids": [
-   "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
    "dd7f191a8270fbc91f642f0f90f5b5fceccd8586"
   ],
-  "lead_article_id": "989bec998c4f65e3c8909a45bd936f6b8dd7d991",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-intends-buy-man-35041862",
+  "lead_article_id": "dd7f191a8270fbc91f642f0f90f5b5fceccd8586",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-new-man-united-35043891",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham 'intends to buy Man United' with club legend to restore winning culture",
-  "headline": "David Beckham 'intends to buy Man United' with club legend to restore winning culture",
+  "original_headline": "David Beckham in new Man United takeover hint as fans plead for icon's return",
+  "headline": "David Beckham in new Man United takeover hint as fans plead for icon's return",
   "rewritten": false,
-  "description": "Manchester United legend Sir David Beckham has been tipped by many fans as a potential saviour for the club amidst the anger at the Glazers and Ineos' ownership",
+  "description": "Manchester United legend David Beckham has gained experience in the football boardroom co-owning both Inter Miami and Salford City",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002903,
+  "score": 0.00053,
   "first_seen": "2026-12-05T05:00:00Z",
   "last_updated": "2026-12-11T14:49:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "de70a693c239c407bbcd8f0debe1df26883e47dd",
-  "article_ids": [
-   "de70a693c239c407bbcd8f0debe1df26883e47dd"
-  ],
-  "lead_article_id": "de70a693c239c407bbcd8f0debe1df26883e47dd",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/eamonn-holmes-manchester-united-ferguson-35040471",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
-  "headline": "Manchester United issues emotional tribute after Eamonn Holmes death at 67",
-  "rewritten": false,
-  "description": "Manchester United have led the tributes to lifelong fan Eamonn Holmes after he passed away at the age of 67, describing him as a 'friend of the club'",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001592,
-  "first_seen": "2026-12-11T06:53:05Z",
-  "last_updated": "2026-12-11T06:53:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8a36c7d68bb99cdd962de97d597786d45b171acd",
-  "article_ids": [
-   "8a36c7d68bb99cdd962de97d597786d45b171acd"
-  ],
-  "lead_article_id": "8a36c7d68bb99cdd962de97d597786d45b171acd",
-  "url": "https://www.theguardian.com/football/2026/dec/11/premier-league-10-things-to-look-out-for-this-weekend",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League: 10 things to look out for this weekend",
-  "headline": "Premier League: 10 things to look out for this weekend",
-  "rewritten": false,
-  "description": "Andoni Iraola is searching for Liverpool’s spark, Newcastle are at a crossroads and Sunderland want revenge on Forest In previous years Fulham could rely on Harry Wilson to take down Brentford.",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000879,
-  "first_seen": "2026-12-11T00:01:41Z",
-  "last_updated": "2026-12-11T00:01:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c2ba4213200c886b27c5512de65af357a99cc623",
-  "article_ids": [
-   "c2ba4213200c886b27c5512de65af357a99cc623"
-  ],
-  "lead_article_id": "c2ba4213200c886b27c5512de65af357a99cc623",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/carrington-school-issues-new-statement-35040068",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
-  "headline": "Carrington school issues new statement after shutting over Manchester United fans protest rumours",
-  "rewritten": false,
-  "description": "The school says they 'respect the right to peaceful protest' but have to balance that against the 'safety, wellbeing and educational needs' of their pupils",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000671,
-  "first_seen": "2026-12-10T20:54:41Z",
-  "last_updated": "2026-12-10T20:54:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ea4c22b0e040d74c3789ee2cf716955149e8de07",
-  "article_ids": [
-   "ea4c22b0e040d74c3789ee2cf716955149e8de07"
-  ],
-  "lead_article_id": "ea4c22b0e040d74c3789ee2cf716955149e8de07",
-  "url": "https://strettynews.com/2026/12/10/bayern-and-slavia-chiefs-honour-the-busby-babes-at-manchesterplatz-on-match-day",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Bayern and Slavia chiefs honour the Busby Babes at Manchesterplatz on match day",
-  "headline": "Bayern and Slavia chiefs honour the Busby Babes at Manchesterplatz on match day",
-  "rewritten": false,
-  "description": "Bayern president Herbert Hainer and Slavia Prague chief executive Martin Riha laid flowers together at the Munich memorial to the Busby Babes on the morning their clubs met.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000593,
-  "first_seen": "2026-12-10T19:28:37Z",
-  "last_updated": "2026-12-10T19:28:37Z",
   "pulse": [
    0,
    0,
