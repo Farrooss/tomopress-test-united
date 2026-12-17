@@ -1,5 +1,167 @@
 [
  {
+  "id": "30fc12b5ca80f05a277fd4f98c8d6890904bc6b5",
+  "article_ids": [
+   "30fc12b5ca80f05a277fd4f98c8d6890904bc6b5",
+   "8a6ddb7fab8c0512f7cd4462a5cb59040317c780"
+  ],
+  "lead_article_id": "30fc12b5ca80f05a277fd4f98c8d6890904bc6b5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/rise-manchester-united-talent-who-35052028",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "The rise of the Manchester United talent who went to the World Cup - 'Fantastic'",
+  "headline": "The rise of the Manchester United talent who went to the World Cup - 'Fantastic'",
+  "rewritten": false,
+  "description": "Man Utd youngster Tyler Fletcher has made good progress over the last 18 months, stepping up to the first team.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.952794,
+  "first_seen": "2026-12-17T12:00:00Z",
+  "last_updated": "2026-12-17T12:03:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "edb75240549d9c4eddb4f90f27897f1648980178",
+  "article_ids": [
+   "edb75240549d9c4eddb4f90f27897f1648980178"
+  ],
+  "lead_article_id": "edb75240549d9c4eddb4f90f27897f1648980178",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-handed-cash-boost-35068086",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United handed cash boost after FIFA reach £195m agreement",
+  "headline": "Manchester United handed cash boost after FIFA reach £195m agreement",
+  "rewritten": false,
+  "description": "Man United have learnt how much they will receive after FIFA agreed a £195million deal over the distribution of the solidarity pot from the 2025 men's Club World Cup.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.945064,
+  "first_seen": "2026-12-17T10:54:06Z",
+  "last_updated": "2026-12-17T10:54:06Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "df494f04aacbd18729bcc542b0f4d91bdb5c0286",
+  "article_ids": [
+   "df494f04aacbd18729bcc542b0f4d91bdb5c0286"
+  ],
+  "lead_article_id": "df494f04aacbd18729bcc542b0f4d91bdb5c0286",
+  "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+  "headline": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+  "rewritten": false,
+  "description": "Pacy Frenchman open to initial loan move United blocked in bid to sign Jean-Philippe Mateta Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence.",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.932151,
+  "first_seen": "2026-12-17T10:25:31Z",
+  "last_updated": "2026-12-17T10:25:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e2ed9a90f86881c2a4fb145a0b4fb7d3c7b96db9",
+  "article_ids": [
+   "e2ed9a90f86881c2a4fb145a0b4fb7d3c7b96db9"
+  ],
+  "lead_article_id": "e2ed9a90f86881c2a4fb145a0b4fb7d3c7b96db9",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/scott-mctominay-napoli-brawl-fiorentina-35067144",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Scott McTominay left bleeding from the mouth as ex-Man United star sees red in ugly brawl",
+  "headline": "Scott McTominay left bleeding from the mouth as ex-Man United star sees red in ugly brawl",
+  "rewritten": false,
+  "description": "Scott McTominay has thrived in the Serie A having made the move to Napoli in 2024, although he will quickly look to forget Wednesday's Coppa Italia match with Fiorentina",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.8703,
+  "first_seen": "2026-12-17T08:02:53Z",
+  "last_updated": "2026-12-17T08:02:53Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cfeb8c50fd4468c9615f1edf506071aa85d658b3",
+  "article_ids": [
+   "cfeb8c50fd4468c9615f1edf506071aa85d658b3"
+  ],
+  "lead_article_id": "cfeb8c50fd4468c9615f1edf506071aa85d658b3",
+  "url": "https://strettynews.com/2026/12/17/united-women-win-newcastle-shootout-to-top-players-cup-league-phase",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "United Women win Newcastle shootout to top Players Cup league phase",
+  "headline": "United Women win Newcastle shootout to top Players Cup league phase",
+  "rewritten": false,
+  "description": "Manchester United Women beat Newcastle 5-3 on penalties after a goalless draw at St James' Park to finish top of the Players Cup league phase.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.852027,
+  "first_seen": "2026-12-17T07:18:48Z",
+  "last_updated": "2026-12-17T07:18:48Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
   "article_ids": [
    "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26"
@@ -17,7 +179,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.980988,
+  "score": 0.796961,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -26,7 +188,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0,
    0
   ]
@@ -49,7 +211,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.766432,
+  "score": 0.482806,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -81,7 +243,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.742847,
+  "score": 0.439592,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-16T19:22:19Z",
   "pulse": [
@@ -113,7 +275,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.678274,
+  "score": 0.363686,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -147,7 +309,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.611075,
+  "score": 0.327655,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -179,7 +341,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.568823,
+  "score": 0.304999,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-16T15:09:11Z",
   "pulse": [
@@ -211,7 +373,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.561451,
+  "score": 0.301046,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -243,7 +405,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.516715,
+  "score": 0.277059,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -275,7 +437,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.466992,
+  "score": 0.250398,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-16T12:52:35Z",
   "pulse": [
@@ -307,12 +469,48 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.39692,
+  "score": 0.212826,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
+  "article_ids": [
+   "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
+   "11b9325b02f879486b9e873d5383c7eb063dc9de",
+   "c4a12b7524d1470f633d852c91a32ff37043b243",
+   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
+   "8d9716fc575137f6ef9f26aca0d91a9809833004"
+  ],
+  "lead_article_id": "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-window-35055909",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
+  "headline": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
+  "rewritten": false,
+  "description": "Mauricio Pochettino has specified he wants players with Premier League experience in January",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.19924,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-17T11:14:13Z",
+  "pulse": [
+   0,
+   1,
    0,
    0,
    0,
@@ -339,7 +537,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.369147,
+  "score": 0.197934,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -371,7 +569,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.292436,
+  "score": 0.156802,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-16T07:28:27Z",
   "pulse": [
@@ -403,7 +601,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.28875,
+  "score": 0.154826,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -435,7 +633,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.288569,
+  "score": 0.154729,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
   "pulse": [
@@ -450,36 +648,33 @@
   ]
  },
  {
-  "id": "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
+  "id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
   "article_ids": [
-   "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
-   "11b9325b02f879486b9e873d5383c7eb063dc9de",
-   "c4a12b7524d1470f633d852c91a32ff37043b243",
-   "c2c5743060b7a547ff2c5b7e56a69b80a139628a"
+   "458a7b3a3b777a98a4f225aa42dc89ad9989c047"
   ],
-  "lead_article_id": "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-window-35055909",
+  "lead_article_id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-man-united-transfers-35061247",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
-  "headline": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
+  "original_headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
+  "headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
   "rewritten": false,
-  "description": "Mauricio Pochettino has specified he wants players with Premier League experience in January",
+  "description": "Mauricio Pochettino remains in crisis mode at Manchester United and the Argentine boss has a history of being rather cutthroat",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.245247,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-17T05:00:00Z",
+  "score": 0.126547,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
    0,
    0,
    0,
    0,
    0,
-   1,
+   0,
    0,
    0
   ]
@@ -510,9 +705,45 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.142663,
+  "score": 0.076495,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
+  "article_ids": [
+   "efece2820587528897f9fd867a2bb77063b29fb2",
+   "64a4077357c64dacd8d93b93b623b478e5108dfb",
+   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
+   "aaecce9f74a50ab5864dea624832a0e8e7d97798"
+  ],
+  "lead_article_id": "efece2820587528897f9fd867a2bb77063b29fb2",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-palace-35050930",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
+  "headline": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
+  "rewritten": false,
+  "description": "Mauricio Pochettino has struggled to reverse fortunes with Manchester United since taking the reins in November, but has a major opportunity to change things this week",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.05989,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
    0,
    0,
@@ -542,42 +773,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.084079,
+  "score": 0.045083,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
-  "article_ids": [
-   "64a4077357c64dacd8d93b93b623b478e5108dfb",
-   "458a7b3a3b777a98a4f225aa42dc89ad9989c047"
-  ],
-  "lead_article_id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-rules-35051537",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
-  "headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
-  "rewritten": false,
-  "description": "Mauricio Pochettino is attempting to shake things up at Manchester United as the Reds attempt to pull clear of the Premier League relegation battle",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.072671,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -608,7 +806,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.069438,
+  "score": 0.037232,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-15T18:08:03Z",
   "pulse": [
@@ -642,7 +840,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.062383,
+  "score": 0.033449,
   "first_seen": "2026-12-13T23:05:05Z",
   "last_updated": "2026-12-15T10:03:31Z",
   "pulse": [
@@ -674,7 +872,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.058651,
+  "score": 0.031448,
   "first_seen": "2026-12-15T12:55:52Z",
   "last_updated": "2026-12-15T12:55:52Z",
   "pulse": [
@@ -706,7 +904,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.054106,
+  "score": 0.029011,
   "first_seen": "2026-12-15T12:00:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
@@ -738,7 +936,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.052863,
+  "score": 0.028345,
   "first_seen": "2026-12-15T11:43:55Z",
   "last_updated": "2026-12-15T11:43:55Z",
   "pulse": [
@@ -770,7 +968,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.045333,
+  "score": 0.024307,
   "first_seen": "2026-12-15T09:57:30Z",
   "last_updated": "2026-12-15T09:57:30Z",
   "pulse": [
@@ -802,7 +1000,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043652,
+  "score": 0.023406,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -834,46 +1032,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.041295,
+  "score": 0.022142,
   "first_seen": "2026-12-15T08:52:54Z",
   "last_updated": "2026-12-15T08:52:54Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
-  "article_ids": [
-   "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
-   "3d6c502a17d7203a7c070dc7c643a022636a08d7",
-   "efece2820587528897f9fd867a2bb77063b29fb2",
-   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
-   "aaecce9f74a50ab5864dea624832a0e8e7d97798"
-  ],
-  "lead_article_id": "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-selling-protests-35048939",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Glazers 'likely to sell Man United' if Mauricio Pochettino fails to turn around crisis club",
-  "headline": "Glazers 'likely to sell Man United' if Mauricio Pochettino fails to turn around crisis club",
-  "rewritten": false,
-  "description": "The Glazers have been stung by the recent protests by Manchester United supporters",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.031329,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
    0,
    0,
@@ -905,7 +1066,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.029962,
+  "score": 0.016065,
   "first_seen": "2026-12-14T10:14:30Z",
   "last_updated": "2026-12-14T23:07:40Z",
   "pulse": [
@@ -938,7 +1099,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026714,
+  "score": 0.014324,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-15T12:03:12Z",
   "pulse": [
@@ -970,7 +1131,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013476,
+  "score": 0.007226,
   "first_seen": "2026-12-14T19:57:26Z",
   "last_updated": "2026-12-14T19:57:26Z",
   "pulse": [
@@ -1002,7 +1163,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011937,
+  "score": 0.006401,
   "first_seen": "2026-12-14T18:33:28Z",
   "last_updated": "2026-12-14T18:33:28Z",
   "pulse": [
@@ -1034,7 +1195,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011371,
+  "score": 0.006097,
   "first_seen": "2026-12-14T17:59:49Z",
   "last_updated": "2026-12-14T17:59:49Z",
   "pulse": [
@@ -1066,9 +1227,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010272,
+  "score": 0.005508,
   "first_seen": "2026-12-14T16:49:25Z",
   "last_updated": "2026-12-14T16:49:25Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c6e69a53ff035910e1a3441650008dee1f9f57b8",
+  "article_ids": [
+   "c6e69a53ff035910e1a3441650008dee1f9f57b8",
+   "be9241619023a533c19253f790ffa3c8b21fd1b3",
+   "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
+   "da0c143c8d124bd132d2f79124f656d89faba8e6",
+   "ae3613851e334e406613cdfec8cd05e161728feb",
+   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b"
+  ],
+  "lead_article_id": "c6e69a53ff035910e1a3441650008dee1f9f57b8",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/matheus-cunha-matthijs-de-ligt-35049788",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Why Matheus Cunha and Matthijs de Ligt are missing from Man United squad vs Crystal Palace",
+  "headline": "Why Matheus Cunha and Matthijs de Ligt are missing from Man United squad vs Crystal Palace",
+  "rewritten": false,
+  "description": "Man Utd play Crystal Palace in the Premier League on Sunday night but they are without two important senior players.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.005275,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-14T14:39:36Z",
   "pulse": [
    0,
    0,
@@ -1098,7 +1297,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009644,
+  "score": 0.005171,
   "first_seen": "2026-12-14T16:05:44Z",
   "last_updated": "2026-12-14T16:05:44Z",
   "pulse": [
@@ -1132,7 +1331,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.009194,
+  "score": 0.00493,
   "first_seen": "2026-12-13T23:42:53Z",
   "last_updated": "2026-12-14T08:59:08Z",
   "pulse": [
@@ -1164,48 +1363,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008989,
+  "score": 0.00482,
   "first_seen": "2026-12-14T15:17:00Z",
   "last_updated": "2026-12-14T15:17:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "84f8bbef1a4b56582e0166018c9690b5cd938115",
-  "article_ids": [
-   "84f8bbef1a4b56582e0166018c9690b5cd938115",
-   "c6e69a53ff035910e1a3441650008dee1f9f57b8",
-   "be9241619023a533c19253f790ffa3c8b21fd1b3",
-   "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
-   "da0c143c8d124bd132d2f79124f656d89faba8e6",
-   "ae3613851e334e406613cdfec8cd05e161728feb",
-   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b"
-  ],
-  "lead_article_id": "84f8bbef1a4b56582e0166018c9690b5cd938115",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-lineup-vs-crystal-35042023",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United lineup vs Crystal Palace predicted as three players dropped and big call made",
-  "headline": "Manchester United lineup vs Crystal Palace predicted as three players dropped and big call made",
-  "rewritten": false,
-  "description": "Man Utd take on Crystal Palace in the Premier League on Sunday and here is the predicted XI for the game.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.00853,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-14T14:39:36Z",
   "pulse": [
    0,
    0,
@@ -1235,7 +1395,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006798,
+  "score": 0.003645,
   "first_seen": "2026-12-14T12:03:36Z",
   "last_updated": "2026-12-14T12:03:36Z",
   "pulse": [
@@ -1267,7 +1427,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006663,
+  "score": 0.003573,
   "first_seen": "2026-12-14T11:49:41Z",
   "last_updated": "2026-12-14T11:49:41Z",
   "pulse": [
@@ -1300,7 +1460,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005013,
+  "score": 0.002688,
   "first_seen": "2026-12-13T23:23:53Z",
   "last_updated": "2026-12-14T13:07:01Z",
   "pulse": [
@@ -1333,7 +1493,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004948,
+  "score": 0.002653,
   "first_seen": "2026-12-13T23:14:44Z",
   "last_updated": "2026-12-14T12:58:06Z",
   "pulse": [
@@ -1365,7 +1525,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004786,
+  "score": 0.002566,
   "first_seen": "2026-12-14T08:00:28Z",
   "last_updated": "2026-12-14T08:00:28Z",
   "pulse": [
@@ -1398,7 +1558,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004494,
+  "score": 0.00241,
   "first_seen": "2026-12-14T06:00:00Z",
   "last_updated": "2026-12-14T07:55:30Z",
   "pulse": [
@@ -1430,7 +1590,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004199,
+  "score": 0.002252,
   "first_seen": "2026-12-14T06:30:00Z",
   "last_updated": "2026-12-14T06:30:00Z",
   "pulse": [
@@ -1462,7 +1622,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003688,
+  "score": 0.001977,
   "first_seen": "2026-12-14T05:00:00Z",
   "last_updated": "2026-12-14T05:00:00Z",
   "pulse": [
@@ -1495,7 +1655,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002898,
+  "score": 0.001554,
   "first_seen": "2026-12-13T21:39:43Z",
   "last_updated": "2026-12-14T04:30:00Z",
   "pulse": [
@@ -1528,7 +1688,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002732,
+  "score": 0.001465,
   "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-14T04:00:00Z",
   "pulse": [
@@ -1560,7 +1720,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001809,
+  "score": 0.00097,
   "first_seen": "2026-12-13T20:46:55Z",
   "last_updated": "2026-12-13T20:46:55Z",
   "pulse": [
@@ -1592,7 +1752,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001005,
+  "score": 0.000539,
   "first_seen": "2026-12-13T14:00:00Z",
   "last_updated": "2026-12-13T14:00:00Z",
   "pulse": [
@@ -1624,7 +1784,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000972,
+  "score": 0.000521,
   "first_seen": "2026-12-13T13:36:48Z",
   "last_updated": "2026-12-13T13:36:48Z",
   "pulse": [
@@ -1656,7 +1816,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000943,
+  "score": 0.000506,
   "first_seen": "2026-12-13T13:15:33Z",
   "last_updated": "2026-12-13T13:15:33Z",
   "pulse": [
