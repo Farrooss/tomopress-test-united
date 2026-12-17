@@ -1,34 +1,32 @@
 [
  {
-  "id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
+  "id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
   "article_ids": [
-   "dc52195d6e86d33872c8a1458b349a8fc7115870",
-   "b982378a64fa3787d8ba8c835657358cc430958a"
+   "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26"
   ],
-  "lead_article_id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "How Man Utd youngsters can help first-team situation",
-  "headline": "How Man Utd youngsters can help first-team situation",
+  "lead_article_id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
+  "headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
   "rewritten": false,
-  "description": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+  "description": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
   "outlets": [
-   "BBC Sport",
    "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.001643,
-  "first_seen": "2026-12-16T07:52:48Z",
-  "last_updated": "2026-12-16T08:00:00Z",
+  "score": 0.980988,
+  "first_seen": "2026-12-17T05:00:00Z",
+  "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
    0,
    0,
    0,
    0,
    0,
-   0,
+   1,
    0,
    0
   ]
@@ -51,7 +49,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.903677,
+  "score": 0.766432,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -83,7 +81,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.875869,
+  "score": 0.742847,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-16T19:22:19Z",
   "pulse": [
@@ -115,9 +113,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.822239,
+  "score": 0.678274,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
+  "article_ids": [
+   "dc52195d6e86d33872c8a1458b349a8fc7115870",
+   "b982378a64fa3787d8ba8c835657358cc430958a"
+  ],
+  "lead_article_id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "How Man Utd youngsters can help first-team situation",
+  "headline": "How Man Utd youngsters can help first-team situation",
+  "rewritten": false,
+  "description": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.611075,
+  "first_seen": "2026-12-16T07:52:48Z",
+  "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
    0,
    0,
@@ -147,7 +179,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.775393,
+  "score": 0.568823,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-16T15:09:11Z",
   "pulse": [
@@ -179,7 +211,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.772029,
+  "score": 0.561451,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -211,7 +243,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.750954,
+  "score": 0.516715,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -243,7 +275,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.726049,
+  "score": 0.466992,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-16T12:52:35Z",
   "pulse": [
@@ -275,7 +307,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.65061,
+  "score": 0.39692,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -307,7 +339,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.605086,
+  "score": 0.369147,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -339,7 +371,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.479345,
+  "score": 0.292436,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-16T07:28:27Z",
   "pulse": [
@@ -371,7 +403,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.473304,
+  "score": 0.28875,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -403,41 +435,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.473008,
+  "score": 0.288569,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
-  "article_ids": [
-   "458a7b3a3b777a98a4f225aa42dc89ad9989c047"
-  ],
-  "lead_article_id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-man-united-transfers-35061247",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
-  "headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
-  "rewritten": false,
-  "description": "Mauricio Pochettino remains in crisis mode at Manchester United and the Argentine boss has a history of being rather cutthroat",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.386855,
-  "first_seen": "2026-12-14T12:12:52Z",
-  "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -454,7 +454,8 @@
   "article_ids": [
    "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
    "11b9325b02f879486b9e873d5383c7eb063dc9de",
-   "c4a12b7524d1470f633d852c91a32ff37043b243"
+   "c4a12b7524d1470f633d852c91a32ff37043b243",
+   "c2c5743060b7a547ff2c5b7e56a69b80a139628a"
   ],
   "lead_article_id": "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-window-35055909",
@@ -469,16 +470,16 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.289163,
+  "score": 0.245247,
   "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-16T12:59:21Z",
+  "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
    0,
    0,
    0,
    0,
    0,
-   0,
+   1,
    0,
    0
   ]
@@ -486,33 +487,30 @@
  {
   "id": "317e61bd9ec2e723b875dc34758d5ab210a0c467",
   "article_ids": [
-   "98d50a4c3e1981af9aa1adda76c8cca412629bce",
-   "3d6c502a17d7203a7c070dc7c643a022636a08d7",
    "317e61bd9ec2e723b875dc34758d5ab210a0c467",
    "f0ef3aa46ca7bc3b88d81a813ef235158025e63f",
    "2dd9e9a883d87db3d19f033d66800f3fa72b296c",
    "dfbea6d0efb036844c71797b577d21f891dddb4e",
+   "46938ade8c6bd81e756d290d3f634e4311802aa6",
    "4f78988083f0ab950df91bc079d14bd08ccda7a2",
-   "efece2820587528897f9fd867a2bb77063b29fb2",
-   "aaecce9f74a50ab5864dea624832a0e8e7d97798",
    "bfa5999150941f10582857c8557da473edf932f4"
   ],
-  "lead_article_id": "98d50a4c3e1981af9aa1adda76c8cca412629bce",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-relegation-mauricio-pochettino-35045798",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "I played in the last Man United team to get relegated - one is clearly the worst",
-  "headline": "I played in the last Man United team to get relegated - one is clearly the worst",
+  "lead_article_id": "317e61bd9ec2e723b875dc34758d5ab210a0c467",
+  "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
+  "headline": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
   "rewritten": false,
-  "description": "A former Manchester United player who got relegated with the club believes Mauricio Pochettino's squad is worse than the one he played with",
+  "description": "Mauricio Pochettino insisted there had been good signs, including on the training pitch. The improvement from his Manchester United players had been “massive”.",
   "outlets": [
-   "BBC Sport",
    "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "Manchester United | The Guardian",
+   "Stretty News"
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.177548,
+  "score": 0.142663,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
@@ -544,9 +542,75 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.137818,
+  "score": 0.084079,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
+  "article_ids": [
+   "64a4077357c64dacd8d93b93b623b478e5108dfb",
+   "458a7b3a3b777a98a4f225aa42dc89ad9989c047"
+  ],
+  "lead_article_id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-rules-35051537",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+  "headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+  "rewritten": false,
+  "description": "Mauricio Pochettino is attempting to shake things up at Manchester United as the Reds attempt to pull clear of the Premier League relegation battle",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.072671,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-16T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+  "article_ids": [
+   "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+   "b748499cd9dbd64a9f733edbc4fc1755c380bfe0"
+  ],
+  "lead_article_id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-manchester-united-takeover-news-35056226",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+  "headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+  "rewritten": false,
+  "description": "A vast majority of Manchester United supporters are pushing for the Glazers to sell their controlling stake in the club sooner rather than later",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.069438,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-15T18:08:03Z",
   "pulse": [
    0,
    0,
@@ -578,7 +642,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.102254,
+  "score": 0.062383,
   "first_seen": "2026-12-13T23:05:05Z",
   "last_updated": "2026-12-15T10:03:31Z",
   "pulse": [
@@ -610,7 +674,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.096138,
+  "score": 0.058651,
   "first_seen": "2026-12-15T12:55:52Z",
   "last_updated": "2026-12-15T12:55:52Z",
   "pulse": [
@@ -642,7 +706,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.088687,
+  "score": 0.054106,
   "first_seen": "2026-12-15T12:00:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
@@ -674,7 +738,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.086651,
+  "score": 0.052863,
   "first_seen": "2026-12-15T11:43:55Z",
   "last_updated": "2026-12-15T11:43:55Z",
   "pulse": [
@@ -706,7 +770,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.074308,
+  "score": 0.045333,
   "first_seen": "2026-12-15T09:57:30Z",
   "last_updated": "2026-12-15T09:57:30Z",
   "pulse": [
@@ -738,7 +802,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.071552,
+  "score": 0.043652,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -770,9 +834,46 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.067689,
+  "score": 0.041295,
   "first_seen": "2026-12-15T08:52:54Z",
   "last_updated": "2026-12-15T08:52:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
+  "article_ids": [
+   "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
+   "3d6c502a17d7203a7c070dc7c643a022636a08d7",
+   "efece2820587528897f9fd867a2bb77063b29fb2",
+   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
+   "aaecce9f74a50ab5864dea624832a0e8e7d97798"
+  ],
+  "lead_article_id": "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-selling-protests-35048939",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Glazers 'likely to sell Man United' if Mauricio Pochettino fails to turn around crisis club",
+  "headline": "Glazers 'likely to sell Man United' if Mauricio Pochettino fails to turn around crisis club",
+  "rewritten": false,
+  "description": "The Glazers have been stung by the recent protests by Manchester United supporters",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.031329,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
    0,
    0,
@@ -804,7 +905,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.049112,
+  "score": 0.029962,
   "first_seen": "2026-12-14T10:14:30Z",
   "last_updated": "2026-12-14T23:07:40Z",
   "pulse": [
@@ -837,76 +938,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043789,
+  "score": 0.026714,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-15T12:03:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
-  "article_ids": [
-   "64a4077357c64dacd8d93b93b623b478e5108dfb",
-   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c"
-  ],
-  "lead_article_id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-rules-35051537",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
-  "headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
-  "rewritten": false,
-  "description": "Mauricio Pochettino is attempting to shake things up at Manchester United as the Reds attempt to pull clear of the Premier League relegation battle",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.028108,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-15T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
-  "article_ids": [
-   "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
-   "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
-   "b748499cd9dbd64a9f733edbc4fc1755c380bfe0"
-  ],
-  "lead_article_id": "f2fc02273333bc747b8e1b63161e1c257c5d4b24",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-selling-protests-35048939",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Glazers 'likely to sell Man United' if Mauricio Pochettino fails to turn around crisis club",
-  "headline": "Glazers 'likely to sell Man United' if Mauricio Pochettino fails to turn around crisis club",
-  "rewritten": false,
-  "description": "The Glazers have been stung by the recent protests by Manchester United supporters",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.027719,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-15T18:08:03Z",
   "pulse": [
    0,
    0,
@@ -936,7 +970,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02209,
+  "score": 0.013476,
   "first_seen": "2026-12-14T19:57:26Z",
   "last_updated": "2026-12-14T19:57:26Z",
   "pulse": [
@@ -968,7 +1002,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019567,
+  "score": 0.011937,
   "first_seen": "2026-12-14T18:33:28Z",
   "last_updated": "2026-12-14T18:33:28Z",
   "pulse": [
@@ -1000,7 +1034,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018639,
+  "score": 0.011371,
   "first_seen": "2026-12-14T17:59:49Z",
   "last_updated": "2026-12-14T17:59:49Z",
   "pulse": [
@@ -1032,7 +1066,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016837,
+  "score": 0.010272,
   "first_seen": "2026-12-14T16:49:25Z",
   "last_updated": "2026-12-14T16:49:25Z",
   "pulse": [
@@ -1064,7 +1098,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015808,
+  "score": 0.009644,
   "first_seen": "2026-12-14T16:05:44Z",
   "last_updated": "2026-12-14T16:05:44Z",
   "pulse": [
@@ -1098,7 +1132,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.01507,
+  "score": 0.009194,
   "first_seen": "2026-12-13T23:42:53Z",
   "last_updated": "2026-12-14T08:59:08Z",
   "pulse": [
@@ -1130,7 +1164,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014734,
+  "score": 0.008989,
   "first_seen": "2026-12-14T15:17:00Z",
   "last_updated": "2026-12-14T15:17:00Z",
   "pulse": [
@@ -1145,10 +1179,8 @@
   ]
  },
  {
-  "id": "946cc3b7d4336d1e307294836b716ef0bbce1e02",
+  "id": "84f8bbef1a4b56582e0166018c9690b5cd938115",
   "article_ids": [
-   "10248855679449eeed050901fd579e793221c34b",
-   "946cc3b7d4336d1e307294836b716ef0bbce1e02",
    "84f8bbef1a4b56582e0166018c9690b5cd938115",
    "c6e69a53ff035910e1a3441650008dee1f9f57b8",
    "be9241619023a533c19253f790ffa3c8b21fd1b3",
@@ -1157,21 +1189,21 @@
    "ae3613851e334e406613cdfec8cd05e161728feb",
    "c762d83c8cb1c690cabad3c80a8f76bc78861d5b"
   ],
-  "lead_article_id": "10248855679449eeed050901fd579e793221c34b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35035169",
+  "lead_article_id": "84f8bbef1a4b56582e0166018c9690b5cd938115",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-lineup-vs-crystal-35042023",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "How Manchester United should line up vs Crystal Palace in Premier League fixture",
-  "headline": "How Manchester United should line up vs Crystal Palace in Premier League fixture",
+  "original_headline": "Manchester United lineup vs Crystal Palace predicted as three players dropped and big call made",
+  "headline": "Manchester United lineup vs Crystal Palace predicted as three players dropped and big call made",
   "rewritten": false,
-  "description": "Man Utd play Crystal Palace in the Premier League on Sunday and here is how our writers think they should line up.",
+  "description": "Man Utd take on Crystal Palace in the Premier League on Sunday and here is the predicted XI for the game.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.013518,
+  "score": 0.00853,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-14T14:39:36Z",
   "pulse": [
@@ -1203,7 +1235,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011144,
+  "score": 0.006798,
   "first_seen": "2026-12-14T12:03:36Z",
   "last_updated": "2026-12-14T12:03:36Z",
   "pulse": [
@@ -1235,7 +1267,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010922,
+  "score": 0.006663,
   "first_seen": "2026-12-14T11:49:41Z",
   "last_updated": "2026-12-14T11:49:41Z",
   "pulse": [
@@ -1268,7 +1300,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008217,
+  "score": 0.005013,
   "first_seen": "2026-12-13T23:23:53Z",
   "last_updated": "2026-12-14T13:07:01Z",
   "pulse": [
@@ -1301,7 +1333,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008111,
+  "score": 0.004948,
   "first_seen": "2026-12-13T23:14:44Z",
   "last_updated": "2026-12-14T12:58:06Z",
   "pulse": [
@@ -1333,7 +1365,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007844,
+  "score": 0.004786,
   "first_seen": "2026-12-14T08:00:28Z",
   "last_updated": "2026-12-14T08:00:28Z",
   "pulse": [
@@ -1366,7 +1398,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007367,
+  "score": 0.004494,
   "first_seen": "2026-12-14T06:00:00Z",
   "last_updated": "2026-12-14T07:55:30Z",
   "pulse": [
@@ -1398,7 +1430,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006884,
+  "score": 0.004199,
   "first_seen": "2026-12-14T06:30:00Z",
   "last_updated": "2026-12-14T06:30:00Z",
   "pulse": [
@@ -1430,7 +1462,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006045,
+  "score": 0.003688,
   "first_seen": "2026-12-14T05:00:00Z",
   "last_updated": "2026-12-14T05:00:00Z",
   "pulse": [
@@ -1463,7 +1495,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004751,
+  "score": 0.002898,
   "first_seen": "2026-12-13T21:39:43Z",
   "last_updated": "2026-12-14T04:30:00Z",
   "pulse": [
@@ -1496,41 +1528,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004478,
+  "score": 0.002732,
   "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-14T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "46938ade8c6bd81e756d290d3f634e4311802aa6",
-  "article_ids": [
-   "46938ade8c6bd81e756d290d3f634e4311802aa6"
-  ],
-  "lead_article_id": "46938ade8c6bd81e756d290d3f634e4311802aa6",
-  "url": "https://strettynews.com/2026/12/13/osorio-sets-up-mateta-twice-as-crystal-palace-beat-united-despite-25-shots",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Palace beat 25-shot United 2-1 as Osorio sets up Mateta twice at Selhurst Park",
-  "headline": "Palace beat 25-shot United 2-1 as Osorio sets up Mateta twice at Selhurst Park",
-  "rewritten": false,
-  "description": "Manchester United created far more chances than Crystal Palace but still left Selhurst Park beaten. Mauricio Pochettino's side are now level on points with the 20th-placed hosts, with a trip to leaders Arsenal next.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00337,
-  "first_seen": "2026-12-13T21:06:06Z",
-  "last_updated": "2026-12-13T22:15:20Z",
   "pulse": [
    0,
    0,
@@ -1560,7 +1560,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002966,
+  "score": 0.001809,
   "first_seen": "2026-12-13T20:46:55Z",
   "last_updated": "2026-12-13T20:46:55Z",
   "pulse": [
@@ -1592,7 +1592,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001648,
+  "score": 0.001005,
   "first_seen": "2026-12-13T14:00:00Z",
   "last_updated": "2026-12-13T14:00:00Z",
   "pulse": [
@@ -1624,7 +1624,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001594,
+  "score": 0.000972,
   "first_seen": "2026-12-13T13:36:48Z",
   "last_updated": "2026-12-13T13:36:48Z",
   "pulse": [
@@ -1656,7 +1656,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001545,
+  "score": 0.000943,
   "first_seen": "2026-12-13T13:15:33Z",
   "last_updated": "2026-12-13T13:15:33Z",
   "pulse": [
