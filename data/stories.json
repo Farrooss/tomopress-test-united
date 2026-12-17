@@ -19,9 +19,73 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.666619,
+  "score": 1.467498,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0f1093f3b67b6461df8dfe8a74ab5fbd2e367d8e",
+  "article_ids": [
+   "0f1093f3b67b6461df8dfe8a74ab5fbd2e367d8e"
+  ],
+  "lead_article_id": "0f1093f3b67b6461df8dfe8a74ab5fbd2e367d8e",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/man-city-star-erling-haaland-35072368",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man City star Erling Haaland leaves kids and parents stunned after going undercover as Santa at The Trafford Centre",
+  "headline": "Man City star Erling Haaland leaves kids and parents stunned after going undercover as Santa at The Trafford Centre",
+  "rewritten": false,
+  "description": "The Blues striker's festive stunt left football fans in disbelief",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.956948,
+  "first_seen": "2026-12-17T21:13:36Z",
+  "last_updated": "2026-12-17T21:13:36Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "22401e21be6bc91b9d23a7c5e35962a87c37343b",
+  "article_ids": [
+   "22401e21be6bc91b9d23a7c5e35962a87c37343b"
+  ],
+  "lead_article_id": "22401e21be6bc91b9d23a7c5e35962a87c37343b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/ollie-watkins-fight-manchester-united-35072245",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United target Ollie Watkins in huge bust-up with teammate as striker pulled away by boss",
+  "headline": "Man United target Ollie Watkins in huge bust-up with teammate as striker pulled away by boss",
+  "rewritten": false,
+  "description": "Ollie Watkins is on Manchester United's radar ahead of the January transfer window reopening on New Year's Day",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.90764,
+  "first_seen": "2026-12-17T19:23:42Z",
+  "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
    0,
    0,
@@ -51,7 +115,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.914262,
+  "score": 0.80503,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -83,7 +147,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.857221,
+  "score": 0.754804,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-17T13:00:38Z",
   "pulse": [
@@ -115,7 +179,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.806569,
+  "score": 0.710203,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -147,7 +211,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.795547,
+  "score": 0.687467,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -179,7 +243,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.74276,
+  "score": 0.5595,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -211,7 +275,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.727165,
+  "score": 0.524993,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -243,7 +307,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.629335,
+  "score": 0.429641,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -275,7 +339,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.300132,
+  "score": 0.204897,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -307,9 +371,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.273269,
+  "score": 0.186558,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-16T19:22:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+  "article_ids": [
+   "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+   "b748499cd9dbd64a9f733edbc4fc1755c380bfe0",
+   "5d1f0bda85fd3e1ea81a8c1a3ebf94f4a1af44a0"
+  ],
+  "lead_article_id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-manchester-united-takeover-news-35056226",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+  "headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
+  "rewritten": false,
+  "description": "A vast majority of Manchester United supporters are pushing for the Glazers to sell their controlling stake in the club sooner rather than later",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.165035,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-17T20:39:08Z",
   "pulse": [
    0,
    0,
@@ -339,139 +437,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.226082,
+  "score": 0.154344,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
-  "article_ids": [
-   "dc52195d6e86d33872c8a1458b349a8fc7115870",
-   "b982378a64fa3787d8ba8c835657358cc430958a"
-  ],
-  "lead_article_id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "How Man Utd youngsters can help first-team situation",
-  "headline": "How Man Utd youngsters can help first-team situation",
-  "rewritten": false,
-  "description": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.203684,
-  "first_seen": "2026-12-16T07:52:48Z",
-  "last_updated": "2026-12-16T08:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
-  "article_ids": [
-   "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6"
-  ],
-  "lead_article_id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-transfer-news-35061403",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
-  "headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
-  "rewritten": false,
-  "description": "All the latest news from Manchester United throughout the day as talk of a sale continues and preparations are made for the transfer window",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.1896,
-  "first_seen": "2026-12-16T15:09:11Z",
-  "last_updated": "2026-12-16T15:09:11Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6ce1d5604e804153152e71357e3dfe57e0ec86da",
-  "article_ids": [
-   "6ce1d5604e804153152e71357e3dfe57e0ec86da"
-  ],
-  "lead_article_id": "6ce1d5604e804153152e71357e3dfe57e0ec86da",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Arsenal won title despite most injuries in Europe",
-  "headline": "Arsenal won title despite most injuries in Europe",
-  "rewritten": false,
-  "description": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.187143,
-  "first_seen": "2026-12-16T15:00:09Z",
-  "last_updated": "2026-12-16T15:00:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "becf70c88a953a732ea256884ef658da4ee082c8",
-  "article_ids": [
-   "becf70c88a953a732ea256884ef658da4ee082c8"
-  ],
-  "lead_article_id": "becf70c88a953a732ea256884ef658da4ee082c8",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "When is the EFL Cup semi-final draw?",
-  "headline": "When is the EFL Cup semi-final draw?",
-  "rewritten": false,
-  "description": "The semi-final draw for this season's EFL Cup will take place later this week",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.172231,
-  "first_seen": "2026-12-16T14:02:39Z",
-  "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
    0,
    0,
@@ -507,9 +475,139 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.170042,
+  "score": 0.149726,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-17T15:40:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
+  "article_ids": [
+   "dc52195d6e86d33872c8a1458b349a8fc7115870",
+   "b982378a64fa3787d8ba8c835657358cc430958a"
+  ],
+  "lead_article_id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "How Man Utd youngsters can help first-team situation",
+  "headline": "How Man Utd youngsters can help first-team situation",
+  "rewritten": false,
+  "description": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.139053,
+  "first_seen": "2026-12-16T07:52:48Z",
+  "last_updated": "2026-12-16T08:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
+  "article_ids": [
+   "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6"
+  ],
+  "lead_article_id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-transfer-news-35061403",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
+  "headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
+  "rewritten": false,
+  "description": "All the latest news from Manchester United throughout the day as talk of a sale continues and preparations are made for the transfer window",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.129438,
+  "first_seen": "2026-12-16T15:09:11Z",
+  "last_updated": "2026-12-16T15:09:11Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6ce1d5604e804153152e71357e3dfe57e0ec86da",
+  "article_ids": [
+   "6ce1d5604e804153152e71357e3dfe57e0ec86da"
+  ],
+  "lead_article_id": "6ce1d5604e804153152e71357e3dfe57e0ec86da",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Arsenal won title despite most injuries in Europe",
+  "headline": "Arsenal won title despite most injuries in Europe",
+  "rewritten": false,
+  "description": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.127761,
+  "first_seen": "2026-12-16T15:00:09Z",
+  "last_updated": "2026-12-16T15:00:09Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "becf70c88a953a732ea256884ef658da4ee082c8",
+  "article_ids": [
+   "becf70c88a953a732ea256884ef658da4ee082c8"
+  ],
+  "lead_article_id": "becf70c88a953a732ea256884ef658da4ee082c8",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "When is the EFL Cup semi-final draw?",
+  "headline": "When is the EFL Cup semi-final draw?",
+  "rewritten": false,
+  "description": "The semi-final draw for this season's EFL Cup will take place later this week",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.117581,
+  "first_seen": "2026-12-16T14:02:39Z",
+  "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
    0,
    0,
@@ -539,7 +637,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.155658,
+  "score": 0.106266,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-16T12:52:35Z",
   "pulse": [
@@ -571,7 +669,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.132301,
+  "score": 0.090321,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -603,7 +701,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.123044,
+  "score": 0.084001,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -635,7 +733,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.097475,
+  "score": 0.066545,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-16T07:28:27Z",
   "pulse": [
@@ -667,7 +765,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.096246,
+  "score": 0.065706,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -699,7 +797,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.096186,
+  "score": 0.065665,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
   "pulse": [
@@ -714,106 +812,29 @@
   ]
  },
  {
-  "id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
+  "id": "4f78988083f0ab950df91bc079d14bd08ccda7a2",
   "article_ids": [
-   "458a7b3a3b777a98a4f225aa42dc89ad9989c047"
-  ],
-  "lead_article_id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-man-united-transfers-35061247",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
-  "headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
-  "rewritten": false,
-  "description": "Mauricio Pochettino remains in crisis mode at Manchester United and the Argentine boss has a history of being rather cutthroat",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.078667,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "317e61bd9ec2e723b875dc34758d5ab210a0c467",
-  "article_ids": [
-   "be9241619023a533c19253f790ffa3c8b21fd1b3",
-   "8dd0460ca24aa33e206338f8d4d82395fc0e29c4",
-   "da0c143c8d124bd132d2f79124f656d89faba8e6",
-   "ae3613851e334e406613cdfec8cd05e161728feb",
-   "317e61bd9ec2e723b875dc34758d5ab210a0c467",
-   "f0ef3aa46ca7bc3b88d81a813ef235158025e63f",
-   "2dd9e9a883d87db3d19f033d66800f3fa72b296c",
-   "dfbea6d0efb036844c71797b577d21f891dddb4e",
-   "46938ade8c6bd81e756d290d3f634e4311802aa6",
    "4f78988083f0ab950df91bc079d14bd08ccda7a2",
-   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b",
-   "bfa5999150941f10582857c8557da473edf932f4"
-  ],
-  "lead_article_id": "be9241619023a533c19253f790ffa3c8b21fd1b3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-gives-return-timeframe-35050535",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino gives Man United return timeframe after Matheus Cunha and Matthijs de Ligt injuries",
-  "headline": "Mauricio Pochettino gives Man United return timeframe after Matheus Cunha and Matthijs de Ligt injuries",
-  "rewritten": false,
-  "description": "Man Utd player Crystal Palace this evening as they look to secure the win that will take them out of the Premier League relegation zone.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 4,
-  "topics": [],
-  "score": 0.062149,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
-  "article_ids": [
    "efece2820587528897f9fd867a2bb77063b29fb2",
-   "64a4077357c64dacd8d93b93b623b478e5108dfb",
    "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
    "aaecce9f74a50ab5864dea624832a0e8e7d97798"
   ],
-  "lead_article_id": "efece2820587528897f9fd867a2bb77063b29fb2",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-palace-35050930",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
-  "headline": "Mauricio Pochettino finally gets Man United opportunity after son pointed out problem",
+  "lead_article_id": "4f78988083f0ab950df91bc079d14bd08ccda7a2",
+  "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
+  "headline": "Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up",
   "rewritten": false,
-  "description": "Mauricio Pochettino has struggled to reverse fortunes with Manchester United since taking the reins in November, but has a major opportunity to change things this week",
+  "description": "Crystal Palace loss leaves team only off bottom on goal difference Pochettino: ‘We have enough quality to be in a different place’ Mauricio Pochettino said that Manchester United must learn from their defeat to Crystal…",
   "outlets": [
    "BBC Sport",
-   "MEN - Manchester United FC"
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [],
-  "score": 0.03723,
+  "score": 0.031046,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
@@ -845,42 +866,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028025,
+  "score": 0.019133,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
-  "article_ids": [
-   "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
-   "b748499cd9dbd64a9f733edbc4fc1755c380bfe0"
-  ],
-  "lead_article_id": "f6827533e9c6b0aa15af9af74b302dfe81b47f4a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-manchester-united-takeover-news-35056226",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
-  "headline": "The Glazers 'closer than ever' to selling Man United as huge family split emerges",
-  "rewritten": false,
-  "description": "A vast majority of Manchester United supporters are pushing for the Glazers to sell their controlling stake in the club sooner rather than later",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.023145,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-15T18:08:03Z",
   "pulse": [
    0,
    0,
@@ -896,6 +884,7 @@
   "id": "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
   "article_ids": [
    "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
+   "eb9de4a9c1a0f924be9019eed668fd4544ae72b7",
    "a9aacc01e77938c2fa6d0712c35347ff7f33e5fb"
   ],
   "lead_article_id": "88ee89637a50f25ce3c878338dc9c2abe4d4302e",
@@ -907,14 +896,83 @@
   "rewritten": false,
   "description": "Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find…",
   "outlets": [
+   "MEN - Manchester United FC",
    "Manchester United | The Guardian",
    "Stretty News"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [],
-  "score": 0.020793,
-  "first_seen": "2026-12-13T23:05:05Z",
+  "score": 0.018563,
+  "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-15T10:03:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
+  "article_ids": [
+   "64a4077357c64dacd8d93b93b623b478e5108dfb",
+   "458a7b3a3b777a98a4f225aa42dc89ad9989c047"
+  ],
+  "lead_article_id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-rules-35051537",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+  "headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+  "rewritten": false,
+  "description": "Mauricio Pochettino is attempting to shake things up at Manchester United as the Reds attempt to pull clear of the Premier League relegation battle",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.016537,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-16T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
+  "article_ids": [
+   "02874c50c0201a4a38a6256d0ffa6795e4e85045",
+   "e28ce258ed23e12d826cfc111ba6841b2490054f",
+   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b",
+   "bfa5999150941f10582857c8557da473edf932f4"
+  ],
+  "lead_article_id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/bryan-mbeumo-gives-awkward-interview-35049791",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
+  "headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
+  "rewritten": false,
+  "description": "Man Utd forward Bryan Mbeumo spoke after his side's disappointing 2-1 defeat to Crystal Palace in the Premier League.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.01382,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -944,7 +1002,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01955,
+  "score": 0.013346,
   "first_seen": "2026-12-15T12:55:52Z",
   "last_updated": "2026-12-15T12:55:52Z",
   "pulse": [
@@ -976,7 +1034,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018034,
+  "score": 0.012312,
   "first_seen": "2026-12-15T12:00:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
@@ -1008,7 +1066,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01762,
+  "score": 0.012029,
   "first_seen": "2026-12-15T11:43:55Z",
   "last_updated": "2026-12-15T11:43:55Z",
   "pulse": [
@@ -1040,7 +1098,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01511,
+  "score": 0.010316,
   "first_seen": "2026-12-15T09:57:30Z",
   "last_updated": "2026-12-15T09:57:30Z",
   "pulse": [
@@ -1072,7 +1130,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01455,
+  "score": 0.009933,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -1104,7 +1162,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013765,
+  "score": 0.009397,
   "first_seen": "2026-12-15T08:52:54Z",
   "last_updated": "2026-12-15T08:52:54Z",
   "pulse": [
@@ -1138,7 +1196,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.009987,
+  "score": 0.006818,
   "first_seen": "2026-12-14T10:14:30Z",
   "last_updated": "2026-12-14T23:07:40Z",
   "pulse": [
@@ -1171,7 +1229,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008904,
+  "score": 0.006079,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-15T12:03:12Z",
   "pulse": [
@@ -1203,7 +1261,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004492,
+  "score": 0.003067,
   "first_seen": "2026-12-14T19:57:26Z",
   "last_updated": "2026-12-14T19:57:26Z",
   "pulse": [
@@ -1235,7 +1293,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003979,
+  "score": 0.002716,
   "first_seen": "2026-12-14T18:33:28Z",
   "last_updated": "2026-12-14T18:33:28Z",
   "pulse": [
@@ -1267,7 +1325,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00379,
+  "score": 0.002588,
   "first_seen": "2026-12-14T17:59:49Z",
   "last_updated": "2026-12-14T17:59:49Z",
   "pulse": [
@@ -1299,7 +1357,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003424,
+  "score": 0.002337,
   "first_seen": "2026-12-14T16:49:25Z",
   "last_updated": "2026-12-14T16:49:25Z",
   "pulse": [
@@ -1331,7 +1389,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003215,
+  "score": 0.002195,
   "first_seen": "2026-12-14T16:05:44Z",
   "last_updated": "2026-12-14T16:05:44Z",
   "pulse": [
@@ -1365,7 +1423,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.003064,
+  "score": 0.002092,
   "first_seen": "2026-12-13T23:42:53Z",
   "last_updated": "2026-12-14T08:59:08Z",
   "pulse": [
@@ -1397,7 +1455,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002996,
+  "score": 0.002045,
   "first_seen": "2026-12-14T15:17:00Z",
   "last_updated": "2026-12-14T15:17:00Z",
   "pulse": [
@@ -1429,7 +1487,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002266,
+  "score": 0.001547,
   "first_seen": "2026-12-14T12:03:36Z",
   "last_updated": "2026-12-14T12:03:36Z",
   "pulse": [
@@ -1461,7 +1519,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002221,
+  "score": 0.001516,
   "first_seen": "2026-12-14T11:49:41Z",
   "last_updated": "2026-12-14T11:49:41Z",
   "pulse": [
@@ -1494,7 +1552,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001671,
+  "score": 0.001141,
   "first_seen": "2026-12-13T23:23:53Z",
   "last_updated": "2026-12-14T13:07:01Z",
   "pulse": [
@@ -1527,7 +1585,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001649,
+  "score": 0.001126,
   "first_seen": "2026-12-13T23:14:44Z",
   "last_updated": "2026-12-14T12:58:06Z",
   "pulse": [
@@ -1559,42 +1617,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001595,
+  "score": 0.001089,
   "first_seen": "2026-12-14T08:00:28Z",
   "last_updated": "2026-12-14T08:00:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
-  "article_ids": [
-   "02874c50c0201a4a38a6256d0ffa6795e4e85045",
-   "e28ce258ed23e12d826cfc111ba6841b2490054f"
-  ],
-  "lead_article_id": "02874c50c0201a4a38a6256d0ffa6795e4e85045",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/bryan-mbeumo-gives-awkward-interview-35049791",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
-  "headline": "Bryan Mbeumo gives awkward interview after shocking Manchester United defeat",
-  "rewritten": false,
-  "description": "Man Utd forward Bryan Mbeumo spoke after his side's disappointing 2-1 defeat to Crystal Palace in the Premier League.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001498,
-  "first_seen": "2026-12-14T06:00:00Z",
-  "last_updated": "2026-12-14T07:55:30Z",
   "pulse": [
    0,
    0,
@@ -1624,7 +1649,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.0014,
+  "score": 0.000956,
   "first_seen": "2026-12-14T06:30:00Z",
   "last_updated": "2026-12-14T06:30:00Z",
   "pulse": [
@@ -1656,7 +1681,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001229,
+  "score": 0.000839,
   "first_seen": "2026-12-14T05:00:00Z",
   "last_updated": "2026-12-14T05:00:00Z",
   "pulse": [
@@ -1671,92 +1696,26 @@
   ]
  },
  {
-  "id": "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
+  "id": "9a4d9edce5065f9b8a45cd28d8f10ef376af3783",
   "article_ids": [
-   "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
    "9a4d9edce5065f9b8a45cd28d8f10ef376af3783"
   ],
-  "lead_article_id": "dd5ffe003317d9f13ea4f5c3c07a15e5ebbc8213",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-manchester-united-can-35050862",
+  "lead_article_id": "9a4d9edce5065f9b8a45cd28d8f10ef376af3783",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/thomas-frank-gives-transfer-update-35050915",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Poll: Should Manchester United do all they can to try and sign Jean-Philippe Mateta in January?",
-  "headline": "Poll: Should Manchester United do all they can to try and sign Jean-Philippe Mateta in January?",
+  "original_headline": "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester United links",
+  "headline": "Thomas Frank gives transfer update on Jean-Philippe Mateta amid Manchester United links",
   "rewritten": false,
-  "description": "Jean-Philippe Mateta scored twice on Sunday as Crystal Palace condemned Man United to yet another defeat.",
+  "description": "Crystal Palace striker Jean-Philippe Mateta has been linked with a move away from Selhurst Park again this winter.",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000966,
+  "score": 0.000804,
   "first_seen": "2026-12-13T21:39:43Z",
   "last_updated": "2026-12-14T04:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "412cf70cfdbf10cf5b426e10a041fd7836581c96",
-  "article_ids": [
-   "412cf70cfdbf10cf5b426e10a041fd7836581c96",
-   "eb9de4a9c1a0f924be9019eed668fd4544ae72b7"
-  ],
-  "lead_article_id": "412cf70cfdbf10cf5b426e10a041fd7836581c96",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/ayden-heaven-crystal-palace-united-35050760",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Ayden Heaven decision immediately backfires as Man United 'absolute calamity' slammed",
-  "headline": "Ayden Heaven decision immediately backfires as Man United 'absolute calamity' slammed",
-  "rewritten": false,
-  "description": "Things went from bad to worse for Manchester United",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000911,
-  "first_seen": "2026-12-13T20:36:43Z",
-  "last_updated": "2026-12-14T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f56039f40dbc8c3ca8d40f374efb9821d30101d7",
-  "article_ids": [
-   "f56039f40dbc8c3ca8d40f374efb9821d30101d7"
-  ],
-  "lead_article_id": "f56039f40dbc8c3ca8d40f374efb9821d30101d7",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/luke-shaw-united-palace-neck-35050788",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Luke Shaw’s neck marks explained as Man United fans all left asking the same question",
-  "headline": "Luke Shaw’s neck marks explained as Man United fans all left asking the same question",
-  "rewritten": false,
-  "description": "Luke Shaw was spotted with strange marks on his necks during Manchester United's trip to Selhurst Park on Sunday evening, with social media ablaze with questions",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000603,
-  "first_seen": "2026-12-13T20:46:55Z",
-  "last_updated": "2026-12-13T20:46:55Z",
   "pulse": [
    0,
    0,
