@@ -1,5 +1,76 @@
 [
  {
+  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "article_ids": [
+   "c40512e59c8274809366772a7cb2d813ae641ac5",
+   "6b80becd1c153a92767e142b9abb33180f852561",
+   "e879af390bdf34929211537b8b78cc11263604e1",
+   "7f97c3b2c605343aa09495354d34df3cab96954a"
+  ],
+  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "rewritten": false,
+  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 2.645005,
+  "first_seen": "2026-12-18T10:15:00Z",
+  "last_updated": "2026-12-18T13:14:59Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+  "article_ids": [
+   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+   "13ba9555d90f2d6e16c3e07bfca640e852ea22af"
+  ],
+  "lead_article_id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-man-united-35072684",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
+  "headline": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
+  "rewritten": false,
+  "description": "Man Utd want to strengthen their squad in January and Mauricio Pochettino insists they can still target elite-level players.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.765089,
+  "first_seen": "2026-12-18T10:55:14Z",
+  "last_updated": "2026-12-18T12:45:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "0356c3f5c99625e91d791b779267bf83f4ee4bea",
   "article_ids": [
    "0356c3f5c99625e91d791b779267bf83f4ee4bea",
@@ -19,7 +90,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.409485,
+  "score": 1.148292,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -30,6 +101,72 @@
    0,
    0,
    0,
+   0
+  ]
+ },
+ {
+  "id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+  "article_ids": [
+   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+   "1f9d379df61ec036b81c69be4229eaa929082417"
+  ],
+  "lead_article_id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/matheus-cunha-manchester-united-arsenal-35066469",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+  "headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+  "rewritten": false,
+  "description": "Matheus Cunha has spoken openly about the feelings of Manchester United's squad amid the intense scrutiny they are under as they attempt to turn around their awful Premier League form",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.048754,
+  "first_seen": "2026-12-16T19:22:19Z",
+  "last_updated": "2026-12-18T07:19:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
+  "article_ids": [
+   "42b7612b6789d2f4b20b309181b4eefc4d89933c"
+  ],
+  "lead_article_id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
+  "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+  "headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+  "rewritten": false,
+  "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble…",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.990857,
+  "first_seen": "2026-12-18T15:51:22Z",
+  "last_updated": "2026-12-18T15:51:22Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0
   ]
  },
@@ -53,13 +190,109 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.200042,
+  "score": 0.987544,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0c6e4be777b091dbdd550d96a6e12a81a4b06e61",
+  "article_ids": [
+   "0c6e4be777b091dbdd550d96a6e12a81a4b06e61"
+  ],
+  "lead_article_id": "0c6e4be777b091dbdd550d96a6e12a81a4b06e61",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-jim-ratcliffe-35075507",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Every Glazer's stance on selling and Man United rule that puts Sir Jim Ratcliffe at risk",
+  "headline": "Every Glazer's stance on selling and Man United rule that puts Sir Jim Ratcliffe at risk",
+  "rewritten": false,
+  "description": "Manchester United are shrouded in chaos at the minute and rumours suggest that the Glazer family could look to sell their majority stake",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.957043,
+  "first_seen": "2026-12-18T14:39:14Z",
+  "last_updated": "2026-12-18T14:39:14Z",
+  "pulse": [
+   0,
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "article_ids": [
+   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae"
+  ],
+  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "rewritten": false,
+  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.860462,
+  "first_seen": "2026-12-18T10:58:14Z",
+  "last_updated": "2026-12-18T10:58:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "de3836116ba12000f32ea815919d3cbb28e656dc",
+  "article_ids": [
+   "de3836116ba12000f32ea815919d3cbb28e656dc"
+  ],
+  "lead_article_id": "de3836116ba12000f32ea815919d3cbb28e656dc",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jason-wilcox-ausilio-35073548",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
+  "headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
+  "rewritten": false,
+  "description": "Manchester United appear to have found a viable replacement for Jason Wilcox and the seasoned sporting director has a telling track record",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.85763,
+  "first_seen": "2026-12-18T10:51:23Z",
+  "last_updated": "2026-12-18T10:51:23Z",
+  "pulse": [
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -86,15 +319,15 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.966052,
+  "score": 0.794988,
   "first_seen": "2026-12-18T08:13:49Z",
   "last_updated": "2026-12-18T08:26:43Z",
   "pulse": [
    0,
    0,
    0,
-   1,
-   1,
+   0,
+   0,
    0,
    0,
    0
@@ -103,7 +336,8 @@
  {
   "id": "d2faa5d690063ef763102df7543638163aff4a81",
   "article_ids": [
-   "d2faa5d690063ef763102df7543638163aff4a81"
+   "d2faa5d690063ef763102df7543638163aff4a81",
+   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb"
   ],
   "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
@@ -118,9 +352,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.93233,
+  "score": 0.767237,
   "first_seen": "2026-12-18T07:00:00Z",
-  "last_updated": "2026-12-18T07:00:00Z",
+  "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
    0,
    0,
@@ -150,7 +384,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.762352,
+  "score": 0.49383,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -182,7 +416,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.694992,
+  "score": 0.387311,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -216,7 +450,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.627718,
+  "score": 0.34982,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -248,41 +482,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.593003,
+  "score": 0.330474,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac",
-  "article_ids": [
-   "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac"
-  ],
-  "lead_article_id": "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac",
-  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/ex-manchester-united-star-paul-35070582",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Ex-Manchester United star Paul Ince charged with assaulting police officer",
-  "headline": "Ex-Manchester United star Paul Ince charged with assaulting police officer",
-  "rewritten": false,
-  "description": "The former midfielder is accused of speeding, failing to provide a specimen, failing to stop for police, and two counts of assault",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.413762,
-  "first_seen": "2026-12-17T15:14:28Z",
-  "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
    0,
    0,
@@ -313,12 +515,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.294966,
+  "score": 0.242735,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac",
+  "article_ids": [
+   "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac"
+  ],
+  "lead_article_id": "2d5f0f71cfbd563f9a9480cb83af41b8d43f74ac",
+  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/ex-manchester-united-star-paul-35070582",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Ex-Manchester United star Paul Ince charged with assaulting police officer",
+  "headline": "Ex-Manchester United star Paul Ince charged with assaulting police officer",
+  "rewritten": false,
+  "description": "The former midfielder is accused of speeding, failing to provide a specimen, failing to stop for police, and two counts of assault",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.230585,
+  "first_seen": "2026-12-17T15:14:28Z",
+  "last_updated": "2026-12-17T15:14:28Z",
+  "pulse": [
+   0,
+   0,
    0,
    0,
    0,
@@ -345,7 +579,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.284095,
+  "score": 0.158323,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -377,7 +611,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.272607,
+  "score": 0.151921,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -409,7 +643,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.221863,
+  "score": 0.123642,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -441,7 +675,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.20818,
+  "score": 0.116016,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -473,7 +707,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.170369,
+  "score": 0.094945,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -507,7 +741,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.115946,
+  "score": 0.064615,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-17T20:39:08Z",
   "pulse": [
@@ -539,7 +773,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.08125,
+  "score": 0.04528,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -577,41 +811,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.078935,
+  "score": 0.043989,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-17T15:40:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-  "article_ids": [
-   "9ff5afcecded0820ac0781b9c55252757e8e55f3"
-  ],
-  "lead_article_id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/matheus-cunha-manchester-united-arsenal-35066469",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-  "headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-  "rewritten": false,
-  "description": "Matheus Cunha has spoken openly about the feelings of Manchester United's squad amid the intense scrutiny they are under as they attempt to turn around their awful Premier League form",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.073977,
-  "first_seen": "2026-12-16T19:22:19Z",
-  "last_updated": "2026-12-16T19:22:19Z",
   "pulse": [
    0,
    0,
@@ -641,7 +843,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.061203,
+  "score": 0.034108,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -675,7 +877,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.05514,
+  "score": 0.030729,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -707,7 +909,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.050662,
+  "score": 0.028233,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -739,7 +941,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.046625,
+  "score": 0.025984,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -771,7 +973,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042139,
+  "score": 0.023483,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-16T12:52:35Z",
   "pulse": [
@@ -803,7 +1005,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.035816,
+  "score": 0.01996,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -835,7 +1037,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.03331,
+  "score": 0.018563,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -867,7 +1069,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026055,
+  "score": 0.01452,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -899,9 +1101,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026039,
+  "score": 0.014511,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bfa5999150941f10582857c8557da473edf932f4",
+  "article_ids": [
+   "bfa5999150941f10582857c8557da473edf932f4",
+   "e28ce258ed23e12d826cfc111ba6841b2490054f"
+  ],
+  "lead_article_id": "bfa5999150941f10582857c8557da473edf932f4",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-pochettino-said-after-man-35060608",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
+  "headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
+  "rewritten": false,
+  "description": "Manchester United have just two Premier League wins from 15 games following defeat to Palace on Sunday. Anyone who thinks they can't go down is sadly mistaken.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.013952,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
    0,
    0,
@@ -931,7 +1166,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.021296,
+  "score": 0.011868,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
@@ -946,63 +1181,28 @@
   ]
  },
  {
-  "id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
+  "id": "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
   "article_ids": [
-   "64a4077357c64dacd8d93b93b623b478e5108dfb",
    "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
    "aaecce9f74a50ab5864dea624832a0e8e7d97798"
   ],
-  "lead_article_id": "64a4077357c64dacd8d93b93b623b478e5108dfb",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mauricio-pochettino-rules-35051537",
+  "lead_article_id": "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-what-hes-been-35054163",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
-  "headline": "Eight Man United rules introduced by Mauricio Pochettino as Lisandro Martinez sparks change",
+  "original_headline": "Mauricio Pochettino is about to get what he's been crying out for at Manchester United",
+  "headline": "Mauricio Pochettino is about to get what he's been crying out for at Manchester United",
   "rewritten": false,
-  "description": "Mauricio Pochettino is attempting to shake things up at Manchester United as the Reds attempt to pull clear of the Premier League relegation battle",
+  "description": "Mauricio Pochettino will have been Man Utd head coach for a month on Wednesday and for the first time he has a chance to really get his ideas across this week.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.01061,
+  "score": 0.006954,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-15T16:45:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c762d83c8cb1c690cabad3c80a8f76bc78861d5b",
-  "article_ids": [
-   "c762d83c8cb1c690cabad3c80a8f76bc78861d5b",
-   "bfa5999150941f10582857c8557da473edf932f4",
-   "e28ce258ed23e12d826cfc111ba6841b2490054f"
-  ],
-  "lead_article_id": "c762d83c8cb1c690cabad3c80a8f76bc78861d5b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-de-ligt-sesko-yoro-35053757",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Cunha, De Ligt, Sesko, Yoro - Man United injury news and return dates after Crystal Palace loss",
-  "headline": "Cunha, De Ligt, Sesko, Yoro - Man United injury news and return dates after Crystal Palace loss",
-  "rewritten": false,
-  "description": "Man United lost 2-1 to Crystal Palace on Sunday evening and now face the very real possibility of being bottom of the Premier League table at Christmas.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.008273,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
    0,
    0,
@@ -1032,7 +1232,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007587,
+  "score": 0.004228,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
   "pulse": [
@@ -1064,9 +1264,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005292,
+  "score": 0.002949,
   "first_seen": "2026-12-15T12:55:52Z",
   "last_updated": "2026-12-15T12:55:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c3da742ea4f3c87523bd9de6b15548c0688fa33d",
+  "article_ids": [
+   "c3da742ea4f3c87523bd9de6b15548c0688fa33d"
+  ],
+  "lead_article_id": "c3da742ea4f3c87523bd9de6b15548c0688fa33d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-joshua-zirkzee-dropped-35057764",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
+  "headline": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
+  "rewritten": false,
+  "description": "Joshua Zirkzee has scored two goals in 17 games for Man United this season but has been trusted to lead the line by Mauricio Pochettino.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.002733,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-15T12:03:12Z",
   "pulse": [
    0,
    0,
@@ -1096,7 +1328,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004882,
+  "score": 0.002721,
   "first_seen": "2026-12-15T12:00:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
@@ -1128,7 +1360,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00477,
+  "score": 0.002658,
   "first_seen": "2026-12-15T11:43:55Z",
   "last_updated": "2026-12-15T11:43:55Z",
   "pulse": [
@@ -1160,7 +1392,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004126,
+  "score": 0.0023,
   "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-15T10:03:31Z",
   "pulse": [
@@ -1192,7 +1424,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004091,
+  "score": 0.00228,
   "first_seen": "2026-12-15T09:57:30Z",
   "last_updated": "2026-12-15T09:57:30Z",
   "pulse": [
@@ -1224,7 +1456,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003939,
+  "score": 0.002195,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -1256,7 +1488,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003726,
+  "score": 0.002077,
   "first_seen": "2026-12-15T08:52:54Z",
   "last_updated": "2026-12-15T08:52:54Z",
   "pulse": [
@@ -1271,61 +1503,26 @@
   ]
  },
  {
-  "id": "a588fd6ade68ddf4255d072e395994b6c7a137ca",
+  "id": "6cf0cc1d5bc7089114dbb38b51b6e96cde2cecf6",
   "article_ids": [
-   "a588fd6ade68ddf4255d072e395994b6c7a137ca",
    "6cf0cc1d5bc7089114dbb38b51b6e96cde2cecf6"
   ],
-  "lead_article_id": "a588fd6ade68ddf4255d072e395994b6c7a137ca",
-  "url": "https://www.bbc.co.uk/sport/videos/cq62pkwwppp0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Could Gibbs-White replace Fernandes?",
-  "headline": "Could Gibbs-White replace Fernandes?",
-  "rewritten": false,
-  "description": "Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United?",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.002704,
-  "first_seen": "2026-12-14T10:14:30Z",
-  "last_updated": "2026-12-14T23:07:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
-  "article_ids": [
-   "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
-   "c3da742ea4f3c87523bd9de6b15548c0688fa33d"
-  ],
-  "lead_article_id": "fa3939bcb1b8271f0e2ff43843769a3366d934fc",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-transfer-priority-obvious-35051914",
+  "lead_article_id": "6cf0cc1d5bc7089114dbb38b51b6e96cde2cecf6",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-fernandes-maguire-evra-35055985",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United transfer priority is obvious after what happened at Crystal Palace",
-  "headline": "Manchester United transfer priority is obvious after what happened at Crystal Palace",
+  "original_headline": "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernandes replacement",
+  "headline": "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernandes replacement",
   "rewritten": false,
-  "description": "Joshua Zirkzee is yet to score for Man Utd under Mauricio Pochettino but looks set to continue to play a big role for the club.",
+  "description": "Bruno Fernandes has been torn to shreds as Manchester United's struggles continue",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002411,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-15T12:03:12Z",
+  "score": 0.000892,
+  "first_seen": "2026-12-14T10:14:30Z",
+  "last_updated": "2026-12-14T23:07:40Z",
   "pulse": [
    0,
    0,
@@ -1355,7 +1552,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001216,
+  "score": 0.000678,
   "first_seen": "2026-12-14T19:57:26Z",
   "last_updated": "2026-12-14T19:57:26Z",
   "pulse": [
@@ -1387,7 +1584,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001077,
+  "score": 0.0006,
   "first_seen": "2026-12-14T18:33:28Z",
   "last_updated": "2026-12-14T18:33:28Z",
   "pulse": [
@@ -1419,7 +1616,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001026,
+  "score": 0.000572,
   "first_seen": "2026-12-14T17:59:49Z",
   "last_updated": "2026-12-14T17:59:49Z",
   "pulse": [
@@ -1451,201 +1648,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000927,
+  "score": 0.000517,
   "first_seen": "2026-12-14T16:49:25Z",
   "last_updated": "2026-12-14T16:49:25Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "60617488dedf67a2478ef410c7954dbbdc0269e4",
-  "article_ids": [
-   "60617488dedf67a2478ef410c7954dbbdc0269e4"
-  ],
-  "lead_article_id": "60617488dedf67a2478ef410c7954dbbdc0269e4",
-  "url": "https://www.theguardian.com/football/2026/dec/14/manchester-united-defence-mauricio-pochettino-no-easy-fixes",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-  "headline": "Manchester United’s defensive disasterclass leaves Pochettino with no easy fixes",
-  "rewritten": false,
-  "description": "Fans have no faith in club hierarchy to get it right in transfer window even as spectre of relegation looms large The Manchester United School for Delinquents had arrived for their trip to London on Sunday and the head…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00087,
-  "first_seen": "2026-12-14T16:05:44Z",
-  "last_updated": "2026-12-14T16:05:44Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "abec6a2ed1e4494a16b9477f86aa0f6b79686f6b",
-  "article_ids": [
-   "abec6a2ed1e4494a16b9477f86aa0f6b79686f6b"
-  ],
-  "lead_article_id": "abec6a2ed1e4494a16b9477f86aa0f6b79686f6b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/number-manchester-united-fans-against-35054022",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Number of Manchester United fans against a new stadium grows after 'huge swing'",
-  "headline": "Number of Manchester United fans against a new stadium grows after 'huge swing'",
-  "rewritten": false,
-  "description": "There is growing support among Man Utd's match-going fanbase for the club to abandon the new stadium project.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000811,
-  "first_seen": "2026-12-14T15:17:00Z",
-  "last_updated": "2026-12-14T15:17:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "89422444eebc1f14c6e38a4edbce8257d8315edd",
-  "article_ids": [
-   "89422444eebc1f14c6e38a4edbce8257d8315edd"
-  ],
-  "lead_article_id": "89422444eebc1f14c6e38a4edbce8257d8315edd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "How Man Utd defence has got worse - and a dilemma for January",
-  "headline": "How Man Utd defence has got worse - and a dilemma for January",
-  "rewritten": false,
-  "description": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000672,
-  "first_seen": "2026-12-13T23:23:53Z",
-  "last_updated": "2026-12-14T13:07:01Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c7c50f89e88b392b41036a6616838d103d32de86",
-  "article_ids": [
-   "c7c50f89e88b392b41036a6616838d103d32de86"
-  ],
-  "lead_article_id": "c7c50f89e88b392b41036a6616838d103d32de86",
-  "url": "https://www.bbc.co.uk/sport/football/videos/c8r4gv5490x0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'We'll be down there all season' - Man Utd fan on relegation",
-  "headline": "'We'll be down there all season' - Man Utd fan on relegation",
-  "rewritten": false,
-  "description": "Manchester United fan Joe Smith is bracing himself for a relegation battle that could go \"down to the final day\".",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000664,
-  "first_seen": "2026-12-13T23:14:44Z",
-  "last_updated": "2026-12-14T12:58:06Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d278f2fabf0e0c8a7f0f8a3f7fe13bb1d00e4363",
-  "article_ids": [
-   "d278f2fabf0e0c8a7f0f8a3f7fe13bb1d00e4363"
-  ],
-  "lead_article_id": "d278f2fabf0e0c8a7f0f8a3f7fe13bb1d00e4363",
-  "url": "https://strettynews.com/2026/12/14/arsenal-end-winless-run-before-united-visit-but-still-without-a-clean-sheet-in-seven",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Arsenal end winless run before United visit, but still without a clean sheet in seven",
-  "headline": "Arsenal end winless run before United visit, but still without a clean sheet in seven",
-  "rewritten": false,
-  "description": "Arsenal beat Bournemouth 4-1 to end a six-game winless run and go six points clear before hosting United. Their defence keeps leaking goals, and a United side level on points with Crystal Palace badly needs to turn…",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000613,
-  "first_seen": "2026-12-14T12:03:36Z",
-  "last_updated": "2026-12-14T12:03:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3d31d5bbab74907d4d47a578b0bf50f141ad7946",
-  "article_ids": [
-   "3d31d5bbab74907d4d47a578b0bf50f141ad7946"
-  ],
-  "lead_article_id": "3d31d5bbab74907d4d47a578b0bf50f141ad7946",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/salford-taxi-driver-taken-court-35052281",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Salford taxi driver taken to court after he's snared at Manchester United match",
-  "headline": "Salford taxi driver taken to court after he's snared at Manchester United match",
-  "rewritten": false,
-  "description": "Mohammed Aldaj was rumbled outside Old Trafford",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000601,
-  "first_seen": "2026-12-14T11:49:41Z",
-  "last_updated": "2026-12-14T11:49:41Z",
   "pulse": [
    0,
    0,
