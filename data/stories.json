@@ -22,7 +22,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.645005,
+  "score": 2.296012,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T13:14:59Z",
   "pulse": [
@@ -56,7 +56,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.765089,
+  "score": 1.532196,
   "first_seen": "2026-12-18T10:55:14Z",
   "last_updated": "2026-12-18T12:45:04Z",
   "pulse": [
@@ -71,28 +71,58 @@
   ]
  },
  {
-  "id": "0356c3f5c99625e91d791b779267bf83f4ee4bea",
+  "id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
   "article_ids": [
-   "0356c3f5c99625e91d791b779267bf83f4ee4bea",
-   "d514d699dd5706e2a8fca12f382711bb6e0eaf51"
+   "42b7612b6789d2f4b20b309181b4eefc4d89933c"
   ],
-  "lead_article_id": "0356c3f5c99625e91d791b779267bf83f4ee4bea",
-  "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
+  "lead_article_id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
+  "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
   "source_name": "Manchester United | The Guardian",
   "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-  "headline": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+  "original_headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+  "headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
   "rewritten": false,
-  "description": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace…",
+  "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble…",
   "outlets": [
-   "MEN - Manchester United FC",
    "Manchester United | The Guardian"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.148292,
-  "first_seen": "2026-12-17T13:00:38Z",
-  "last_updated": "2026-12-18T04:00:00Z",
+  "score": 0.860119,
+  "first_seen": "2026-12-18T15:51:22Z",
+  "last_updated": "2026-12-18T15:51:22Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0c6e4be777b091dbdd550d96a6e12a81a4b06e61",
+  "article_ids": [
+   "0c6e4be777b091dbdd550d96a6e12a81a4b06e61"
+  ],
+  "lead_article_id": "0c6e4be777b091dbdd550d96a6e12a81a4b06e61",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-jim-ratcliffe-35075507",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Every Glazer's stance on selling and Man United rule that puts Sir Jim Ratcliffe at risk",
+  "headline": "Every Glazer's stance on selling and Man United rule that puts Sir Jim Ratcliffe at risk",
+  "rewritten": false,
+  "description": "Manchester United are shrouded in chaos at the minute and rumours suggest that the Glazer family could look to sell their majority stake",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.830767,
+  "first_seen": "2026-12-18T14:39:14Z",
+  "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
    0,
    0,
@@ -124,7 +154,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.048754,
+  "score": 0.82312,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-18T07:19:45Z",
   "pulse": [
@@ -135,38 +165,6 @@
    0,
    0,
    0,
-   0
-  ]
- },
- {
-  "id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
-  "article_ids": [
-   "42b7612b6789d2f4b20b309181b4eefc4d89933c"
-  ],
-  "lead_article_id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
-  "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-  "headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-  "rewritten": false,
-  "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.990857,
-  "first_seen": "2026-12-18T15:51:22Z",
-  "last_updated": "2026-12-18T15:51:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1,
    0
   ]
  },
@@ -190,7 +188,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.987544,
+  "score": 0.812595,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -205,29 +203,31 @@
   ]
  },
  {
-  "id": "0c6e4be777b091dbdd550d96a6e12a81a4b06e61",
+  "id": "0356c3f5c99625e91d791b779267bf83f4ee4bea",
   "article_ids": [
-   "0c6e4be777b091dbdd550d96a6e12a81a4b06e61"
+   "0356c3f5c99625e91d791b779267bf83f4ee4bea",
+   "d514d699dd5706e2a8fca12f382711bb6e0eaf51"
   ],
-  "lead_article_id": "0c6e4be777b091dbdd550d96a6e12a81a4b06e61",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-jim-ratcliffe-35075507",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Every Glazer's stance on selling and Man United rule that puts Sir Jim Ratcliffe at risk",
-  "headline": "Every Glazer's stance on selling and Man United rule that puts Sir Jim Ratcliffe at risk",
+  "lead_article_id": "0356c3f5c99625e91d791b779267bf83f4ee4bea",
+  "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+  "headline": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
   "rewritten": false,
-  "description": "Manchester United are shrouded in chaos at the minute and rumours suggest that the Glazer family could look to sell their majority stake",
+  "description": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace…",
   "outlets": [
-   "MEN - Manchester United FC"
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.957043,
-  "first_seen": "2026-12-18T14:39:14Z",
-  "last_updated": "2026-12-18T14:39:14Z",
+  "score": 0.751095,
+  "first_seen": "2026-12-17T13:00:38Z",
+  "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -254,7 +254,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.860462,
+  "score": 0.746929,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-18T10:58:14Z",
   "pulse": [
@@ -286,42 +286,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.85763,
+  "score": 0.744471,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-  "article_ids": [
-   "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-   "79a651d961e007066d240d26e8e28b2776220f6d"
-  ],
-  "lead_article_id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'Bring on relegation' - why some Man Utd fans want the drop",
-  "headline": "'Bring on relegation' - why some Man Utd fans want the drop",
-  "rewritten": false,
-  "description": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.794988,
-  "first_seen": "2026-12-18T08:13:49Z",
-  "last_updated": "2026-12-18T08:26:43Z",
   "pulse": [
    0,
    0,
@@ -352,9 +319,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.767237,
+  "score": 0.666004,
   "first_seen": "2026-12-18T07:00:00Z",
   "last_updated": "2026-12-18T11:35:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
+  "article_ids": [
+   "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
+   "79a651d961e007066d240d26e8e28b2776220f6d"
+  ],
+  "lead_article_id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Bring on relegation' - why some Man Utd fans want the drop",
+  "headline": "'Bring on relegation' - why some Man Utd fans want the drop",
+  "rewritten": false,
+  "description": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.665501,
+  "first_seen": "2026-12-18T08:13:49Z",
+  "last_updated": "2026-12-18T08:26:43Z",
   "pulse": [
    0,
    0,
@@ -384,7 +384,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.49383,
+  "score": 0.323013,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -416,7 +416,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.387311,
+  "score": 0.25334,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -450,7 +450,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.34982,
+  "score": 0.228817,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -482,9 +482,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.330474,
+  "score": 0.216162,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "article_ids": [
+   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+   "7ced94c431ab485918f854bd9962b580d5a6f49a"
+  ],
+  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "rewritten": false,
+  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.197299,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-18T17:36:55Z",
   "pulse": [
    0,
    0,
@@ -515,7 +548,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.242735,
+  "score": 0.196488,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
@@ -547,7 +580,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.230585,
+  "score": 0.150825,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -579,7 +612,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.158323,
+  "score": 0.103559,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -611,7 +644,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.151921,
+  "score": 0.099371,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -643,7 +676,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.123642,
+  "score": 0.080874,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -675,7 +708,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.116016,
+  "score": 0.075886,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -707,7 +740,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.094945,
+  "score": 0.062103,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -741,7 +774,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.064615,
+  "score": 0.042265,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-17T20:39:08Z",
   "pulse": [
@@ -773,7 +806,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.04528,
+  "score": 0.029617,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -811,7 +844,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043989,
+  "score": 0.028773,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-17T15:40:51Z",
   "pulse": [
@@ -843,7 +876,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034108,
+  "score": 0.02231,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -877,7 +910,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.030729,
+  "score": 0.0201,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -909,7 +942,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028233,
+  "score": 0.018467,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -941,41 +974,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025984,
+  "score": 0.016996,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "article_ids": [
-   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544"
-  ],
-  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "rewritten": false,
-  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.023483,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-16T12:52:35Z",
   "pulse": [
    0,
    0,
@@ -1005,7 +1006,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01996,
+  "score": 0.013056,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1037,7 +1038,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018563,
+  "score": 0.012142,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1069,7 +1070,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01452,
+  "score": 0.009498,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1101,7 +1102,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014511,
+  "score": 0.009492,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
   "pulse": [
@@ -1134,7 +1135,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013952,
+  "score": 0.009126,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
@@ -1166,7 +1167,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011868,
+  "score": 0.007763,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
@@ -1200,7 +1201,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.006954,
+  "score": 0.004548,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
@@ -1232,7 +1233,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004228,
+  "score": 0.002766,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
   "pulse": [
@@ -1264,7 +1265,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002949,
+  "score": 0.001929,
   "first_seen": "2026-12-15T12:55:52Z",
   "last_updated": "2026-12-15T12:55:52Z",
   "pulse": [
@@ -1296,7 +1297,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002733,
+  "score": 0.001788,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-15T12:03:12Z",
   "pulse": [
@@ -1328,7 +1329,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002721,
+  "score": 0.00178,
   "first_seen": "2026-12-15T12:00:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
@@ -1360,7 +1361,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002658,
+  "score": 0.001739,
   "first_seen": "2026-12-15T11:43:55Z",
   "last_updated": "2026-12-15T11:43:55Z",
   "pulse": [
@@ -1392,7 +1393,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.0023,
+  "score": 0.001504,
   "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-15T10:03:31Z",
   "pulse": [
@@ -1424,7 +1425,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00228,
+  "score": 0.001491,
   "first_seen": "2026-12-15T09:57:30Z",
   "last_updated": "2026-12-15T09:57:30Z",
   "pulse": [
@@ -1456,7 +1457,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002195,
+  "score": 0.001436,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -1488,7 +1489,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002077,
+  "score": 0.001358,
   "first_seen": "2026-12-15T08:52:54Z",
   "last_updated": "2026-12-15T08:52:54Z",
   "pulse": [
@@ -1520,137 +1521,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000892,
+  "score": 0.000583,
   "first_seen": "2026-12-14T10:14:30Z",
   "last_updated": "2026-12-14T23:07:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "31968f9a40cd63d32675c2622bb67f475d52bf6b",
-  "article_ids": [
-   "31968f9a40cd63d32675c2622bb67f475d52bf6b"
-  ],
-  "lead_article_id": "31968f9a40cd63d32675c2622bb67f475d52bf6b",
-  "url": "https://www.manchestereveningnews.co.uk/whats-on/music-nightlife-news/jungle-king-wayne-rooney-next-35055464",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Wayne Rooney on life after the jungle, family and Man United's relegation woes",
-  "headline": "Wayne Rooney on life after the jungle, family and Man United's relegation woes",
-  "rewritten": false,
-  "description": "Speaking exclusively to Dianne Bourne, \"King of the Jungle\" Rooney talks Manchester, Chrsitmas, what comes next and how Angry Ginge updated him on United's plight.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000678,
-  "first_seen": "2026-12-14T19:57:26Z",
-  "last_updated": "2026-12-14T19:57:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a60ef3fdc456ed0ea2c0df131f491058fae387a8",
-  "article_ids": [
-   "a60ef3fdc456ed0ea2c0df131f491058fae387a8"
-  ],
-  "lead_article_id": "a60ef3fdc456ed0ea2c0df131f491058fae387a8",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Charity renews calls for temporary concussion subs",
-  "headline": "Charity renews calls for temporary concussion subs",
-  "rewritten": false,
-  "description": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.0006,
-  "first_seen": "2026-12-14T18:33:28Z",
-  "last_updated": "2026-12-14T18:33:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "002aeb35bb83ce44618b78165acb198fdf97c0a7",
-  "article_ids": [
-   "002aeb35bb83ce44618b78165acb198fdf97c0a7"
-  ],
-  "lead_article_id": "002aeb35bb83ce44618b78165acb198fdf97c0a7",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-gerrard-crystal-palace-35055382",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United's 'toxic behaviours' called out with finger pointed at struggling star",
-  "headline": "Man United's 'toxic behaviours' called out with finger pointed at struggling star",
-  "rewritten": false,
-  "description": "Manchester United's misery continued against Crystal Palace on Sunday and Liverpool icon Steven Gerrard couldn't help but produce a barb",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000572,
-  "first_seen": "2026-12-14T17:59:49Z",
-  "last_updated": "2026-12-14T17:59:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9bf6c6121c57ee4bff042a941dd4cbe1af7567a6",
-  "article_ids": [
-   "9bf6c6121c57ee4bff042a941dd4cbe1af7567a6"
-  ],
-  "lead_article_id": "9bf6c6121c57ee4bff042a941dd4cbe1af7567a6",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cqy7rz3dxjkgo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "How much would it cost Man Utd if they were relegated?",
-  "headline": "How much would it cost Man Utd if they were relegated?",
-  "rewritten": false,
-  "description": "Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them?",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000517,
-  "first_seen": "2026-12-14T16:49:25Z",
-  "last_updated": "2026-12-14T16:49:25Z",
   "pulse": [
    0,
    0,
