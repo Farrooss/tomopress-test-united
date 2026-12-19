@@ -17,7 +17,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.9944,
+  "score": 0.89546,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -28,7 +28,7 @@
    0,
    0,
    0,
-   1
+   0
   ]
  },
  {
@@ -49,7 +49,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.788971,
+  "score": 0.710471,
   "first_seen": "2026-12-19T12:00:00Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -81,7 +81,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.729697,
+  "score": 0.567432,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -113,7 +113,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.712676,
+  "score": 0.528644,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -145,7 +145,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.636897,
+  "score": 0.465077,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -187,7 +187,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.504616,
+  "score": 0.454408,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -222,7 +222,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.466725,
+  "score": 0.420287,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
@@ -259,7 +259,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.393782,
+  "score": 0.287549,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T13:14:59Z",
   "pulse": [
@@ -295,7 +295,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.220229,
+  "score": 0.160817,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -327,7 +327,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.171484,
+  "score": 0.125222,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
   "pulse": [
@@ -359,9 +359,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.112302,
+  "score": 0.082005,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-18T10:58:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "article_ids": [
+   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+   "7ced94c431ab485918f854bd9962b580d5a6f49a",
+   "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb"
+  ],
+  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "rewritten": false,
+  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.081922,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
    0,
    0,
@@ -391,7 +425,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.111196,
+  "score": 0.081198,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -425,7 +459,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.109494,
+  "score": 0.079955,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -458,7 +492,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.103782,
+  "score": 0.075784,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
@@ -492,43 +526,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.101207,
+  "score": 0.073904,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "article_ids": [
-   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-   "7ced94c431ab485918f854bd9962b580d5a6f49a",
-   "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb"
-  ],
-  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "rewritten": false,
-  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.101149,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
    0,
    0,
@@ -558,7 +558,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043525,
+  "score": 0.031783,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -590,7 +590,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034137,
+  "score": 0.024927,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -624,7 +624,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.030832,
+  "score": 0.022514,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -656,7 +656,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.029127,
+  "score": 0.021269,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -689,7 +689,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026476,
+  "score": 0.019333,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
@@ -721,7 +721,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020323,
+  "score": 0.01484,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -753,7 +753,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013954,
+  "score": 0.01019,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -785,7 +785,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01339,
+  "score": 0.009778,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -817,7 +817,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010897,
+  "score": 0.007958,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -849,7 +849,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010225,
+  "score": 0.007467,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -881,7 +881,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008368,
+  "score": 0.006111,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -913,7 +913,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003991,
+  "score": 0.002914,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -945,7 +945,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003006,
+  "score": 0.002195,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -979,7 +979,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.002708,
+  "score": 0.001978,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -1011,7 +1011,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002488,
+  "score": 0.001817,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -1043,7 +1043,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00229,
+  "score": 0.001672,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -1075,7 +1075,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001759,
+  "score": 0.001285,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1107,7 +1107,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001636,
+  "score": 0.001195,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1139,7 +1139,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00128,
+  "score": 0.000935,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1171,7 +1171,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001279,
+  "score": 0.000934,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
   "pulse": [
@@ -1204,7 +1204,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00123,
+  "score": 0.000898,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
@@ -1236,7 +1236,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001046,
+  "score": 0.000764,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
