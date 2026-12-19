@@ -1,5 +1,37 @@
 [
  {
+  "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "article_ids": [
+   "680d9953f7bc2abbaf437467d3e5716451e91669"
+  ],
+  "lead_article_id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-convinced-manchester-united-35076742",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "rewritten": false,
+  "description": "Mauricio Pochettino has had his first free week as Man Utd head coach ahead of Sunday's Premier League trip to Arsenal.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.867283,
+  "first_seen": "2026-12-19T12:00:00Z",
+  "last_updated": "2026-12-19T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "225a2798292681f5fdc0ca8c15c56cfae90ab007",
   "article_ids": [
    "225a2798292681f5fdc0ca8c15c56cfae90ab007"
@@ -17,9 +49,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.927034,
+  "score": 0.802126,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "40e73892eed2daac18c2da48206718e29a699d50",
+  "article_ids": [
+   "40e73892eed2daac18c2da48206718e29a699d50"
+  ],
+  "lead_article_id": "40e73892eed2daac18c2da48206718e29a699d50",
+  "url": "https://strettynews.com/2026/12/19/united-add-injury-prevention-specialist-silvia-tuya-vinas-to-pochettinos-staff-before-arsenal",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "United add injury-prevention specialist Silvia Tuya Vinas to Pochettino’s staff before Arsenal",
+  "headline": "United add injury-prevention specialist Silvia Tuya Vinas to Pochettino’s staff before Arsenal",
+  "rewritten": false,
+  "description": "Sports scientist Silvia Tuya Vinas will oversee injury prevention in a new plan Mauricio Pochettino has brought in at Manchester United.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.783416,
+  "first_seen": "2026-12-19T08:28:43Z",
+  "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
    0,
    0,
@@ -49,7 +113,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.867559,
+  "score": 0.750665,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -64,61 +128,36 @@
   ]
  },
  {
-  "id": "ac454f6815fcc735b31510407358966c34c5f204",
+  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
   "article_ids": [
+   "c4a12b7524d1470f633d852c91a32ff37043b243",
+   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
+   "8d9716fc575137f6ef9f26aca0d91a9809833004",
+   "596433869a54794faa0638491655dc8391593561",
+   "1917a2caba3159414dac9d9ac2d011523299a6cb",
+   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
    "ac454f6815fcc735b31510407358966c34c5f204",
-   "cfb039d7a1933d07590fb7809ff977183b16fd29"
+   "cfb039d7a1933d07590fb7809ff977183b16fd29",
+   "a225af12db420e0aff3b12c5a98d179bd9575e8f"
   ],
-  "lead_article_id": "ac454f6815fcc735b31510407358966c34c5f204",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-budget-new-staff-member-35075701",
+  "lead_article_id": "c4a12b7524d1470f633d852c91a32ff37043b243",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-january-striker-solution-35062177",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
-  "headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
+  "original_headline": "Manchester United's January striker solution will be controversial",
+  "headline": "Manchester United's January striker solution will be controversial",
   "rewritten": false,
-  "description": "Man Utd have three games left before the January transfer window and could find themselves bottom of the league on Christmas Day.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.818867,
-  "first_seen": "2026-12-19T05:00:00Z",
-  "last_updated": "2026-12-19T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
-  "article_ids": [
-   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
-   "7f97c3b2c605343aa09495354d34df3cab96954a"
-  ],
-  "lead_article_id": "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Do Manchester United need to spend big to stay up?",
-  "headline": "Do Manchester United need to spend big to stay up?",
-  "rewritten": false,
-  "description": "Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation.",
+  "description": "Man Utd sit in the Premier League relegation zone and need to strengthen the squad in the January transfer window.",
   "outlets": [
    "BBC Sport",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.557085,
-  "first_seen": "2026-12-18T10:15:00Z",
-  "last_updated": "2026-12-18T13:14:59Z",
+  "score": 0.554703,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
    0,
    0,
@@ -135,7 +174,8 @@
   "article_ids": [
    "c40512e59c8274809366772a7cb2d813ae641ac5",
    "6b80becd1c153a92767e142b9abb33180f852561",
-   "e879af390bdf34929211537b8b78cc11263604e1"
+   "e879af390bdf34929211537b8b78cc11263604e1",
+   "7f97c3b2c605343aa09495354d34df3cab96954a"
   ],
   "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
@@ -147,13 +187,14 @@
   "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
   "outlets": [
    "BBC Sport",
-   "MEN - Manchester United FC"
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [],
-  "score": 0.486701,
+  "score": 0.523064,
   "first_seen": "2026-12-18T10:15:00Z",
-  "last_updated": "2026-12-18T11:52:33Z",
+  "last_updated": "2026-12-18T13:14:59Z",
   "pulse": [
    0,
    0,
@@ -183,7 +224,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.351627,
+  "score": 0.227784,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
   "pulse": [
@@ -215,7 +256,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.230274,
+  "score": 0.149171,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-18T10:58:14Z",
   "pulse": [
@@ -247,7 +288,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.228007,
+  "score": 0.147703,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -281,7 +322,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.227426,
+  "score": 0.147326,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-18T07:19:45Z",
   "pulse": [
@@ -315,7 +356,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.224518,
+  "score": 0.145443,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -349,7 +390,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.212805,
+  "score": 0.137855,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
@@ -383,7 +424,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.207525,
+  "score": 0.134435,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -416,7 +457,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.183876,
+  "score": 0.119115,
   "first_seen": "2026-12-18T08:13:49Z",
   "last_updated": "2026-12-18T08:26:43Z",
   "pulse": [
@@ -450,11 +491,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.128504,
+  "score": 0.111189,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -482,7 +523,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.089248,
+  "score": 0.057815,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -514,7 +555,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.069997,
+  "score": 0.045344,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -548,7 +589,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.063221,
+  "score": 0.040955,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -580,7 +621,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.059725,
+  "score": 0.03869,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -615,7 +656,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043793,
+  "score": 0.028369,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -647,47 +688,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.041673,
+  "score": 0.026995,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-  "article_ids": [
-   "11b9325b02f879486b9e873d5383c7eb063dc9de",
-   "c4a12b7524d1470f633d852c91a32ff37043b243",
-   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
-   "8d9716fc575137f6ef9f26aca0d91a9809833004",
-   "596433869a54794faa0638491655dc8391593561",
-   "1917a2caba3159414dac9d9ac2d011523299a6cb",
-   "d6c37cc401688370b6fbe242b1e9814a79ea9962"
-  ],
-  "lead_article_id": "11b9325b02f879486b9e873d5383c7eb063dc9de",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-fall-hidden-35052313",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United could fall into hidden January transfer window trap",
-  "headline": "Manchester United could fall into hidden January transfer window trap",
-  "rewritten": false,
-  "description": "Man Utd will look to strengthen their squad in the January transfer window to help steer them into the top half.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.030087,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-18T10:55:14Z",
   "pulse": [
    0,
    0,
@@ -717,7 +720,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028613,
+  "score": 0.018535,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -749,7 +752,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.027456,
+  "score": 0.017786,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -781,7 +784,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022345,
+  "score": 0.014475,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -813,7 +816,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020967,
+  "score": 0.013582,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -845,7 +848,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017159,
+  "score": 0.011116,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -877,7 +880,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008183,
+  "score": 0.005301,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -909,7 +912,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006164,
+  "score": 0.003993,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -943,7 +946,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.005553,
+  "score": 0.003598,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -975,7 +978,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005102,
+  "score": 0.003305,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -1007,44 +1010,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004696,
+  "score": 0.003042,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bfa5999150941f10582857c8557da473edf932f4",
-  "article_ids": [
-   "aaecce9f74a50ab5864dea624832a0e8e7d97798",
-   "bfa5999150941f10582857c8557da473edf932f4",
-   "e28ce258ed23e12d826cfc111ba6841b2490054f"
-  ],
-  "lead_article_id": "aaecce9f74a50ab5864dea624832a0e8e7d97798",
-  "url": "https://www.bbc.co.uk/sport/videos/cj20qvn3d147o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Pochettino needs time but does Man Utd have any to spare?",
-  "headline": "Pochettino needs time but does Man Utd have any to spare?",
-  "rewritten": false,
-  "description": "Pochettino doesn't have time to turn Manchester United around",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.004292,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
    0,
    0,
@@ -1074,7 +1042,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003607,
+  "score": 0.002337,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1106,7 +1074,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003355,
+  "score": 0.002173,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1138,7 +1106,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002624,
+  "score": 0.0017,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1170,9 +1138,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002623,
+  "score": 0.001699,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bfa5999150941f10582857c8557da473edf932f4",
+  "article_ids": [
+   "bfa5999150941f10582857c8557da473edf932f4",
+   "e28ce258ed23e12d826cfc111ba6841b2490054f"
+  ],
+  "lead_article_id": "bfa5999150941f10582857c8557da473edf932f4",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-pochettino-said-after-man-35060608",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
+  "headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
+  "rewritten": false,
+  "description": "Manchester United have just two Premier League wins from 15 games following defeat to Palace on Sunday. Anyone who thinks they can't go down is sadly mistaken.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.001633,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
    0,
    0,
@@ -1202,7 +1203,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002145,
+  "score": 0.001389,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
@@ -1234,105 +1235,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000764,
+  "score": 0.000495,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f2e45fd0298cf87cad620d5d57312406893d5148",
-  "article_ids": [
-   "f2e45fd0298cf87cad620d5d57312406893d5148"
-  ],
-  "lead_article_id": "f2e45fd0298cf87cad620d5d57312406893d5148",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-  "headline": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-  "rewritten": false,
-  "description": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000533,
-  "first_seen": "2026-12-15T12:55:52Z",
-  "last_updated": "2026-12-15T12:55:52Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c3da742ea4f3c87523bd9de6b15548c0688fa33d",
-  "article_ids": [
-   "c3da742ea4f3c87523bd9de6b15548c0688fa33d"
-  ],
-  "lead_article_id": "c3da742ea4f3c87523bd9de6b15548c0688fa33d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/poll-should-joshua-zirkzee-dropped-35057764",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
-  "headline": "Poll: Should Joshua Zirkzee be dropped for Manchester United vs Arsenal?",
-  "rewritten": false,
-  "description": "Joshua Zirkzee has scored two goals in 17 games for Man United this season but has been trusted to lead the line by Mauricio Pochettino.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000494,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-15T12:03:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fffedb231973d77b919e845f651dcae62c6b5340",
-  "article_ids": [
-   "fffedb231973d77b919e845f651dcae62c6b5340"
-  ],
-  "lead_article_id": "fffedb231973d77b919e845f651dcae62c6b5340",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-bosses-ignored-best-35054755",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it",
-  "headline": "Man United bosses ignored the best advice they've ever had - but it's not too late to fix it",
-  "rewritten": false,
-  "description": "Manchester United need a new director of football and the solution might be the person who pointed out the club's problems almost five years ago.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000492,
-  "first_seen": "2026-12-15T12:00:00Z",
-  "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
    0,
    0,
