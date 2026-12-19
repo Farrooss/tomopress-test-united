@@ -1,5 +1,57 @@
 [
  {
+  "id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
+  "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+  "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+  "summary": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of scoring on several occasions,” Cricket and Football Field reported, before Alf Farman struck for the Heathens on the half-hour. “After the restart Crewe pressed, [John] Pearson and [Billy] Lewis were conspicuous but had hard lines.” Newton Heath won 1-0. In their 17th game of the season…",
+  "source_id": "manchester-united-the-guardian",
+  "source_name": "Manchester United | The Guardian",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-19T20:00:45Z",
+  "fetched": "2026-12-19T20:12:24.315048Z"
+ },
+ {
+  "id": "e8a4cf2424ad527fce810648f7a56830020133a9",
+  "url": "https://thepeoplesperson.com/2026/12/19/man-united-rule-out-real-madrids-raul-asencio-after-injury-325660",
+  "title": "United pull plug on January centre-back option after fresh injury setback",
+  "summary": "Manchester United have reportedly ruled out a January move for Real Madrid defender Raul Asencio following another operation on his right tibia.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-19T19:14:22Z",
+  "fetched": "2026-12-19T20:12:24.315048Z"
+ },
+ {
+  "id": "5f050727831d188dac1a5e2c46e4bc62c1483fef",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-matheus-cunha-arsenal-35079818",
+  "title": "Matheus Cunha makes 'I can't look you in the eye' admission with Man United update",
+  "summary": "Matheus Cunha has given a brutally honest interview ahead of Manchester United's trip to Arsenal",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-19T17:43:48Z",
+  "fetched": "2026-12-19T20:12:24.315048Z"
+ },
+ {
+  "id": "8f658bbb1c0bf6f054a0715b5d22ce2a51efed93",
+  "url": "https://thepeoplesperson.com/2026/12/19/man-united-discuss-ollie-watkins-move-from-al-hilal-325655",
+  "title": "Internal discussions held at United over January move for ex-PL striker with 10 goals in 12 games - report",
+  "summary": "Manchester United have reportedly discussed a potential move for Ollie Watkins as the Al Hilal striker faces an uncertain situation.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-19T16:30:45Z",
+  "fetched": "2026-12-19T20:12:24.315048Z"
+ },
+ {
   "id": "0ccadc098761ebebde88175dab103e331840c399",
   "url": "https://thepeoplesperson.com/2026/12/19/noah-ajayi-and-junior-brown-lead-man-united-u18s-to-leicester-win-325658",
   "title": "Manchester United U18s winger steals show in Leicester City win",
@@ -1664,19 +1716,6 @@
   "fetched": "2026-12-16T06:57:05.086503Z"
  },
  {
-  "id": "b748499cd9dbd64a9f733edbc4fc1755c380bfe0",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-sale-ratcliffe-35060626",
-  "title": "Glazers sale timeline grows clearer as Man United owners face £800million loss",
-  "summary": "The Glazers will be mindful of a key date as pressure on them to sell Manchester United intensifies",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-15T18:08:03Z",
-  "fetched": "2026-12-16T06:57:05.086503Z"
- },
- {
   "id": "164c765293a71650a04adfebb7db6bafff589df3",
   "url": "https://thepeoplesperson.com/2026/12/15/al-hilal-plan-to-keep-ollie-watkins-amid-man-united-links-325080",
   "title": "Man United’s January pursuit of 15-goal marksman under threat following major decision from Al-Hilal – Fabrizio Romano",
@@ -1687,19 +1726,6 @@
   "kind": "blog",
   "topics": [],
   "published": "2026-12-15T17:07:19Z",
-  "fetched": "2026-12-16T06:57:05.086503Z"
- },
- {
-  "id": "0d15d27ead178ab84731612fde77c6879292adc7",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-supporters-group-releases-35059609",
-  "title": "Manchester United supporters' group releases statement condemning 'vile racist abuse' aimed at fan",
-  "summary": "Man United supporters' group Stretford Sikhs has released a statement after a Reds fan was the subject of 'disgusting racist abuse'.",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-15T17:05:16Z",
   "fetched": "2026-12-16T06:57:05.086503Z"
  },
  {

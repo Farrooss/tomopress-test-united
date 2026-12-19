@@ -1,5 +1,37 @@
 [
  {
+  "id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
+  "article_ids": [
+   "c7b626b92f7acd1c7b39df537e11fe524e61f968"
+  ],
+  "lead_article_id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
+  "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+  "headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+  "rewritten": false,
+  "description": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip…",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.9944,
+  "first_seen": "2026-12-19T20:00:45Z",
+  "last_updated": "2026-12-19T20:00:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
   "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
   "article_ids": [
    "680d9953f7bc2abbaf437467d3e5716451e91669"
@@ -17,7 +49,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.867283,
+  "score": 0.788971,
   "first_seen": "2026-12-19T12:00:00Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -49,7 +81,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.802126,
+  "score": 0.729697,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -81,7 +113,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.783416,
+  "score": 0.712676,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -113,7 +145,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.750665,
+  "score": 0.636897,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -155,9 +187,44 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.554703,
+  "score": 0.504616,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-19T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+  "article_ids": [
+   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+   "1f9d379df61ec036b81c69be4229eaa929082417",
+   "5f050727831d188dac1a5e2c46e4bc62c1483fef"
+  ],
+  "lead_article_id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/matheus-cunha-manchester-united-arsenal-35066469",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+  "headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+  "rewritten": false,
+  "description": "Matheus Cunha has spoken openly about the feelings of Manchester United's squad amid the intense scrutiny they are under as they attempt to turn around their awful Premier League form",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.466725,
+  "first_seen": "2026-12-16T19:22:19Z",
+  "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
    0,
    0,
@@ -192,9 +259,45 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.523064,
+  "score": 0.393782,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T13:14:59Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
+  "article_ids": [
+   "5d1f0bda85fd3e1ea81a8c1a3ebf94f4a1af44a0",
+   "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
+   "79a651d961e007066d240d26e8e28b2776220f6d",
+   "0c6e4be777b091dbdd550d96a6e12a81a4b06e61"
+  ],
+  "lead_article_id": "5d1f0bda85fd3e1ea81a8c1a3ebf94f4a1af44a0",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/glazers-protest-manchester-united-young-35072305",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "I threatened to lose the Glazers millions – that's the only way Man United owners listen",
+  "headline": "I threatened to lose the Glazers millions – that's the only way Man United owners listen",
+  "rewritten": false,
+  "description": "Manchester United co-owners the Glazers are under increasing pressure to sell their majority stake in the club after another horrendous start to the season",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.220229,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
    0,
    0,
@@ -224,7 +327,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.227784,
+  "score": 0.171484,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
   "pulse": [
@@ -256,7 +359,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.149171,
+  "score": 0.112302,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-18T10:58:14Z",
   "pulse": [
@@ -288,43 +391,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.147703,
+  "score": 0.111196,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-  "article_ids": [
-   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-   "1f9d379df61ec036b81c69be4229eaa929082417"
-  ],
-  "lead_article_id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/matheus-cunha-manchester-united-arsenal-35066469",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-  "headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-  "rewritten": false,
-  "description": "Matheus Cunha has spoken openly about the feelings of Manchester United's squad amid the intense scrutiny they are under as they attempt to turn around their awful Premier League form",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.147326,
-  "first_seen": "2026-12-16T19:22:19Z",
-  "last_updated": "2026-12-18T07:19:45Z",
   "pulse": [
    0,
    0,
@@ -356,7 +425,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.145443,
+  "score": 0.109494,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -374,7 +443,6 @@
   "id": "d2faa5d690063ef763102df7543638163aff4a81",
   "article_ids": [
    "d2faa5d690063ef763102df7543638163aff4a81",
-   "30f87272b7626af31e473b5303f580f942ab47ea",
    "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb"
   ],
   "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
@@ -390,7 +458,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.137855,
+  "score": 0.103782,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
@@ -424,42 +492,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.134435,
+  "score": 0.101207,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-  "article_ids": [
-   "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-   "79a651d961e007066d240d26e8e28b2776220f6d"
-  ],
-  "lead_article_id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'Bring on relegation' - why some Man Utd fans want the drop",
-  "headline": "'Bring on relegation' - why some Man Utd fans want the drop",
-  "rewritten": false,
-  "description": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.119115,
-  "first_seen": "2026-12-18T08:13:49Z",
-  "last_updated": "2026-12-18T08:26:43Z",
   "pulse": [
    0,
    0,
@@ -491,7 +526,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.111189,
+  "score": 0.101149,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -523,7 +558,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.057815,
+  "score": 0.043525,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -555,7 +590,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.045344,
+  "score": 0.034137,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -589,7 +624,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.040955,
+  "score": 0.030832,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -621,7 +656,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.03869,
+  "score": 0.029127,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -638,27 +673,25 @@
  {
   "id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
   "article_ids": [
-   "b748499cd9dbd64a9f733edbc4fc1755c380bfe0",
    "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
-   "5d1f0bda85fd3e1ea81a8c1a3ebf94f4a1af44a0",
-   "0c6e4be777b091dbdd550d96a6e12a81a4b06e61"
+   "30f87272b7626af31e473b5303f580f942ab47ea"
   ],
-  "lead_article_id": "b748499cd9dbd64a9f733edbc4fc1755c380bfe0",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-sale-ratcliffe-35060626",
+  "lead_article_id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-transfer-news-35061403",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Glazers sale timeline grows clearer as Man United owners face £800million loss",
-  "headline": "Glazers sale timeline grows clearer as Man United owners face £800million loss",
+  "original_headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
+  "headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
   "rewritten": false,
-  "description": "The Glazers will be mindful of a key date as pressure on them to sell Manchester United intensifies",
+  "description": "All the latest news from Manchester United throughout the day as talk of a sale continues and preparations are made for the transfer window",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028369,
+  "score": 0.026476,
   "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-18T14:39:14Z",
+  "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
    0,
    0,
@@ -688,7 +721,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026995,
+  "score": 0.020323,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -720,7 +753,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018535,
+  "score": 0.013954,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -752,7 +785,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017786,
+  "score": 0.01339,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -784,7 +817,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014475,
+  "score": 0.010897,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -816,7 +849,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013582,
+  "score": 0.010225,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -848,7 +881,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011116,
+  "score": 0.008368,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -880,7 +913,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005301,
+  "score": 0.003991,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -912,7 +945,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003993,
+  "score": 0.003006,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -946,7 +979,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.003598,
+  "score": 0.002708,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -978,7 +1011,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003305,
+  "score": 0.002488,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -1010,7 +1043,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003042,
+  "score": 0.00229,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -1042,7 +1075,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002337,
+  "score": 0.001759,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1074,7 +1107,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002173,
+  "score": 0.001636,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1106,7 +1139,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.0017,
+  "score": 0.00128,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1138,7 +1171,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001699,
+  "score": 0.001279,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
   "pulse": [
@@ -1171,7 +1204,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001633,
+  "score": 0.00123,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
@@ -1203,41 +1236,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001389,
+  "score": 0.001046,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0d15d27ead178ab84731612fde77c6879292adc7",
-  "article_ids": [
-   "0d15d27ead178ab84731612fde77c6879292adc7"
-  ],
-  "lead_article_id": "0d15d27ead178ab84731612fde77c6879292adc7",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-supporters-group-releases-35059609",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United supporters' group releases statement condemning 'vile racist abuse' aimed at fan",
-  "headline": "Manchester United supporters' group releases statement condemning 'vile racist abuse' aimed at fan",
-  "rewritten": false,
-  "description": "Man United supporters' group Stretford Sikhs has released a statement after a Reds fan was the subject of 'disgusting racist abuse'.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000495,
-  "first_seen": "2026-12-15T17:05:16Z",
-  "last_updated": "2026-12-15T17:05:16Z",
   "pulse": [
    0,
    0,
