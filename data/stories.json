@@ -22,7 +22,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.296012,
+  "score": 2.085984,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T13:14:59Z",
   "pulse": [
@@ -56,7 +56,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.532196,
+  "score": 1.392038,
   "first_seen": "2026-12-18T10:55:14Z",
   "last_updated": "2026-12-18T12:45:04Z",
   "pulse": [
@@ -88,7 +88,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.860119,
+  "score": 0.78144,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
   "pulse": [
@@ -120,9 +120,73 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.830767,
+  "score": 0.754772,
   "first_seen": "2026-12-18T14:39:14Z",
   "last_updated": "2026-12-18T14:39:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "article_ids": [
+   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae"
+  ],
+  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "rewritten": false,
+  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.624998,
+  "first_seen": "2026-12-18T10:58:14Z",
+  "last_updated": "2026-12-18T10:58:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "de3836116ba12000f32ea815919d3cbb28e656dc",
+  "article_ids": [
+   "de3836116ba12000f32ea815919d3cbb28e656dc"
+  ],
+  "lead_article_id": "de3836116ba12000f32ea815919d3cbb28e656dc",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jason-wilcox-ausilio-35073548",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
+  "headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
+  "rewritten": false,
+  "description": "Manchester United appear to have found a viable replacement for Jason Wilcox and the seasoned sporting director has a telling track record",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.618846,
+  "first_seen": "2026-12-18T10:51:23Z",
+  "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
    0,
    0,
@@ -154,7 +218,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.82312,
+  "score": 0.617268,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-18T07:19:45Z",
   "pulse": [
@@ -188,9 +252,42 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.812595,
+  "score": 0.609375,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d2faa5d690063ef763102df7543638163aff4a81",
+  "article_ids": [
+   "d2faa5d690063ef763102df7543638163aff4a81",
+   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb"
+  ],
+  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "rewritten": false,
+  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.577585,
+  "first_seen": "2026-12-18T07:00:00Z",
+  "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
    0,
    0,
@@ -222,106 +319,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.751095,
+  "score": 0.563255,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-  "article_ids": [
-   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae"
-  ],
-  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "rewritten": false,
-  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.746929,
-  "first_seen": "2026-12-18T10:58:14Z",
-  "last_updated": "2026-12-18T10:58:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "de3836116ba12000f32ea815919d3cbb28e656dc",
-  "article_ids": [
-   "de3836116ba12000f32ea815919d3cbb28e656dc"
-  ],
-  "lead_article_id": "de3836116ba12000f32ea815919d3cbb28e656dc",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jason-wilcox-ausilio-35073548",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
-  "headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
-  "rewritten": false,
-  "description": "Manchester United appear to have found a viable replacement for Jason Wilcox and the seasoned sporting director has a telling track record",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.744471,
-  "first_seen": "2026-12-18T10:51:23Z",
-  "last_updated": "2026-12-18T10:51:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "article_ids": [
-   "d2faa5d690063ef763102df7543638163aff4a81",
-   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb"
-  ],
-  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "rewritten": false,
-  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.666004,
-  "first_seen": "2026-12-18T07:00:00Z",
-  "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
    0,
    0,
@@ -352,7 +352,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.665501,
+  "score": 0.499067,
   "first_seen": "2026-12-18T08:13:49Z",
   "last_updated": "2026-12-18T08:26:43Z",
   "pulse": [
@@ -384,7 +384,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.323013,
+  "score": 0.242232,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -416,9 +416,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.25334,
+  "score": 0.189982,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "article_ids": [
+   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+   "7ced94c431ab485918f854bd9962b580d5a6f49a"
+  ],
+  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "rewritten": false,
+  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.179251,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-18T17:36:55Z",
   "pulse": [
    0,
    0,
@@ -450,7 +483,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.228817,
+  "score": 0.171592,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -482,42 +515,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.216162,
+  "score": 0.162103,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "article_ids": [
-   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-   "7ced94c431ab485918f854bd9962b580d5a6f49a"
-  ],
-  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "rewritten": false,
-  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.197299,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-18T17:36:55Z",
   "pulse": [
    0,
    0,
@@ -548,7 +548,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.196488,
+  "score": 0.147349,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
@@ -580,7 +580,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.150825,
+  "score": 0.113106,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -612,7 +612,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.103559,
+  "score": 0.07766,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -644,7 +644,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.099371,
+  "score": 0.07452,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -676,7 +676,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.080874,
+  "score": 0.060648,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -708,7 +708,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.075886,
+  "score": 0.056908,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -740,7 +740,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.062103,
+  "score": 0.046572,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -774,7 +774,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042265,
+  "score": 0.031695,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-17T20:39:08Z",
   "pulse": [
@@ -806,7 +806,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.029617,
+  "score": 0.02221,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -844,7 +844,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028773,
+  "score": 0.021578,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-17T15:40:51Z",
   "pulse": [
@@ -876,7 +876,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02231,
+  "score": 0.016731,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -910,7 +910,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.0201,
+  "score": 0.015073,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -942,7 +942,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018467,
+  "score": 0.013849,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -974,7 +974,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016996,
+  "score": 0.012745,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -1006,7 +1006,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013056,
+  "score": 0.009791,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1038,7 +1038,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012142,
+  "score": 0.009105,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1070,7 +1070,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009498,
+  "score": 0.007122,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1102,7 +1102,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009492,
+  "score": 0.007118,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
   "pulse": [
@@ -1135,7 +1135,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009126,
+  "score": 0.006844,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
@@ -1167,7 +1167,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007763,
+  "score": 0.005821,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
@@ -1201,7 +1201,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.004548,
+  "score": 0.003411,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
@@ -1233,7 +1233,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002766,
+  "score": 0.002074,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
   "pulse": [
@@ -1265,7 +1265,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001929,
+  "score": 0.001447,
   "first_seen": "2026-12-15T12:55:52Z",
   "last_updated": "2026-12-15T12:55:52Z",
   "pulse": [
@@ -1297,7 +1297,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001788,
+  "score": 0.001341,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-15T12:03:12Z",
   "pulse": [
@@ -1329,7 +1329,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00178,
+  "score": 0.001335,
   "first_seen": "2026-12-15T12:00:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
@@ -1361,7 +1361,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001739,
+  "score": 0.001304,
   "first_seen": "2026-12-15T11:43:55Z",
   "last_updated": "2026-12-15T11:43:55Z",
   "pulse": [
@@ -1393,7 +1393,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001504,
+  "score": 0.001128,
   "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-15T10:03:31Z",
   "pulse": [
@@ -1425,7 +1425,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001491,
+  "score": 0.001118,
   "first_seen": "2026-12-15T09:57:30Z",
   "last_updated": "2026-12-15T09:57:30Z",
   "pulse": [
@@ -1457,7 +1457,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001436,
+  "score": 0.001077,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -1489,41 +1489,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001358,
+  "score": 0.001019,
   "first_seen": "2026-12-15T08:52:54Z",
   "last_updated": "2026-12-15T08:52:54Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6cf0cc1d5bc7089114dbb38b51b6e96cde2cecf6",
-  "article_ids": [
-   "6cf0cc1d5bc7089114dbb38b51b6e96cde2cecf6"
-  ],
-  "lead_article_id": "6cf0cc1d5bc7089114dbb38b51b6e96cde2cecf6",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-fernandes-maguire-evra-35055985",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernandes replacement",
-  "headline": "Mauricio Pochettino urged to name new Man United captain with clear Bruno Fernandes replacement",
-  "rewritten": false,
-  "description": "Bruno Fernandes has been torn to shreds as Manchester United's struggles continue",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000583,
-  "first_seen": "2026-12-14T10:14:30Z",
-  "last_updated": "2026-12-14T23:07:40Z",
   "pulse": [
    0,
    0,
