@@ -1,28 +1,58 @@
 [
  {
-  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "id": "ac454f6815fcc735b31510407358966c34c5f204",
   "article_ids": [
-   "c40512e59c8274809366772a7cb2d813ae641ac5",
-   "6b80becd1c153a92767e142b9abb33180f852561",
-   "e879af390bdf34929211537b8b78cc11263604e1",
-   "7f97c3b2c605343aa09495354d34df3cab96954a"
+   "ac454f6815fcc735b31510407358966c34c5f204",
+   "cfb039d7a1933d07590fb7809ff977183b16fd29"
   ],
-  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
+  "lead_article_id": "ac454f6815fcc735b31510407358966c34c5f204",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-budget-new-staff-member-35075701",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
-  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "original_headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
+  "headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
   "rewritten": false,
-  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
+  "description": "Man Utd have three games left before the January transfer window and could find themselves bottom of the league on Christmas Day.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.968907,
+  "first_seen": "2026-12-19T05:00:00Z",
+  "last_updated": "2026-12-19T05:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+  "article_ids": [
+   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+   "7f97c3b2c605343aa09495354d34df3cab96954a"
+  ],
+  "lead_article_id": "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Do Manchester United need to spend big to stay up?",
+  "headline": "Do Manchester United need to spend big to stay up?",
+  "rewritten": false,
+  "description": "Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation.",
   "outlets": [
    "BBC Sport",
-   "MEN - Manchester United FC",
    "Manchester United | The Guardian"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [],
-  "score": 2.085984,
+  "score": 0.922842,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T13:14:59Z",
   "pulse": [
@@ -37,28 +67,29 @@
   ]
  },
  {
-  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
   "article_ids": [
-   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-   "13ba9555d90f2d6e16c3e07bfca640e852ea22af"
+   "c40512e59c8274809366772a7cb2d813ae641ac5",
+   "6b80becd1c153a92767e142b9abb33180f852561",
+   "e879af390bdf34929211537b8b78cc11263604e1"
   ],
-  "lead_article_id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-man-united-35072684",
+  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
-  "headline": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
+  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
   "rewritten": false,
-  "description": "Man Utd want to strengthen their squad in January and Mauricio Pochettino insists they can still target elite-level players.",
+  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.392038,
-  "first_seen": "2026-12-18T10:55:14Z",
-  "last_updated": "2026-12-18T12:45:04Z",
+  "score": 0.806248,
+  "first_seen": "2026-12-18T10:15:00Z",
+  "last_updated": "2026-12-18T11:52:33Z",
   "pulse": [
    0,
    0,
@@ -88,7 +119,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.78144,
+  "score": 0.58249,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
   "pulse": [
@@ -120,7 +151,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.754772,
+  "score": 0.524868,
   "first_seen": "2026-12-18T14:39:14Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -152,7 +183,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.624998,
+  "score": 0.381462,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-18T10:58:14Z",
   "pulse": [
@@ -184,7 +215,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.618846,
+  "score": 0.377707,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -218,7 +249,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.617268,
+  "score": 0.376743,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-18T07:19:45Z",
   "pulse": [
@@ -252,7 +283,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.609375,
+  "score": 0.371926,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -285,7 +316,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.577585,
+  "score": 0.352523,
   "first_seen": "2026-12-18T07:00:00Z",
   "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
@@ -319,7 +350,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.563255,
+  "score": 0.343778,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -352,9 +383,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.499067,
+  "score": 0.304601,
   "first_seen": "2026-12-18T08:13:49Z",
   "last_updated": "2026-12-18T08:26:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "article_ids": [
+   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+   "7ced94c431ab485918f854bd9962b580d5a6f49a"
+  ],
+  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
+  "rewritten": false,
+  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.147905,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-18T17:36:55Z",
   "pulse": [
    0,
    0,
@@ -384,7 +448,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.242232,
+  "score": 0.147844,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -416,42 +480,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.189982,
+  "score": 0.115954,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "article_ids": [
-   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-   "7ced94c431ab485918f854bd9962b580d5a6f49a"
-  ],
-  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "rewritten": false,
-  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.179251,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-18T17:36:55Z",
   "pulse": [
    0,
    0,
@@ -483,7 +514,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.171592,
+  "score": 0.10473,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -515,7 +546,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.162103,
+  "score": 0.098938,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -548,7 +579,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.147349,
+  "score": 0.089933,
   "first_seen": "2026-12-16T15:09:11Z",
   "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
@@ -580,9 +611,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.113106,
+  "score": 0.069033,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+  "article_ids": [
+   "11b9325b02f879486b9e873d5383c7eb063dc9de",
+   "c4a12b7524d1470f633d852c91a32ff37043b243",
+   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
+   "8d9716fc575137f6ef9f26aca0d91a9809833004",
+   "596433869a54794faa0638491655dc8391593561",
+   "1917a2caba3159414dac9d9ac2d011523299a6cb",
+   "d6c37cc401688370b6fbe242b1e9814a79ea9962"
+  ],
+  "lead_article_id": "11b9325b02f879486b9e873d5383c7eb063dc9de",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-fall-hidden-35052313",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United could fall into hidden January transfer window trap",
+  "headline": "Manchester United could fall into hidden January transfer window trap",
+  "rewritten": false,
+  "description": "Man Utd will look to strengthen their squad in the January transfer window to help steer them into the top half.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.04984,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-18T10:55:14Z",
   "pulse": [
    0,
    0,
@@ -612,7 +681,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.07766,
+  "score": 0.047399,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -644,7 +713,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.07452,
+  "score": 0.045482,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -676,7 +745,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.060648,
+  "score": 0.037016,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -708,7 +777,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.056908,
+  "score": 0.034733,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -740,7 +809,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.046572,
+  "score": 0.028425,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -774,7 +843,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031695,
+  "score": 0.019345,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-17T20:39:08Z",
   "pulse": [
@@ -806,47 +875,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02221,
+  "score": 0.013556,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
-  "article_ids": [
-   "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
-   "11b9325b02f879486b9e873d5383c7eb063dc9de",
-   "c4a12b7524d1470f633d852c91a32ff37043b243",
-   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
-   "8d9716fc575137f6ef9f26aca0d91a9809833004",
-   "596433869a54794faa0638491655dc8391593561",
-   "1917a2caba3159414dac9d9ac2d011523299a6cb"
-  ],
-  "lead_article_id": "f61632a7a7438c4ee2faa3cd2f052681d2c5802e",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-window-35055909",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
-  "headline": "5 Man United transfers that can happen in January as Jorge Mendes makes offer to Pochettino",
-  "rewritten": false,
-  "description": "Mauricio Pochettino has specified he wants players with Premier League experience in January",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.021578,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-17T15:40:51Z",
   "pulse": [
    0,
    0,
@@ -876,7 +907,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016731,
+  "score": 0.010211,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -910,7 +941,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.015073,
+  "score": 0.0092,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -942,7 +973,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013849,
+  "score": 0.008453,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -974,9 +1005,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012745,
+  "score": 0.007779,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bfa5999150941f10582857c8557da473edf932f4",
+  "article_ids": [
+   "aaecce9f74a50ab5864dea624832a0e8e7d97798",
+   "bfa5999150941f10582857c8557da473edf932f4",
+   "e28ce258ed23e12d826cfc111ba6841b2490054f"
+  ],
+  "lead_article_id": "aaecce9f74a50ab5864dea624832a0e8e7d97798",
+  "url": "https://www.bbc.co.uk/sport/videos/cj20qvn3d147o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Pochettino needs time but does Man Utd have any to spare?",
+  "headline": "Pochettino needs time but does Man Utd have any to spare?",
+  "rewritten": false,
+  "description": "Pochettino doesn't have time to turn Manchester United around",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.00711,
+  "first_seen": "2026-11-30T12:03:39Z",
+  "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
    0,
    0,
@@ -1006,7 +1072,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009791,
+  "score": 0.005976,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1038,7 +1104,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009105,
+  "score": 0.005557,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1070,7 +1136,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007122,
+  "score": 0.004347,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1102,42 +1168,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007118,
+  "score": 0.004344,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bfa5999150941f10582857c8557da473edf932f4",
-  "article_ids": [
-   "bfa5999150941f10582857c8557da473edf932f4",
-   "e28ce258ed23e12d826cfc111ba6841b2490054f"
-  ],
-  "lead_article_id": "bfa5999150941f10582857c8557da473edf932f4",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-pochettino-said-after-man-35060608",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
-  "headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
-  "rewritten": false,
-  "description": "Manchester United have just two Premier League wins from 15 games following defeat to Palace on Sunday. Anyone who thinks they can't go down is sadly mistaken.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.006844,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
    0,
    0,
@@ -1167,43 +1200,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005821,
+  "score": 0.003553,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
-  "article_ids": [
-   "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
-   "aaecce9f74a50ab5864dea624832a0e8e7d97798"
-  ],
-  "lead_article_id": "1f2f2e4b97b547d699050db2f1412a4ed58eb36c",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-what-hes-been-35054163",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino is about to get what he's been crying out for at Manchester United",
-  "headline": "Mauricio Pochettino is about to get what he's been crying out for at Manchester United",
-  "rewritten": false,
-  "description": "Mauricio Pochettino will have been Man Utd head coach for a month on Wednesday and for the first time he has a chance to really get his ideas across this week.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.003411,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-15T16:45:45Z",
   "pulse": [
    0,
    0,
@@ -1233,7 +1232,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002074,
+  "score": 0.001266,
   "first_seen": "2026-12-15T17:05:16Z",
   "last_updated": "2026-12-15T17:05:16Z",
   "pulse": [
@@ -1265,7 +1264,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001447,
+  "score": 0.000883,
   "first_seen": "2026-12-15T12:55:52Z",
   "last_updated": "2026-12-15T12:55:52Z",
   "pulse": [
@@ -1297,7 +1296,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001341,
+  "score": 0.000818,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-15T12:03:12Z",
   "pulse": [
@@ -1329,7 +1328,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001335,
+  "score": 0.000815,
   "first_seen": "2026-12-15T12:00:00Z",
   "last_updated": "2026-12-15T12:00:00Z",
   "pulse": [
@@ -1361,7 +1360,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001304,
+  "score": 0.000796,
   "first_seen": "2026-12-15T11:43:55Z",
   "last_updated": "2026-12-15T11:43:55Z",
   "pulse": [
@@ -1393,7 +1392,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001128,
+  "score": 0.000688,
   "first_seen": "2026-12-13T20:36:43Z",
   "last_updated": "2026-12-15T10:03:31Z",
   "pulse": [
@@ -1425,7 +1424,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001118,
+  "score": 0.000682,
   "first_seen": "2026-12-15T09:57:30Z",
   "last_updated": "2026-12-15T09:57:30Z",
   "pulse": [
@@ -1457,7 +1456,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001077,
+  "score": 0.000657,
   "first_seen": "2026-12-15T09:31:20Z",
   "last_updated": "2026-12-15T09:31:20Z",
   "pulse": [
@@ -1489,7 +1488,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001019,
+  "score": 0.000622,
   "first_seen": "2026-12-15T08:52:54Z",
   "last_updated": "2026-12-15T08:52:54Z",
   "pulse": [
