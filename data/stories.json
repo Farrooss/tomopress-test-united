@@ -1,5 +1,76 @@
 [
  {
+  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "article_ids": [
+   "c40512e59c8274809366772a7cb2d813ae641ac5",
+   "6b80becd1c153a92767e142b9abb33180f852561",
+   "e879af390bdf34929211537b8b78cc11263604e1",
+   "7f97c3b2c605343aa09495354d34df3cab96954a",
+   "eb8ef74164669c49a802ac2af6821e690f8c569d"
+  ],
+  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "rewritten": false,
+  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 1.494049,
+  "first_seen": "2026-12-18T10:15:00Z",
+  "last_updated": "2026-12-20T09:38:42Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c984b0014f25757a618409f85d9e947bd4c79c8d",
+  "article_ids": [
+   "c984b0014f25757a618409f85d9e947bd4c79c8d"
+  ],
+  "lead_article_id": "c984b0014f25757a618409f85d9e947bd4c79c8d",
+  "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Arsenal v Manchester United: Premier League – live",
+  "headline": "Arsenal v Manchester United: Premier League – live",
+  "rewritten": false,
+  "description": "⚽ Premier League updates from the 4.30pm GMT kick-off ⚽ Live scores | Latest table | Follow on TikTok | Mail Scott For the third time in four Premier League matches, Crystal Palace have suffered stoppage-time heartache.",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.998573,
+  "first_seen": "2026-12-20T16:01:00Z",
+  "last_updated": "2026-12-20T16:01:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
   "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
   "article_ids": [
    "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
@@ -19,9 +90,41 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.12375,
+  "score": 0.963512,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-20T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "03219e694496a66db061faf1df34681896875f56",
+  "article_ids": [
+   "03219e694496a66db061faf1df34681896875f56"
+  ],
+  "lead_article_id": "03219e694496a66db061faf1df34681896875f56",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/wayne-rooney-kai-man-united-35081695",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney's comments create awkward situation for son Kai at Man United",
+  "headline": "Wayne Rooney's comments create awkward situation for son Kai at Man United",
+  "rewritten": false,
+  "description": "Manchester United icon Wayne Rooney has named several current squad members he believes should no longer be part of the Old Trafford picture and his verdict could prove problematic for his son Kai",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.942769,
+  "first_seen": "2026-12-20T14:01:32Z",
+  "last_updated": "2026-12-20T14:01:32Z",
   "pulse": [
    0,
    0,
@@ -51,7 +154,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.887996,
+  "score": 0.761374,
   "first_seen": "2026-12-20T06:37:35Z",
   "last_updated": "2026-12-20T06:37:35Z",
   "pulse": [
@@ -83,7 +186,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.55831,
+  "score": 0.351915,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -93,6 +196,46 @@
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d2faa5d690063ef763102df7543638163aff4a81",
+  "article_ids": [
+   "d2faa5d690063ef763102df7543638163aff4a81",
+   "30f87272b7626af31e473b5303f580f942ab47ea",
+   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
+   "5cf90cd044280e7cc8f7dc4ad9c430bd2bc36a01",
+   "41dc40bd229b98f552b46b849472d97a81077602",
+   "14c2a8c9765ef0f50c15d744ab26764900f21d0d",
+   "699ee59f45544f07cf24b233e9ae2f611936f5e5",
+   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
+   "ad7c3c38a74ca287795a934a9dde43765aea0669"
+  ],
+  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "rewritten": false,
+  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.192409,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-20T15:20:54Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   1,
    0,
    0
   ]
@@ -115,7 +258,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.278853,
+  "score": 0.175767,
   "first_seen": "2026-12-19T12:00:00Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -150,50 +293,13 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.229676,
+  "score": 0.14477,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "article_ids": [
-   "d2faa5d690063ef763102df7543638163aff4a81",
-   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
-   "5cf90cd044280e7cc8f7dc4ad9c430bd2bc36a01",
-   "41dc40bd229b98f552b46b849472d97a81077602",
-   "14c2a8c9765ef0f50c15d744ab26764900f21d0d",
-   "699ee59f45544f07cf24b233e9ae2f611936f5e5"
-  ],
-  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "rewritten": false,
-  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.224407,
-  "first_seen": "2026-12-16T15:09:11Z",
-  "last_updated": "2026-12-20T09:15:02Z",
-  "pulse": [
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -219,7 +325,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.220608,
+  "score": 0.139054,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -251,9 +357,50 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.205527,
+  "score": 0.129548,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+  "article_ids": [
+   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
+   "8d9716fc575137f6ef9f26aca0d91a9809833004",
+   "596433869a54794faa0638491655dc8391593561",
+   "1917a2caba3159414dac9d9ac2d011523299a6cb",
+   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+   "ac454f6815fcc735b31510407358966c34c5f204",
+   "cfb039d7a1933d07590fb7809ff977183b16fd29",
+   "a225af12db420e0aff3b12c5a98d179bd9575e8f"
+  ],
+  "lead_article_id": "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
+  "headline": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
+  "rewritten": false,
+  "description": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.125709,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
    0,
    0,
@@ -283,7 +430,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.180814,
+  "score": 0.113971,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -298,73 +445,27 @@
   ]
  },
  {
-  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+  "id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
   "article_ids": [
-   "c4a12b7524d1470f633d852c91a32ff37043b243",
-   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
-   "8d9716fc575137f6ef9f26aca0d91a9809833004",
-   "596433869a54794faa0638491655dc8391593561",
-   "1917a2caba3159414dac9d9ac2d011523299a6cb",
-   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
-   "ac454f6815fcc735b31510407358966c34c5f204",
-   "cfb039d7a1933d07590fb7809ff977183b16fd29",
-   "a225af12db420e0aff3b12c5a98d179bd9575e8f"
+   "7ced94c431ab485918f854bd9962b580d5a6f49a",
+   "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb"
   ],
-  "lead_article_id": "c4a12b7524d1470f633d852c91a32ff37043b243",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-january-striker-solution-35062177",
+  "lead_article_id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sir-jim-ratcliffe-35077128",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United's January striker solution will be controversial",
-  "headline": "Manchester United's January striker solution will be controversial",
+  "original_headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
+  "headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
   "rewritten": false,
-  "description": "Man Utd sit in the Premier League relegation zone and need to strengthen the squad in the January transfer window.",
+  "description": "Sir Jim Ratcliffe has performed a big U-turn",
   "outlets": [
-   "BBC Sport",
    "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.178351,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-19T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
-  "article_ids": [
-   "c40512e59c8274809366772a7cb2d813ae641ac5",
-   "6b80becd1c153a92767e142b9abb33180f852561",
-   "e879af390bdf34929211537b8b78cc11263604e1",
-   "7f97c3b2c605343aa09495354d34df3cab96954a"
-  ],
-  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
-  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
-  "rewritten": false,
-  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.111794,
-  "first_seen": "2026-12-18T10:15:00Z",
-  "last_updated": "2026-12-18T13:14:59Z",
+  "score": 0.09208,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
    0,
    0,
@@ -398,7 +499,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.062523,
+  "score": 0.039409,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -430,43 +531,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.048684,
+  "score": 0.030687,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "article_ids": [
-   "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-   "7ced94c431ab485918f854bd9962b580d5a6f49a",
-   "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb"
-  ],
-  "lead_article_id": "5fcc86c9262e3b7348e230e83c5e63a7bb5ca544",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/david-beckham-man-united-takeover-35063536",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "headline": "David Beckham gets Man United takeover approval and told to team up with Gary Neville",
-  "rewritten": false,
-  "description": "David Beckham has received further backing to complete a takeover of Manchester United amid speculation the Glazers are ready to sell up",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.03185,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
    0,
    0,
@@ -496,7 +563,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031568,
+  "score": 0.019898,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -530,7 +597,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.028733,
+  "score": 0.018111,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -562,7 +629,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024964,
+  "score": 0.015736,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -594,7 +661,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012357,
+  "score": 0.007789,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -626,7 +693,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009691,
+  "score": 0.006109,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -660,7 +727,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.008753,
+  "score": 0.005517,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -692,42 +759,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008269,
+  "score": 0.005212,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
-  "article_ids": [
-   "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
-   "30f87272b7626af31e473b5303f580f942ab47ea"
-  ],
-  "lead_article_id": "8260f51f2e99e480c1a8b1fd3ac9ec5d21c76fd6",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-glazers-transfer-news-35061403",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
-  "headline": "Man United news LIVE: Glazers in takeover U-turn as Pochettino's first transfer announced",
-  "rewritten": false,
-  "description": "All the latest news from Manchester United throughout the day as talk of a sale continues and preparations are made for the transfer window",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.007516,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
    0,
    0,
@@ -757,7 +791,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00577,
+  "score": 0.003637,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -789,7 +823,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003962,
+  "score": 0.002497,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -821,7 +855,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003801,
+  "score": 0.002396,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -853,7 +887,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003094,
+  "score": 0.00195,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -885,7 +919,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002903,
+  "score": 0.00183,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -917,7 +951,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002376,
+  "score": 0.001497,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -949,7 +983,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001133,
+  "score": 0.000714,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -981,105 +1015,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000853,
+  "score": 0.000538,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6ce1d5604e804153152e71357e3dfe57e0ec86da",
-  "article_ids": [
-   "6ce1d5604e804153152e71357e3dfe57e0ec86da"
-  ],
-  "lead_article_id": "6ce1d5604e804153152e71357e3dfe57e0ec86da",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Arsenal won title despite most injuries in Europe",
-  "headline": "Arsenal won title despite most injuries in Europe",
-  "rewritten": false,
-  "description": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000706,
-  "first_seen": "2026-12-16T15:00:09Z",
-  "last_updated": "2026-12-16T15:00:09Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "becf70c88a953a732ea256884ef658da4ee082c8",
-  "article_ids": [
-   "becf70c88a953a732ea256884ef658da4ee082c8"
-  ],
-  "lead_article_id": "becf70c88a953a732ea256884ef658da4ee082c8",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "When is the EFL Cup semi-final draw?",
-  "headline": "When is the EFL Cup semi-final draw?",
-  "rewritten": false,
-  "description": "The semi-final draw for this season's EFL Cup will take place later this week",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00065,
-  "first_seen": "2026-12-16T14:02:39Z",
-  "last_updated": "2026-12-16T14:02:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "be870e63efbe5c4769c1b4c610fe14f1dccbeffb",
-  "article_ids": [
-   "be870e63efbe5c4769c1b4c610fe14f1dccbeffb"
-  ],
-  "lead_article_id": "be870e63efbe5c4769c1b4c610fe14f1dccbeffb",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-launch-social-35061515",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United fans launch social media attack on Glazer family members",
-  "headline": "Manchester United fans launch social media attack on Glazer family members",
-  "rewritten": false,
-  "description": "Man Utd fans are discussing ways to maintain pressure on the club's ownership in an attempt to spark change.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000499,
-  "first_seen": "2026-12-16T11:00:00Z",
-  "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
    0,
    0,
