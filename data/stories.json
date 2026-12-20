@@ -17,7 +17,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.89546,
+  "score": 0.776259,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -49,7 +49,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.710471,
+  "score": 0.46725,
   "first_seen": "2026-12-19T12:00:00Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -81,9 +81,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.567432,
+  "score": 0.369654,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+  "article_ids": [
+   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+   "1f9d379df61ec036b81c69be4229eaa929082417",
+   "5f050727831d188dac1a5e2c46e4bc62c1483fef"
+  ],
+  "lead_article_id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/matheus-cunha-manchester-united-arsenal-35066469",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+  "headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+  "rewritten": false,
+  "description": "Matheus Cunha has spoken openly about the feelings of Manchester United's squad amid the intense scrutiny they are under as they attempt to turn around their awful Premier League form",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.36434,
+  "first_seen": "2026-12-16T19:22:19Z",
+  "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
    0,
    0,
@@ -113,7 +148,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.528644,
+  "score": 0.344385,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -145,7 +180,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.465077,
+  "score": 0.302974,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -187,7 +222,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.454408,
+  "score": 0.298848,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -202,35 +237,34 @@
   ]
  },
  {
-  "id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
+  "id": "d2faa5d690063ef763102df7543638163aff4a81",
   "article_ids": [
-   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-   "1f9d379df61ec036b81c69be4229eaa929082417",
-   "5f050727831d188dac1a5e2c46e4bc62c1483fef"
+   "d2faa5d690063ef763102df7543638163aff4a81",
+   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
+   "5cf90cd044280e7cc8f7dc4ad9c430bd2bc36a01"
   ],
-  "lead_article_id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/matheus-cunha-manchester-united-arsenal-35066469",
+  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-  "headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
+  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
   "rewritten": false,
-  "description": "Matheus Cunha has spoken openly about the feelings of Manchester United's squad amid the intense scrutiny they are under as they attempt to turn around their awful Premier League form",
+  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
   "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.420287,
-  "first_seen": "2026-12-16T19:22:19Z",
-  "last_updated": "2026-12-19T17:43:48Z",
+  "score": 0.26654,
+  "first_seen": "2026-12-16T15:09:11Z",
+  "last_updated": "2026-12-20T04:00:00Z",
   "pulse": [
    0,
    0,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0
@@ -259,7 +293,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.287549,
+  "score": 0.187324,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T13:14:59Z",
   "pulse": [
@@ -295,7 +329,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.160817,
+  "score": 0.104764,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -327,7 +361,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.125222,
+  "score": 0.081576,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
   "pulse": [
@@ -359,7 +393,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.082005,
+  "score": 0.053422,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-18T10:58:14Z",
   "pulse": [
@@ -393,7 +427,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.081922,
+  "score": 0.053368,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -425,7 +459,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.081198,
+  "score": 0.052897,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -459,42 +493,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.079955,
+  "score": 0.052087,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "article_ids": [
-   "d2faa5d690063ef763102df7543638163aff4a81",
-   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb"
-  ],
-  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "rewritten": false,
-  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.075784,
-  "first_seen": "2026-12-16T15:09:11Z",
-  "last_updated": "2026-12-18T11:35:24Z",
   "pulse": [
    0,
    0,
@@ -526,7 +527,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.073904,
+  "score": 0.048145,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -558,7 +559,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031783,
+  "score": 0.020705,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -590,7 +591,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024927,
+  "score": 0.016239,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -624,7 +625,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.022514,
+  "score": 0.014667,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -656,7 +657,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.021269,
+  "score": 0.013856,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -689,7 +690,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019333,
+  "score": 0.012595,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
@@ -721,7 +722,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01484,
+  "score": 0.009668,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -753,7 +754,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01019,
+  "score": 0.006638,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -785,7 +786,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009778,
+  "score": 0.00637,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -817,7 +818,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007958,
+  "score": 0.005184,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -849,7 +850,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007467,
+  "score": 0.004864,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -881,7 +882,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006111,
+  "score": 0.003981,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -913,7 +914,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002914,
+  "score": 0.001898,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -945,7 +946,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002195,
+  "score": 0.00143,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
@@ -979,7 +980,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.001978,
+  "score": 0.001288,
   "first_seen": "2026-12-16T07:52:48Z",
   "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
@@ -1011,7 +1012,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001817,
+  "score": 0.001184,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -1043,7 +1044,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001672,
+  "score": 0.001089,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -1075,7 +1076,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001285,
+  "score": 0.000837,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
   "pulse": [
@@ -1107,7 +1108,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001195,
+  "score": 0.000778,
   "first_seen": "2026-12-16T10:09:46Z",
   "last_updated": "2026-12-16T10:09:46Z",
   "pulse": [
@@ -1139,7 +1140,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000935,
+  "score": 0.000609,
   "first_seen": "2026-12-16T07:19:40Z",
   "last_updated": "2026-12-16T07:19:40Z",
   "pulse": [
@@ -1171,7 +1172,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000934,
+  "score": 0.000608,
   "first_seen": "2026-12-16T07:19:14Z",
   "last_updated": "2026-12-16T07:19:14Z",
   "pulse": [
@@ -1204,7 +1205,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000898,
+  "score": 0.000585,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T07:48:02Z",
   "pulse": [
@@ -1236,7 +1237,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000764,
+  "score": 0.000498,
   "first_seen": "2026-11-30T12:03:39Z",
   "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
