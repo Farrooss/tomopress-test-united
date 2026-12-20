@@ -25,17 +25,56 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.880029,
+  "score": 2.608187,
   "first_seen": "2026-12-20T18:24:25Z",
   "last_updated": "2026-12-20T19:38:00Z",
   "pulse": [
    0,
-   2,
-   1,
-   3,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
+  "article_ids": [
+   "42b7612b6789d2f4b20b309181b4eefc4d89933c",
+   "7ae43dcd3073cdd07ea925de50a62d213da414fe",
+   "fda37a58b8fa39585102b20375be51f2fdbcb8a8",
+   "eaf819feb5e023adfbc8d4276afba0178091a9d8",
+   "95de50571a86bb34f7744a0a567aab2c111d4e26",
+   "fa61d050d7880641fd35f5e4a0208005f8909175"
+  ],
+  "lead_article_id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
+  "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+  "headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+  "rewritten": false,
+  "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble…",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 2.017713,
+  "first_seen": "2026-12-18T15:51:22Z",
+  "last_updated": "2026-12-20T21:07:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -45,7 +84,6 @@
    "c40512e59c8274809366772a7cb2d813ae641ac5",
    "e879af390bdf34929211537b8b78cc11263604e1",
    "7f97c3b2c605343aa09495354d34df3cab96954a",
-   "680d9953f7bc2abbaf437467d3e5716451e91669",
    "eb8ef74164669c49a802ac2af6821e690f8c569d",
    "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
    "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66"
@@ -66,7 +104,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 1.334794,
+  "score": 1.208805,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:57:36Z",
   "pulse": [
@@ -81,32 +119,96 @@
   ]
  },
  {
-  "id": "7ae43dcd3073cdd07ea925de50a62d213da414fe",
+  "id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
   "article_ids": [
-   "7ae43dcd3073cdd07ea925de50a62d213da414fe"
+   "1b70ed66062c859fb1a02151e2cebaf0c6008631"
   ],
-  "lead_article_id": "7ae43dcd3073cdd07ea925de50a62d213da414fe",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/it-wont-happen-bruno-fernandes-35081754",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
-  "headline": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
+  "lead_article_id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd players need to acknowledge relegation battle - Rooney",
+  "headline": "Man Utd players need to acknowledge relegation battle - Rooney",
   "rewritten": false,
-  "description": "Man Utd lost 3-2 to Arsenal in the Premier League on Sunday, slumping to the bottom of the Premier League table.",
+  "description": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under…",
   "outlets": [
-   "MEN - Manchester United FC"
+   "BBC Sport"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.973471,
-  "first_seen": "2026-12-20T19:02:16Z",
-  "last_updated": "2026-12-20T19:02:16Z",
+  "score": 0.99675,
+  "first_seen": "2026-12-20T23:17:20Z",
+  "last_updated": "2026-12-20T23:17:20Z",
   "pulse": [
    0,
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "7a045669185faeea980e869f01a459f735a651c4",
+  "article_ids": [
+   "7a045669185faeea980e869f01a459f735a651c4"
+  ],
+  "lead_article_id": "7a045669185faeea980e869f01a459f735a651c4",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cmwyyw54wvpgo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd fan: 'Something I never thought I'd say!'",
+  "headline": "Man Utd fan: 'Something I never thought I'd say!'",
+  "rewritten": false,
+  "description": "Manchester United fan Jay Motty faces seeing his side at the bottom of the Premier League at Christmas.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.980514,
+  "first_seen": "2026-12-20T22:43:13Z",
+  "last_updated": "2026-12-20T22:43:13Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ca2690a9aa2c024c9d04798f96332936039dee5e",
+  "article_ids": [
+   "ca2690a9aa2c024c9d04798f96332936039dee5e"
+  ],
+  "lead_article_id": "ca2690a9aa2c024c9d04798f96332936039dee5e",
+  "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+  "headline": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+  "rewritten": false,
+  "description": "Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange teams.",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.964985,
+  "first_seen": "2026-12-20T22:10:03Z",
+  "last_updated": "2026-12-20T22:10:03Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
    0,
    0,
    0
@@ -130,7 +232,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.934632,
+  "score": 0.846414,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -162,7 +264,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.892132,
+  "score": 0.807925,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
   "pulse": [
@@ -194,7 +296,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.842277,
+  "score": 0.762776,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
   "pulse": [
@@ -228,7 +330,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.768279,
+  "score": 0.570617,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-20T06:00:00Z",
   "pulse": [
@@ -260,7 +362,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.629468,
+  "score": 0.467519,
   "first_seen": "2026-12-20T06:37:35Z",
   "last_updated": "2026-12-20T06:37:35Z",
   "pulse": [
@@ -269,6 +371,39 @@
    0,
    0,
    0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
+  "article_ids": [
+   "7ced94c431ab485918f854bd9962b580d5a6f49a",
+   "04df83e0e635b1f79c36d93a4555efb2e5e05e5a"
+  ],
+  "lead_article_id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sir-jim-ratcliffe-35077128",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
+  "headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
+  "rewritten": false,
+  "description": "Sir Jim Ratcliffe has performed a big U-turn",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.211525,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-20T22:35:56Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0
@@ -294,7 +429,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.282165,
+  "score": 0.20957,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
@@ -326,7 +461,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.250949,
+  "score": 0.186385,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -365,9 +500,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.171899,
+  "score": 0.155674,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:20:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "article_ids": [
+   "680d9953f7bc2abbaf437467d3e5716451e91669"
+  ],
+  "lead_article_id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-convinced-manchester-united-35076742",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "rewritten": false,
+  "description": "Mauricio Pochettino has had his first free week as Man Utd head coach ahead of Sunday's Premier League trip to Arsenal.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.093092,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
    0,
    0,
@@ -397,7 +564,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.105397,
+  "score": 0.078281,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -429,7 +596,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.099159,
+  "score": 0.073647,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -461,7 +628,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.09238,
+  "score": 0.068613,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -502,7 +669,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.089643,
+  "score": 0.06658,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -534,7 +701,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.081272,
+  "score": 0.060363,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -570,73 +737,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.028103,
+  "score": 0.020872,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
-  "article_ids": [
-   "7ced94c431ab485918f854bd9962b580d5a6f49a"
-  ],
-  "lead_article_id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sir-jim-ratcliffe-35077128",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
-  "headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
-  "rewritten": false,
-  "description": "Sir Jim Ratcliffe has performed a big U-turn",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.025485,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-18T17:36:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
-  "article_ids": [
-   "42b7612b6789d2f4b20b309181b4eefc4d89933c"
-  ],
-  "lead_article_id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
-  "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-  "headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-  "rewritten": false,
-  "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.021882,
-  "first_seen": "2026-12-18T15:51:22Z",
-  "last_updated": "2026-12-18T15:51:22Z",
   "pulse": [
    0,
    0,
@@ -666,7 +769,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014508,
+  "score": 0.010775,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T11:06:46Z",
   "pulse": [
@@ -698,7 +801,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014189,
+  "score": 0.010539,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -732,7 +835,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.012915,
+  "score": 0.009592,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -764,7 +867,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011221,
+  "score": 0.008334,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -796,7 +899,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005554,
+  "score": 0.004125,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -828,7 +931,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004356,
+  "score": 0.003235,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -862,7 +965,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.003934,
+  "score": 0.002922,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -894,7 +997,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003717,
+  "score": 0.002761,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -926,7 +1029,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002593,
+  "score": 0.001926,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -958,7 +1061,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001781,
+  "score": 0.001323,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -990,7 +1093,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001709,
+  "score": 0.001269,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -1022,7 +1125,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001391,
+  "score": 0.001033,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -1054,7 +1157,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001305,
+  "score": 0.000969,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -1086,41 +1189,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001068,
+  "score": 0.000793,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2cba3ab8277dfeb7c67adc16ee95f6fd9abf1a06",
-  "article_ids": [
-   "2cba3ab8277dfeb7c67adc16ee95f6fd9abf1a06"
-  ],
-  "lead_article_id": "2cba3ab8277dfeb7c67adc16ee95f6fd9abf1a06",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/could-manchester-uniteds-wembley-north-35063638",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Could Manchester United's 'Wembley of the North' plans be threatened by Newcastle's stadium proposals?",
-  "headline": "Could Manchester United's 'Wembley of the North' plans be threatened by Newcastle's stadium proposals?",
-  "rewritten": false,
-  "description": "The Magpies have announced plans to build a new stadium",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000509,
-  "first_seen": "2026-12-16T20:27:15Z",
-  "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
    0,
    0,
