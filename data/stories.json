@@ -1,12 +1,54 @@
 [
  {
+  "id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
+  "article_ids": [
+   "437d922aba95645e3fc6d41c495c9c6790a2540f",
+   "486a896fa192f11ac01953f11eed535ade6de671",
+   "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
+   "9ec616ae7bf1c0f57920331c0f1eb8136f33eb63",
+   "0d6856c9f251228a5cfece17cea187e8167773d9",
+   "a996d6698f7cb0cdf92545659524e78530c4f931",
+   "8c7a0bea9c454ff8a7ca5583fc5a962d0dce869f"
+  ],
+  "lead_article_id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35082143",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
+  "headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
+  "rewritten": false,
+  "description": "Man Utd will be bottom of the Premier League on Christmas Day after they were beaten 3-2 by Arsenal at the Emirates.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 2.880029,
+  "first_seen": "2026-12-20T18:24:25Z",
+  "last_updated": "2026-12-20T19:38:00Z",
+  "pulse": [
+   0,
+   2,
+   1,
+   3,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
   "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
   "article_ids": [
    "c40512e59c8274809366772a7cb2d813ae641ac5",
-   "6b80becd1c153a92767e142b9abb33180f852561",
    "e879af390bdf34929211537b8b78cc11263604e1",
    "7f97c3b2c605343aa09495354d34df3cab96954a",
-   "eb8ef74164669c49a802ac2af6821e690f8c569d"
+   "680d9953f7bc2abbaf437467d3e5716451e91669",
+   "eb8ef74164669c49a802ac2af6821e690f8c569d",
+   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
+   "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66"
   ],
   "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
@@ -24,9 +66,73 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 1.494049,
-  "first_seen": "2026-12-18T10:15:00Z",
-  "last_updated": "2026-12-20T09:38:42Z",
+  "score": 1.334794,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-20T15:57:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7ae43dcd3073cdd07ea925de50a62d213da414fe",
+  "article_ids": [
+   "7ae43dcd3073cdd07ea925de50a62d213da414fe"
+  ],
+  "lead_article_id": "7ae43dcd3073cdd07ea925de50a62d213da414fe",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/it-wont-happen-bruno-fernandes-35081754",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
+  "headline": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
+  "rewritten": false,
+  "description": "Man Utd lost 3-2 to Arsenal in the Premier League on Sunday, slumping to the bottom of the Premier League table.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.973471,
+  "first_seen": "2026-12-20T19:02:16Z",
+  "last_updated": "2026-12-20T19:02:16Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3025d5d3906cf310087ea8a216e43d350ed5148f",
+  "article_ids": [
+   "3025d5d3906cf310087ea8a216e43d350ed5148f"
+  ],
+  "lead_article_id": "3025d5d3906cf310087ea8a216e43d350ed5148f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-arsenal-penalty-keane-35082463",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Roy Keane and Ian Wright in blistering row live on air during Arsenal vs Man United",
+  "headline": "Roy Keane and Ian Wright in blistering row live on air during Arsenal vs Man United",
+  "rewritten": false,
+  "description": "The pair clashed in the Sky Sports studio",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.934632,
+  "first_seen": "2026-12-20T17:37:41Z",
+  "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
    0,
    0,
@@ -56,43 +162,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.998573,
+  "score": 0.892132,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
-  ]
- },
- {
-  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-  "article_ids": [
-   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-   "a6c2d0ef16e5703cb60d843878f94b97e4d980f3"
-  ],
-  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "rewritten": false,
-  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.963512,
-  "first_seen": "2026-12-18T10:58:14Z",
-  "last_updated": "2026-12-20T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -122,9 +194,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.942769,
+  "score": 0.842277,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "article_ids": [
+   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+   "a6c2d0ef16e5703cb60d843878f94b97e4d980f3"
+  ],
+  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "rewritten": false,
+  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.768279,
+  "first_seen": "2026-12-18T10:58:14Z",
+  "last_updated": "2026-12-20T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -154,9 +260,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.761374,
+  "score": 0.629468,
   "first_seen": "2026-12-20T06:37:35Z",
   "last_updated": "2026-12-20T06:37:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1f9d379df61ec036b81c69be4229eaa929082417",
+  "article_ids": [
+   "1f9d379df61ec036b81c69be4229eaa929082417",
+   "5f050727831d188dac1a5e2c46e4bc62c1483fef"
+  ],
+  "lead_article_id": "1f9d379df61ec036b81c69be4229eaa929082417",
+  "url": "https://strettynews.com/2026/12/18/cunha-admits-self-doubt-has-hit-united-before-arsenal-trip-that-could-leave-them-bottom",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Cunha admits self-doubt has hit United before Arsenal trip that could leave them bottom",
+  "headline": "Cunha admits self-doubt has hit United before Arsenal trip that could leave them bottom",
+  "rewritten": false,
+  "description": "Matheus Cunha says confidence problems lie behind Manchester United's awful season, but he insists the squad can win at the Emirates on Sunday.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.282165,
+  "first_seen": "2026-12-16T19:22:19Z",
+  "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
    0,
    0,
@@ -186,7 +326,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.351915,
+  "score": 0.250949,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -210,7 +350,6 @@
    "41dc40bd229b98f552b46b849472d97a81077602",
    "14c2a8c9765ef0f50c15d744ab26764900f21d0d",
    "699ee59f45544f07cf24b233e9ae2f611936f5e5",
-   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
    "ad7c3c38a74ca287795a934a9dde43765aea0669"
   ],
   "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
@@ -226,76 +365,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.192409,
+  "score": 0.171899,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:20:54Z",
   "pulse": [
    0,
    0,
-   1,
    0,
    0,
-   1,
+   0,
+   0,
    0,
    0
   ]
  },
  {
-  "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "id": "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb",
   "article_ids": [
-   "680d9953f7bc2abbaf437467d3e5716451e91669"
+   "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb"
   ],
-  "lead_article_id": "680d9953f7bc2abbaf437467d3e5716451e91669",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-convinced-manchester-united-35076742",
+  "lead_article_id": "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-takeover-david-beckham-35077529",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
-  "headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "original_headline": "David Beckham's true thoughts on the Glazers after receiving Man United takeover approval",
+  "headline": "David Beckham's true thoughts on the Glazers after receiving Man United takeover approval",
   "rewritten": false,
-  "description": "Mauricio Pochettino has had his first free week as Man Utd head coach ahead of Sunday's Premier League trip to Arsenal.",
+  "description": "David Beckham is at the forefront of Manchester United",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.175767,
-  "first_seen": "2026-12-19T12:00:00Z",
-  "last_updated": "2026-12-19T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-  "article_ids": [
-   "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-   "1f9d379df61ec036b81c69be4229eaa929082417",
-   "5f050727831d188dac1a5e2c46e4bc62c1483fef"
-  ],
-  "lead_article_id": "9ff5afcecded0820ac0781b9c55252757e8e55f3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/matheus-cunha-manchester-united-arsenal-35066469",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-  "headline": "Matheus Cunha admits Man United squad doubting themselves after criticism hits confidence",
-  "rewritten": false,
-  "description": "Matheus Cunha has spoken openly about the feelings of Manchester United's squad amid the intense scrutiny they are under as they attempt to turn around their awful Premier League form",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.14477,
-  "first_seen": "2026-12-16T19:22:19Z",
-  "last_updated": "2026-12-19T17:43:48Z",
+  "score": 0.105397,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
    0,
    0,
@@ -325,7 +429,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.139054,
+  "score": 0.099159,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -357,7 +461,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.129548,
+  "score": 0.09238,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -398,7 +502,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.125709,
+  "score": 0.089643,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -430,42 +534,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.113971,
+  "score": 0.081272,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
-  "article_ids": [
-   "7ced94c431ab485918f854bd9962b580d5a6f49a",
-   "9ad76d6e2f12f2c1fec960bbffb43db6e63fd9fb"
-  ],
-  "lead_article_id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sir-jim-ratcliffe-35077128",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
-  "headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
-  "rewritten": false,
-  "description": "Sir Jim Ratcliffe has performed a big U-turn",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.09208,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
    0,
    0,
@@ -499,9 +570,41 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.039409,
+  "score": 0.028103,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
+  "article_ids": [
+   "7ced94c431ab485918f854bd9962b580d5a6f49a"
+  ],
+  "lead_article_id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sir-jim-ratcliffe-35077128",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
+  "headline": "Sir Jim Ratcliffe backtracks on Man United takeover promise after David Beckham gets approval",
+  "rewritten": false,
+  "description": "Sir Jim Ratcliffe has performed a big U-turn",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.025485,
+  "first_seen": "2026-12-16T12:52:35Z",
+  "last_updated": "2026-12-18T17:36:55Z",
   "pulse": [
    0,
    0,
@@ -531,9 +634,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.030687,
+  "score": 0.021882,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6b80becd1c153a92767e142b9abb33180f852561",
+  "article_ids": [
+   "6b80becd1c153a92767e142b9abb33180f852561"
+  ],
+  "lead_article_id": "6b80becd1c153a92767e142b9abb33180f852561",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-issue-team-news-35072687",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
+  "headline": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
+  "rewritten": false,
+  "description": "Man Utd boss Mauricio Pochettino has praised the impact that young winger Shea Lacey is having on the team.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.014508,
+  "first_seen": "2026-12-18T10:15:00Z",
+  "last_updated": "2026-12-18T11:06:46Z",
   "pulse": [
    0,
    0,
@@ -563,7 +698,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019898,
+  "score": 0.014189,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -597,7 +732,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.018111,
+  "score": 0.012915,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -629,7 +764,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015736,
+  "score": 0.011221,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -661,7 +796,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007789,
+  "score": 0.005554,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -693,7 +828,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006109,
+  "score": 0.004356,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -727,7 +862,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.005517,
+  "score": 0.003934,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -759,7 +894,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005212,
+  "score": 0.003717,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -791,7 +926,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003637,
+  "score": 0.002593,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -823,7 +958,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002497,
+  "score": 0.001781,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -855,7 +990,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002396,
+  "score": 0.001709,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -887,7 +1022,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00195,
+  "score": 0.001391,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -919,7 +1054,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00183,
+  "score": 0.001305,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -951,7 +1086,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001497,
+  "score": 0.001068,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -983,41 +1118,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000714,
+  "score": 0.000509,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2d099846302140827c75e27ffab70f7ba8c83abd",
-  "article_ids": [
-   "2d099846302140827c75e27ffab70f7ba8c83abd"
-  ],
-  "lead_article_id": "2d099846302140827c75e27ffab70f7ba8c83abd",
-  "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
-  "headline": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
-  "rewritten": false,
-  "description": "Old Trafford head coach becomes a racehorse part-owner Ferguson fallout over horse began club’s precipitous slide Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000538,
-  "first_seen": "2026-12-16T17:11:03Z",
-  "last_updated": "2026-12-16T17:11:03Z",
   "pulse": [
    0,
    0,
