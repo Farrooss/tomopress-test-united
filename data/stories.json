@@ -1,5 +1,71 @@
 [
  {
+  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "article_ids": [
+   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+   "a6c2d0ef16e5703cb60d843878f94b97e4d980f3"
+  ],
+  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
+  "rewritten": false,
+  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.12375,
+  "first_seen": "2026-12-18T10:58:14Z",
+  "last_updated": "2026-12-20T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e12e363343793491f0d91b735a237301f712c941",
+  "article_ids": [
+   "e12e363343793491f0d91b735a237301f712c941"
+  ],
+  "lead_article_id": "e12e363343793491f0d91b735a237301f712c941",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd's January signings need 'mentality for a relegation battle'",
+  "headline": "Man Utd's January signings need 'mentality for a relegation battle'",
+  "rewritten": false,
+  "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.887996,
+  "first_seen": "2026-12-20T06:37:35Z",
+  "last_updated": "2026-12-20T06:37:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
   "article_ids": [
    "c7b626b92f7acd1c7b39df537e11fe524e61f968"
@@ -17,7 +83,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.776259,
+  "score": 0.55831,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -49,41 +115,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.46725,
+  "score": 0.278853,
   "first_seen": "2026-12-19T12:00:00Z",
   "last_updated": "2026-12-19T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "225a2798292681f5fdc0ca8c15c56cfae90ab007",
-  "article_ids": [
-   "225a2798292681f5fdc0ca8c15c56cfae90ab007"
-  ],
-  "lead_article_id": "225a2798292681f5fdc0ca8c15c56cfae90ab007",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/jj-gabriel-transfer-madrid-united-35077930",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "JJ Gabriel transfer fee boost as two Man United demands met and deal nearly done",
-  "headline": "JJ Gabriel transfer fee boost as two Man United demands met and deal nearly done",
-  "rewritten": false,
-  "description": "Manchester United have been in talks with Real Madrid over the exit of academy player JJ Gabriel",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.369654,
-  "first_seen": "2026-12-19T09:17:45Z",
-  "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
    0,
    0,
@@ -116,9 +150,78 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.36434,
+  "score": 0.229676,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d2faa5d690063ef763102df7543638163aff4a81",
+  "article_ids": [
+   "d2faa5d690063ef763102df7543638163aff4a81",
+   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
+   "5cf90cd044280e7cc8f7dc4ad9c430bd2bc36a01",
+   "41dc40bd229b98f552b46b849472d97a81077602",
+   "14c2a8c9765ef0f50c15d744ab26764900f21d0d",
+   "699ee59f45544f07cf24b233e9ae2f611936f5e5"
+  ],
+  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "rewritten": false,
+  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.224407,
+  "first_seen": "2026-12-16T15:09:11Z",
+  "last_updated": "2026-12-20T09:15:02Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "225a2798292681f5fdc0ca8c15c56cfae90ab007",
+  "article_ids": [
+   "225a2798292681f5fdc0ca8c15c56cfae90ab007"
+  ],
+  "lead_article_id": "225a2798292681f5fdc0ca8c15c56cfae90ab007",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/jj-gabriel-transfer-madrid-united-35077930",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "JJ Gabriel transfer fee boost as two Man United demands met and deal nearly done",
+  "headline": "JJ Gabriel transfer fee boost as two Man United demands met and deal nearly done",
+  "rewritten": false,
+  "description": "Manchester United have been in talks with Real Madrid over the exit of academy player JJ Gabriel",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.220608,
+  "first_seen": "2026-12-19T09:17:45Z",
+  "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
    0,
    0,
@@ -148,7 +251,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.344385,
+  "score": 0.205527,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -180,7 +283,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.302974,
+  "score": 0.180814,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -222,7 +325,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.298848,
+  "score": 0.178351,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
@@ -231,40 +334,6 @@
    0,
    0,
    0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "article_ids": [
-   "d2faa5d690063ef763102df7543638163aff4a81",
-   "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
-   "5cf90cd044280e7cc8f7dc4ad9c430bd2bc36a01"
-  ],
-  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "rewritten": false,
-  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.26654,
-  "first_seen": "2026-12-16T15:09:11Z",
-  "last_updated": "2026-12-20T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
    0,
    0,
    0
@@ -293,7 +362,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.187324,
+  "score": 0.111794,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T13:14:59Z",
   "pulse": [
@@ -329,7 +398,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.104764,
+  "score": 0.062523,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -361,41 +430,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.081576,
+  "score": 0.048684,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-18T15:51:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-  "article_ids": [
-   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae"
-  ],
-  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "rewritten": false,
-  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.053422,
-  "first_seen": "2026-12-18T10:58:14Z",
-  "last_updated": "2026-12-18T10:58:14Z",
   "pulse": [
    0,
    0,
@@ -427,7 +464,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.053368,
+  "score": 0.03185,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -459,43 +496,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.052897,
+  "score": 0.031568,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fcbb0943c16fdf172772d9b8b91c48981b714a12",
-  "article_ids": [
-   "fcbb0943c16fdf172772d9b8b91c48981b714a12",
-   "7c0f36909d1f8898a1ef6274a86e1d1a454971f9"
-  ],
-  "lead_article_id": "fcbb0943c16fdf172772d9b8b91c48981b714a12",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "From Man Utd exit to a 'good moment' - what Amorim did next",
-  "headline": "From Man Utd exit to a 'good moment' - what Amorim did next",
-  "rewritten": false,
-  "description": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.052087,
-  "first_seen": "2026-12-16T07:28:27Z",
-  "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
    0,
    0,
@@ -527,9 +530,41 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.048145,
+  "score": 0.028733,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7c0f36909d1f8898a1ef6274a86e1d1a454971f9",
+  "article_ids": [
+   "7c0f36909d1f8898a1ef6274a86e1d1a454971f9"
+  ],
+  "lead_article_id": "7c0f36909d1f8898a1ef6274a86e1d1a454971f9",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-amorim-real-madrid-35072779",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United on red alert as striker wanted by Ruben Amorim drops bombshell statement",
+  "headline": "Man United on red alert as striker wanted by Ruben Amorim drops bombshell statement",
+  "rewritten": false,
+  "description": "Manchester United have been put on notice as a forward once wanted by ex-manager Ruben Amorim has declared he wishes to leave his current side",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.024964,
+  "first_seen": "2026-12-16T07:28:27Z",
+  "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
    0,
    0,
@@ -559,7 +594,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020705,
+  "score": 0.012357,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -591,7 +626,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016239,
+  "score": 0.009691,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -625,7 +660,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.014667,
+  "score": 0.008753,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -657,7 +692,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013856,
+  "score": 0.008269,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -690,7 +725,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012595,
+  "score": 0.007516,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T07:51:50Z",
   "pulse": [
@@ -722,7 +757,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009668,
+  "score": 0.00577,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -754,7 +789,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006638,
+  "score": 0.003962,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -786,7 +821,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00637,
+  "score": 0.003801,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -818,7 +853,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005184,
+  "score": 0.003094,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -850,7 +885,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004864,
+  "score": 0.002903,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
@@ -882,7 +917,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003981,
+  "score": 0.002376,
   "first_seen": "2026-12-17T05:00:00Z",
   "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
@@ -914,7 +949,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001898,
+  "score": 0.001133,
   "first_seen": "2026-12-16T20:27:15Z",
   "last_updated": "2026-12-16T20:27:15Z",
   "pulse": [
@@ -946,43 +981,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00143,
+  "score": 0.000853,
   "first_seen": "2026-12-16T17:11:03Z",
   "last_updated": "2026-12-16T17:11:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
-  "article_ids": [
-   "dc52195d6e86d33872c8a1458b349a8fc7115870",
-   "b982378a64fa3787d8ba8c835657358cc430958a"
-  ],
-  "lead_article_id": "dc52195d6e86d33872c8a1458b349a8fc7115870",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "How Man Utd youngsters can help first-team situation",
-  "headline": "How Man Utd youngsters can help first-team situation",
-  "rewritten": false,
-  "description": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.001288,
-  "first_seen": "2026-12-16T07:52:48Z",
-  "last_updated": "2026-12-16T08:00:00Z",
   "pulse": [
    0,
    0,
@@ -1012,7 +1013,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001184,
+  "score": 0.000706,
   "first_seen": "2026-12-16T15:00:09Z",
   "last_updated": "2026-12-16T15:00:09Z",
   "pulse": [
@@ -1044,7 +1045,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001089,
+  "score": 0.00065,
   "first_seen": "2026-12-16T14:02:39Z",
   "last_updated": "2026-12-16T14:02:39Z",
   "pulse": [
@@ -1076,170 +1077,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000837,
+  "score": 0.000499,
   "first_seen": "2026-12-16T11:00:00Z",
   "last_updated": "2026-12-16T11:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d4e257447dc6a616455bfc9988b9007ae87df176",
-  "article_ids": [
-   "d4e257447dc6a616455bfc9988b9007ae87df176"
-  ],
-  "lead_article_id": "d4e257447dc6a616455bfc9988b9007ae87df176",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mason-mount-gives-verdict-brilliant-35061822",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mason Mount gives verdict on 'brilliant' rising star at Manchester United",
-  "headline": "Mason Mount gives verdict on 'brilliant' rising star at Manchester United",
-  "rewritten": false,
-  "description": "Man Utd youngster Shea Lacey has impressed supporters and his teammates by delivering promising performances.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000778,
-  "first_seen": "2026-12-16T10:09:46Z",
-  "last_updated": "2026-12-16T10:09:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e724a51379002e2b3ce028344844018201f21328",
-  "article_ids": [
-   "e724a51379002e2b3ce028344844018201f21328"
-  ],
-  "lead_article_id": "e724a51379002e2b3ce028344844018201f21328",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfers-victor-osimhen-35061382",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Victor Osimhen breaks silence on Man United transfer links in furious outburst",
-  "headline": "Victor Osimhen breaks silence on Man United transfer links in furious outburst",
-  "rewritten": false,
-  "description": "Victor Osimhen has reacted to constant Manchester United transfer links in a bad way as Mauricio Pochettino continues to search for a new striker",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000609,
-  "first_seen": "2026-12-16T07:19:40Z",
-  "last_updated": "2026-12-16T07:19:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c0d0dadd894b78f27ded0f6d1cf57ce2b948c3ed",
-  "article_ids": [
-   "c0d0dadd894b78f27ded0f6d1cf57ce2b948c3ed"
-  ],
-  "lead_article_id": "c0d0dadd894b78f27ded0f6d1cf57ce2b948c3ed",
-  "url": "https://strettynews.com/2026/12/16/saka-set-to-miss-united-clash-as-arteta-says-winger-is-a-week-or-10-days-from-training",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Saka set to miss United clash as Arteta says winger is a week or 10 days from training",
-  "headline": "Saka set to miss United clash as Arteta says winger is a week or 10 days from training",
-  "rewritten": false,
-  "description": "Arteta's latest timeline makes Bukayo Saka very likely to miss Sunday's meeting with Manchester United. That matters for a United side trying to avoid being bottom on Christmas Day.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000608,
-  "first_seen": "2026-12-16T07:19:14Z",
-  "last_updated": "2026-12-16T07:19:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bfa5999150941f10582857c8557da473edf932f4",
-  "article_ids": [
-   "bfa5999150941f10582857c8557da473edf932f4",
-   "e28ce258ed23e12d826cfc111ba6841b2490054f"
-  ],
-  "lead_article_id": "bfa5999150941f10582857c8557da473edf932f4",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-pochettino-said-after-man-35060608",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
-  "headline": "What Pochettino said after Man United loss to Crystal Palace proves the impossible is possible",
-  "rewritten": false,
-  "description": "Manchester United have just two Premier League wins from 15 games following defeat to Palace on Sunday. Anyone who thinks they can't go down is sadly mistaken.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000585,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T07:48:02Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
-  "article_ids": [
-   "458a7b3a3b777a98a4f225aa42dc89ad9989c047"
-  ],
-  "lead_article_id": "458a7b3a3b777a98a4f225aa42dc89ad9989c047",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-man-united-transfers-35061247",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
-  "headline": "Mauricio Pochettino brutally axed 11 flops as six-word message clear for Man United squad",
-  "rewritten": false,
-  "description": "Mauricio Pochettino remains in crisis mode at Manchester United and the Argentine boss has a history of being rather cutthroat",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000498,
-  "first_seen": "2026-11-30T12:03:39Z",
-  "last_updated": "2026-12-16T05:00:00Z",
   "pulse": [
    0,
    0,
