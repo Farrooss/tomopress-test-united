@@ -1,5 +1,57 @@
 [
  {
+  "id": "83a67da7c9ba7c050732b5b595b8a599b427c95d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/sir-jim-ratcliffes-two-word-35081750",
+  "title": "Sir Jim Ratcliffe's two-word response about Manchester United has come back to haunt him",
+  "summary": "Man Utd lost 3-2 to Arsenal in the Premier League on Sunday, meaning they will spend Christmas Day bottom of the league.",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-21T05:00:00Z",
+  "fetched": "2026-12-21T05:20:16.197782Z"
+ },
+ {
+  "id": "75907b9a272b4c8ea754fe0245715352213a9165",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-names-manchester-united-35082617",
+  "title": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
+  "summary": "Only one team has conceded more goals in the Premier League this season than Manchester United and it's becoming a major issue for Mauricio Pochettino.",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-21T04:00:00Z",
+  "fetched": "2026-12-21T05:20:16.197782Z"
+ },
+ {
+  "id": "04ef34a348e5c5166034e94691691a84daeceeb5",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cq5yy52kyd1mo",
+  "title": "Maguire penalty was 'nonsense' - Shearer",
+  "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe the Video Assistant Referee should have sent referee Jarred Gillett to the screen to take a second look at the penalty awarded to Harry Maguire in Manchester United's 3-2 defeat at Arsenal.",
+  "source_id": "bbc-sport",
+  "source_name": "BBC Sport",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-21T00:14:05Z",
+  "fetched": "2026-12-21T05:20:16.197782Z"
+ },
+ {
+  "id": "3087846ed781f758419a2feb7779475dc38f11a6",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
+  "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+  "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
+  "source_id": "bbc-sport",
+  "source_name": "BBC Sport",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-21T00:00:44Z",
+  "fetched": "2026-12-21T05:20:16.197782Z"
+ },
+ {
   "id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
   "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
   "title": "Man Utd players need to acknowledge relegation battle - Rooney",
@@ -1987,32 +2039,6 @@
   "topics": [],
   "published": "2026-12-17T06:00:05Z",
   "fetched": "2026-12-17T12:51:26.954104Z"
- },
- {
-  "id": "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
-  "title": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
-  "summary": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T05:00:00Z",
-  "fetched": "2026-12-17T05:39:51.960703Z"
- },
- {
-  "id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
-  "title": "Manchester United's answer to their injury crisis is finally close to joining the club",
-  "summary": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-17T05:00:00Z",
-  "fetched": "2026-12-17T05:39:51.960703Z"
  },
  {
   "id": "62ae6f623e04ed8218e5f153059c74adc96cf1fb",

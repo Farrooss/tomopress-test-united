@@ -25,7 +25,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.608187,
+  "score": 2.197245,
   "first_seen": "2026-12-20T18:24:25Z",
   "last_updated": "2026-12-20T19:38:00Z",
   "pulse": [
@@ -64,7 +64,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.017713,
+  "score": 1.699805,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-20T21:07:19Z",
   "pulse": [
@@ -79,11 +79,44 @@
   ]
  },
  {
+  "id": "75907b9a272b4c8ea754fe0245715352213a9165",
+  "article_ids": [
+   "75907b9a272b4c8ea754fe0245715352213a9165"
+  ],
+  "lead_article_id": "75907b9a272b4c8ea754fe0245715352213a9165",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-names-manchester-united-35082617",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
+  "headline": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
+  "rewritten": false,
+  "description": "Only one team has conceded more goals in the Premier League this season than Manchester United and it's becoming a major issue for Mauricio Pochettino.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.962093,
+  "first_seen": "2026-12-21T04:00:00Z",
+  "last_updated": "2026-12-21T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
   "article_ids": [
    "c40512e59c8274809366772a7cb2d813ae641ac5",
    "e879af390bdf34929211537b8b78cc11263604e1",
    "7f97c3b2c605343aa09495354d34df3cab96954a",
+   "680d9953f7bc2abbaf437467d3e5716451e91669",
    "eb8ef74164669c49a802ac2af6821e690f8c569d",
    "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
    "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66"
@@ -104,9 +137,42 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 1.208805,
+  "score": 0.94043,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:57:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3087846ed781f758419a2feb7779475dc38f11a6",
+  "article_ids": [
+   "3087846ed781f758419a2feb7779475dc38f11a6",
+   "04ef34a348e5c5166034e94691691a84daeceeb5"
+  ],
+  "lead_article_id": "3087846ed781f758419a2feb7779475dc38f11a6",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+  "headline": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+  "rewritten": false,
+  "description": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was…",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.85743,
+  "first_seen": "2026-12-21T00:00:44Z",
+  "last_updated": "2026-12-21T00:14:05Z",
   "pulse": [
    0,
    0,
@@ -136,7 +202,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.99675,
+  "score": 0.839703,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-20T23:17:20Z",
   "pulse": [
@@ -147,7 +213,7 @@
    0,
    0,
    0,
-   1
+   0
   ]
  },
  {
@@ -168,7 +234,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.980514,
+  "score": 0.826026,
   "first_seen": "2026-12-20T22:43:13Z",
   "last_updated": "2026-12-20T22:43:13Z",
   "pulse": [
@@ -177,7 +243,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0,
    0
   ]
@@ -200,14 +266,14 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.964985,
+  "score": 0.812943,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
   "pulse": [
    0,
    0,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -232,7 +298,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.846414,
+  "score": 0.713054,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -264,7 +330,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.807925,
+  "score": 0.630613,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
   "pulse": [
@@ -296,7 +362,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.762776,
+  "score": 0.530689,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
   "pulse": [
@@ -330,41 +396,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.570617,
+  "score": 0.341165,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-20T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e12e363343793491f0d91b735a237301f712c941",
-  "article_ids": [
-   "e12e363343793491f0d91b735a237301f712c941"
-  ],
-  "lead_article_id": "e12e363343793491f0d91b735a237301f712c941",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd's January signings need 'mentality for a relegation battle'",
-  "headline": "Man Utd's January signings need 'mentality for a relegation battle'",
-  "rewritten": false,
-  "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.467519,
-  "first_seen": "2026-12-20T06:37:35Z",
-  "last_updated": "2026-12-20T06:37:35Z",
   "pulse": [
    0,
    0,
@@ -380,7 +414,8 @@
   "id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
   "article_ids": [
    "7ced94c431ab485918f854bd9962b580d5a6f49a",
-   "04df83e0e635b1f79c36d93a4555efb2e5e05e5a"
+   "04df83e0e635b1f79c36d93a4555efb2e5e05e5a",
+   "83a67da7c9ba7c050732b5b595b8a599b427c95d"
   ],
   "lead_article_id": "7ced94c431ab485918f854bd9962b580d5a6f49a",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sir-jim-ratcliffe-35077128",
@@ -395,17 +430,17 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.211525,
+  "score": 0.178198,
   "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-20T22:35:56Z",
+  "last_updated": "2026-12-21T05:00:00Z",
   "pulse": [
    0,
    0,
    0,
    0,
+   0,
+   0,
    1,
-   0,
-   0,
    0
   ]
  },
@@ -429,7 +464,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.20957,
+  "score": 0.125299,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
@@ -444,26 +479,35 @@
   ]
  },
  {
-  "id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
+  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
   "article_ids": [
-   "c7b626b92f7acd1c7b39df537e11fe524e61f968"
+   "8d9716fc575137f6ef9f26aca0d91a9809833004",
+   "596433869a54794faa0638491655dc8391593561",
+   "1917a2caba3159414dac9d9ac2d011523299a6cb",
+   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+   "ac454f6815fcc735b31510407358966c34c5f204",
+   "cfb039d7a1933d07590fb7809ff977183b16fd29",
+   "a225af12db420e0aff3b12c5a98d179bd9575e8f",
+   "e12e363343793491f0d91b735a237301f712c941"
   ],
-  "lead_article_id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
-  "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-  "headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+  "lead_article_id": "8d9716fc575137f6ef9f26aca0d91a9809833004",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-january-transfer-window-35067553",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
+  "headline": "Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
   "rewritten": false,
-  "description": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip…",
+  "description": "Man Utd have to spend in January to try and preserve their Premier League status but the quality of player they attract is going to be a problem.",
   "outlets": [
-   "Manchester United | The Guardian"
+   "BBC Sport",
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.186385,
-  "first_seen": "2026-12-19T20:00:45Z",
-  "last_updated": "2026-12-19T20:00:45Z",
+  "score": 0.12332,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-20T06:37:35Z",
   "pulse": [
    0,
    0,
@@ -500,7 +544,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.155674,
+  "score": 0.116907,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:20:54Z",
   "pulse": [
@@ -515,26 +559,26 @@
   ]
  },
  {
-  "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
   "article_ids": [
-   "680d9953f7bc2abbaf437467d3e5716451e91669"
+   "c7b626b92f7acd1c7b39df537e11fe524e61f968"
   ],
-  "lead_article_id": "680d9953f7bc2abbaf437467d3e5716451e91669",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-convinced-manchester-united-35076742",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
-  "headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "lead_article_id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
+  "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+  "headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
   "rewritten": false,
-  "description": "Mauricio Pochettino has had his first free week as Man Utd head coach ahead of Sunday's Premier League trip to Arsenal.",
+  "description": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip…",
   "outlets": [
-   "MEN - Manchester United FC"
+   "Manchester United | The Guardian"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.093092,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-19T12:00:00Z",
+  "score": 0.111437,
+  "first_seen": "2026-12-19T20:00:45Z",
+  "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
    0,
    0,
@@ -564,7 +608,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.078281,
+  "score": 0.046803,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -596,7 +640,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.073647,
+  "score": 0.044033,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -628,50 +672,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.068613,
+  "score": 0.041023,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-  "article_ids": [
-   "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
-   "8d9716fc575137f6ef9f26aca0d91a9809833004",
-   "596433869a54794faa0638491655dc8391593561",
-   "1917a2caba3159414dac9d9ac2d011523299a6cb",
-   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
-   "ac454f6815fcc735b31510407358966c34c5f204",
-   "cfb039d7a1933d07590fb7809ff977183b16fd29",
-   "a225af12db420e0aff3b12c5a98d179bd9575e8f"
-  ],
-  "lead_article_id": "c2c5743060b7a547ff2c5b7e56a69b80a139628a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-transfer-balde-pochettino-35065064",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
-  "headline": "Second Manchester United transfer target speaks out as Mauricio Pochettino sent clear message",
-  "rewritten": false,
-  "description": "Manchester United need to add to their squad in the January transfer window if they are to boost their chances of surviving in the Premier League",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.06658,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-19T12:00:00Z",
   "pulse": [
    0,
    0,
@@ -701,7 +704,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.060363,
+  "score": 0.03609,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -737,7 +740,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.020872,
+  "score": 0.012479,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -769,7 +772,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010775,
+  "score": 0.006443,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T11:06:46Z",
   "pulse": [
@@ -801,7 +804,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010539,
+  "score": 0.006301,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -835,7 +838,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.009592,
+  "score": 0.005735,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
@@ -867,7 +870,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008334,
+  "score": 0.004983,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -899,7 +902,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004125,
+  "score": 0.002466,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -931,7 +934,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003235,
+  "score": 0.001934,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
   "pulse": [
@@ -965,7 +968,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.002922,
+  "score": 0.001747,
   "first_seen": "2026-12-17T12:00:00Z",
   "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
@@ -997,7 +1000,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002761,
+  "score": 0.00165,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -1029,7 +1032,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001926,
+  "score": 0.001152,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
   "pulse": [
@@ -1061,7 +1064,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001323,
+  "score": 0.000791,
   "first_seen": "2026-12-17T10:54:06Z",
   "last_updated": "2026-12-17T10:54:06Z",
   "pulse": [
@@ -1093,7 +1096,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001269,
+  "score": 0.000759,
   "first_seen": "2026-12-17T10:25:31Z",
   "last_updated": "2026-12-17T10:25:31Z",
   "pulse": [
@@ -1125,7 +1128,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001033,
+  "score": 0.000618,
   "first_seen": "2026-12-17T08:02:53Z",
   "last_updated": "2026-12-17T08:02:53Z",
   "pulse": [
@@ -1157,41 +1160,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000969,
+  "score": 0.000579,
   "first_seen": "2026-12-17T07:18:48Z",
   "last_updated": "2026-12-17T07:18:48Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
-  "article_ids": [
-   "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26"
-  ],
-  "lead_article_id": "04bb8e3beff7ebf77325ce2ddf99b46b5f868a26",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-answer-injury-crisis-35064535",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
-  "headline": "Manchester United's answer to their injury crisis is finally close to joining the club",
-  "rewritten": false,
-  "description": "Man Utd have been ravaged by injuries to key players again, an ongoing issue but one that is set to be addressed.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000793,
-  "first_seen": "2026-12-17T05:00:00Z",
-  "last_updated": "2026-12-17T05:00:00Z",
   "pulse": [
    0,
    0,
