@@ -1,40 +1,36 @@
 [
  {
-  "id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
+  "id": "a3ee32e454ac62a8b11ad7e6579fa64310c9c3f1",
   "article_ids": [
-   "437d922aba95645e3fc6d41c495c9c6790a2540f",
-   "486a896fa192f11ac01953f11eed535ade6de671",
-   "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
-   "9ec616ae7bf1c0f57920331c0f1eb8136f33eb63",
-   "0d6856c9f251228a5cfece17cea187e8167773d9",
-   "a996d6698f7cb0cdf92545659524e78530c4f931",
-   "8c7a0bea9c454ff8a7ca5583fc5a962d0dce869f"
+   "a3ee32e454ac62a8b11ad7e6579fa64310c9c3f1",
+   "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
+   "3ac8df54e8fddbdd7c3f46578b06a66a9d5651bc",
+   "e7be09079a7a72709e7ca62b002f5ff7d9ca8dea"
   ],
-  "lead_article_id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35082143",
+  "lead_article_id": "a3ee32e454ac62a8b11ad7e6579fa64310c9c3f1",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-noussair-mazraoui-transfer-35082918",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
-  "headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
+  "original_headline": "Mauricio Pochettino picks first January sacrifice as Man United offered left-back swap deal",
+  "headline": "Mauricio Pochettino picks first January sacrifice as Man United offered left-back swap deal",
   "rewritten": false,
-  "description": "Man Utd will be bottom of the Premier League on Christmas Day after they were beaten 3-2 by Arsenal at the Emirates.",
+  "description": "Manchester United will need to be smart in what is a crucial January transfer window for the club",
   "outlets": [
    "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [],
-  "score": 2.197245,
-  "first_seen": "2026-12-20T18:24:25Z",
-  "last_updated": "2026-12-20T19:38:00Z",
+  "score": 1.668505,
+  "first_seen": "2026-12-21T05:30:00Z",
+  "last_updated": "2026-12-21T14:14:15Z",
   "pulse": [
    0,
    0,
    0,
    0,
    0,
-   0,
+   1,
    0,
    0
   ]
@@ -43,11 +39,9 @@
   "id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
   "article_ids": [
    "42b7612b6789d2f4b20b309181b4eefc4d89933c",
-   "7ae43dcd3073cdd07ea925de50a62d213da414fe",
-   "fda37a58b8fa39585102b20375be51f2fdbcb8a8",
    "eaf819feb5e023adfbc8d4276afba0178091a9d8",
-   "95de50571a86bb34f7744a0a567aab2c111d4e26",
-   "fa61d050d7880641fd35f5e4a0208005f8909175"
+   "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
+   "65cdc976a6d0cbecfaf9a20a6de4b3a9ffa3a646"
   ],
   "lead_article_id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
   "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
@@ -64,9 +58,213 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.699805,
+  "score": 1.64912,
   "first_seen": "2026-12-18T15:51:22Z",
+  "last_updated": "2026-12-21T12:19:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "202c759116f91d2f824bdaef64111c5b706ead2c",
+  "article_ids": [
+   "202c759116f91d2f824bdaef64111c5b706ead2c"
+  ],
+  "lead_article_id": "202c759116f91d2f824bdaef64111c5b706ead2c",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-news-transfers-pochettino-35083216",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United transfer news LIVE: Watkins latest, Thiago 'contact made', 3 put up for sale",
+  "headline": "Man United transfer news LIVE: Watkins latest, Thiago 'contact made', 3 put up for sale",
+  "rewritten": false,
+  "description": "All the latest Manchester United news",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.976262,
+  "first_seen": "2026-12-21T14:06:39Z",
+  "last_updated": "2026-12-21T14:06:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "94c86ca1eb27d60a0618ae74b774aca641448974",
+  "article_ids": [
+   "94c86ca1eb27d60a0618ae74b774aca641448974"
+  ],
+  "lead_article_id": "94c86ca1eb27d60a0618ae74b774aca641448974",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-might-stumbled-upon-35084474",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United might have stumbled upon a solution to unlock their attack",
+  "headline": "Manchester United might have stumbled upon a solution to unlock their attack",
+  "rewritten": false,
+  "description": "Man Utd produced an excellent attacking performance in the second half at the Emirates and it gives Mauricio Pochettino a blueprint going forward.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.943143,
+  "first_seen": "2026-12-21T12:54:57Z",
+  "last_updated": "2026-12-21T12:54:57Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
+  "article_ids": [
+   "d514d699dd5706e2a8fca12f382711bb6e0eaf51",
+   "437d922aba95645e3fc6d41c495c9c6790a2540f",
+   "486a896fa192f11ac01953f11eed535ade6de671",
+   "9ec616ae7bf1c0f57920331c0f1eb8136f33eb63",
+   "0d6856c9f251228a5cfece17cea187e8167773d9",
+   "a996d6698f7cb0cdf92545659524e78530c4f931",
+   "7ae43dcd3073cdd07ea925de50a62d213da414fe",
+   "8c7a0bea9c454ff8a7ca5583fc5a962d0dce869f",
+   "fda37a58b8fa39585102b20375be51f2fdbcb8a8",
+   "95de50571a86bb34f7744a0a567aab2c111d4e26",
+   "fa61d050d7880641fd35f5e4a0208005f8909175"
+  ],
+  "lead_article_id": "d514d699dd5706e2a8fca12f382711bb6e0eaf51",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-two-results-away-35070666",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United are two results away from the ultimate embarrassment",
+  "headline": "Manchester United are two results away from the ultimate embarrassment",
+  "rewritten": false,
+  "description": "Man Utd are 19th in the Premier League heading into this weekend's games but the situation could get worse at Christmas.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.86465,
+  "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-20T21:07:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4186fcf7ff879e463649b7663c1a1fe50b420655",
+  "article_ids": [
+   "4186fcf7ff879e463649b7663c1a1fe50b420655"
+  ],
+  "lead_article_id": "4186fcf7ff879e463649b7663c1a1fe50b420655",
+  "url": "https://strettynews.com/2026/12/21/spurs-end-united-womens-16-game-unbeaten-run-as-olid-looks-to-january-for-forwards",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Spurs end United Women’s 16-game unbeaten run as Olid looks to January for forwards",
+  "headline": "Spurs end United Women’s 16-game unbeaten run as Olid looks to January for forwards",
+  "rewritten": false,
+  "description": "Tottenham won 1-0 at Leigh Sports Village to beat Manchester United Women for the first time and end a club-record run.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.833725,
+  "first_seen": "2026-12-21T08:38:46Z",
+  "last_updated": "2026-12-21T08:38:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "68a9a43741b8945fbdf1eab85cca00b644bba488",
+  "article_ids": [
+   "68a9a43741b8945fbdf1eab85cca00b644bba488"
+  ],
+  "lead_article_id": "68a9a43741b8945fbdf1eab85cca00b644bba488",
+  "url": "https://strettynews.com/2026/12/21/havertz-strikes-as-arsenal-edge-united-3-2-despite-bruno-fernandes-double",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Havertz strikes as Arsenal edge United 3-2 despite Bruno Fernandes double",
+  "headline": "Havertz strikes as Arsenal edge United 3-2 despite Bruno Fernandes double",
+  "rewritten": false,
+  "description": "Ben White set up two goals as the Premier League leaders held off Pochettino's side at the Emirates, leaving United bottom of the table.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.800726,
+  "first_seen": "2026-12-21T07:14:52Z",
+  "last_updated": "2026-12-21T07:14:52Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f37deb1a46cefcb98b8168f3cca06c3f5123d7d4",
+  "article_ids": [
+   "f37deb1a46cefcb98b8168f3cca06c3f5123d7d4"
+  ],
+  "lead_article_id": "f37deb1a46cefcb98b8168f3cca06c3f5123d7d4",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/alejandro-garnacho-manchester-united-post-35081890",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Alejandro Garnacho sums up what he thinks about Man United in 'sad' social media post",
+  "headline": "Alejandro Garnacho sums up what he thinks about Man United in 'sad' social media post",
+  "rewritten": false,
+  "description": "Alejandro Garnacho's career post-Manchester United has only gone downwards as he has struggled for regular minutes with Chelsea and Aston Villa",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.783618,
+  "first_seen": "2026-12-21T06:30:00Z",
+  "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
    0,
    0,
@@ -96,13 +294,13 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.962093,
+  "score": 0.729033,
   "first_seen": "2026-12-21T04:00:00Z",
   "last_updated": "2026-12-21T04:00:00Z",
   "pulse": [
    0,
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -111,35 +309,27 @@
   ]
  },
  {
-  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "id": "7a045669185faeea980e869f01a459f735a651c4",
   "article_ids": [
-   "c40512e59c8274809366772a7cb2d813ae641ac5",
-   "e879af390bdf34929211537b8b78cc11263604e1",
-   "7f97c3b2c605343aa09495354d34df3cab96954a",
-   "680d9953f7bc2abbaf437467d3e5716451e91669",
-   "eb8ef74164669c49a802ac2af6821e690f8c569d",
-   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
-   "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66"
+   "7a045669185faeea980e869f01a459f735a651c4",
+   "a4afe3f897ce98ae91de84f5a37057b1a6fe7449"
   ],
-  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
-  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "lead_article_id": "7a045669185faeea980e869f01a459f735a651c4",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cmwyyw54wvpgo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd fan: 'Something I never thought I'd say!'",
+  "headline": "Man Utd fan: 'Something I never thought I'd say!'",
   "rewritten": false,
-  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
+  "description": "Manchester United fan Jay Motty faces seeing his side at the bottom of the Premier League at Christmas.",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
+   "BBC Sport"
   ],
-  "outlet_count": 4,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.94043,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-20T15:57:36Z",
+  "score": 0.625928,
+  "first_seen": "2026-12-20T22:43:13Z",
+  "last_updated": "2026-12-21T10:40:03Z",
   "pulse": [
    0,
    0,
@@ -170,7 +360,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.85743,
+  "score": 0.555646,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T00:14:05Z",
   "pulse": [
@@ -202,41 +392,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.839703,
+  "score": 0.515227,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-20T23:17:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7a045669185faeea980e869f01a459f735a651c4",
-  "article_ids": [
-   "7a045669185faeea980e869f01a459f735a651c4"
-  ],
-  "lead_article_id": "7a045669185faeea980e869f01a459f735a651c4",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cmwyyw54wvpgo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd fan: 'Something I never thought I'd say!'",
-  "headline": "Man Utd fan: 'Something I never thought I'd say!'",
-  "rewritten": false,
-  "description": "Manchester United fan Jay Motty faces seeing his side at the bottom of the Premier League at Christmas.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.826026,
-  "first_seen": "2026-12-20T22:43:13Z",
-  "last_updated": "2026-12-20T22:43:13Z",
   "pulse": [
    0,
    0,
@@ -266,9 +424,81 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.812943,
+  "score": 0.467522,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "article_ids": [
+   "c40512e59c8274809366772a7cb2d813ae641ac5",
+   "e879af390bdf34929211537b8b78cc11263604e1",
+   "7f97c3b2c605343aa09495354d34df3cab96954a",
+   "eb8ef74164669c49a802ac2af6821e690f8c569d",
+   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
+   "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66"
+  ],
+  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
+  "rewritten": false,
+  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 0.409182,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-20T15:57:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
+  "article_ids": [
+   "bf714b97ef253f2852171ae9b5f4eb5be02bc0df"
+  ],
+  "lead_article_id": "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+  "headline": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+  "rewritten": false,
+  "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.339686,
+  "first_seen": "2026-12-20T18:24:25Z",
+  "last_updated": "2026-12-20T18:28:51Z",
   "pulse": [
    0,
    0,
@@ -298,7 +528,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.713054,
+  "score": 0.315492,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -330,7 +560,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.630613,
+  "score": 0.274381,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
   "pulse": [
@@ -362,9 +592,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.530689,
+  "score": 0.230904,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "article_ids": [
+   "680d9953f7bc2abbaf437467d3e5716451e91669",
+   "114327ba82a973a76228f1583169226624f45d17"
+  ],
+  "lead_article_id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-convinced-manchester-united-35076742",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
+  "rewritten": false,
+  "description": "Mauricio Pochettino has had his first free week as Man Utd head coach ahead of Sunday's Premier League trip to Arsenal.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.229631,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-21T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -396,7 +659,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.341165,
+  "score": 0.148441,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-20T06:00:00Z",
   "pulse": [
@@ -430,7 +693,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.178198,
+  "score": 0.135031,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-21T05:00:00Z",
   "pulse": [
@@ -440,7 +703,46 @@
    0,
    0,
    0,
-   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+  "article_ids": [
+   "1917a2caba3159414dac9d9ac2d011523299a6cb",
+   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
+   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+   "ac454f6815fcc735b31510407358966c34c5f204",
+   "cfb039d7a1933d07590fb7809ff977183b16fd29",
+   "a225af12db420e0aff3b12c5a98d179bd9575e8f",
+   "e12e363343793491f0d91b735a237301f712c941"
+  ],
+  "lead_article_id": "1917a2caba3159414dac9d9ac2d011523299a6cb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-january-transfer-window-35068792",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United January transfer window state of play - £26m clause, two positions and money to spend",
+  "headline": "Man United January transfer window state of play - £26m clause, two positions and money to spend",
+  "rewritten": false,
+  "description": "Man Utd face a crucial January transfer window as they look to secure their Premier League status for 2027/28.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.056035,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-20T06:37:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
    0
   ]
  },
@@ -464,50 +766,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.125299,
+  "score": 0.054518,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-  "article_ids": [
-   "8d9716fc575137f6ef9f26aca0d91a9809833004",
-   "596433869a54794faa0638491655dc8391593561",
-   "1917a2caba3159414dac9d9ac2d011523299a6cb",
-   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
-   "ac454f6815fcc735b31510407358966c34c5f204",
-   "cfb039d7a1933d07590fb7809ff977183b16fd29",
-   "a225af12db420e0aff3b12c5a98d179bd9575e8f",
-   "e12e363343793491f0d91b735a237301f712c941"
-  ],
-  "lead_article_id": "8d9716fc575137f6ef9f26aca0d91a9809833004",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-uniteds-january-transfer-window-35067553",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
-  "headline": "Manchester United's January transfer window could cripple Mauricio Pochettino's dream",
-  "rewritten": false,
-  "description": "Man Utd have to spend in January to try and preserve their Premier League status but the quality of player they attract is going to be a problem.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.12332,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-20T06:37:35Z",
   "pulse": [
    0,
    0,
@@ -544,7 +805,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.116907,
+  "score": 0.050867,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:20:54Z",
   "pulse": [
@@ -576,7 +837,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.111437,
+  "score": 0.048487,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -608,7 +869,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.046803,
+  "score": 0.020364,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -640,7 +901,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.044033,
+  "score": 0.019159,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -672,7 +933,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.041023,
+  "score": 0.017849,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -704,7 +965,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.03609,
+  "score": 0.015703,
   "first_seen": "2026-12-19T07:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -740,7 +1001,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.012479,
+  "score": 0.00543,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T14:39:14Z",
   "pulse": [
@@ -772,7 +1033,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006443,
+  "score": 0.002803,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T11:06:46Z",
   "pulse": [
@@ -804,43 +1065,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006301,
+  "score": 0.002742,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0356c3f5c99625e91d791b779267bf83f4ee4bea",
-  "article_ids": [
-   "0356c3f5c99625e91d791b779267bf83f4ee4bea",
-   "d514d699dd5706e2a8fca12f382711bb6e0eaf51"
-  ],
-  "lead_article_id": "0356c3f5c99625e91d791b779267bf83f4ee4bea",
-  "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-  "headline": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-  "rewritten": false,
-  "description": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace…",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.005735,
-  "first_seen": "2026-12-17T13:00:38Z",
-  "last_updated": "2026-12-18T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -870,7 +1097,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004983,
+  "score": 0.002168,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -902,7 +1129,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002466,
+  "score": 0.001073,
   "first_seen": "2026-12-18T00:01:51Z",
   "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
@@ -934,43 +1161,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001934,
+  "score": 0.000842,
   "first_seen": "2026-12-17T21:13:36Z",
   "last_updated": "2026-12-17T21:13:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "30fc12b5ca80f05a277fd4f98c8d6890904bc6b5",
-  "article_ids": [
-   "30fc12b5ca80f05a277fd4f98c8d6890904bc6b5",
-   "8a6ddb7fab8c0512f7cd4462a5cb59040317c780"
-  ],
-  "lead_article_id": "30fc12b5ca80f05a277fd4f98c8d6890904bc6b5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/rise-manchester-united-talent-who-35052028",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "The rise of the Manchester United talent who went to the World Cup - 'Fantastic'",
-  "headline": "The rise of the Manchester United talent who went to the World Cup - 'Fantastic'",
-  "rewritten": false,
-  "description": "Man Utd youngster Tyler Fletcher has made good progress over the last 18 months, stepping up to the first team.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.001747,
-  "first_seen": "2026-12-17T12:00:00Z",
-  "last_updated": "2026-12-17T12:03:43Z",
   "pulse": [
    0,
    0,
@@ -1000,7 +1193,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00165,
+  "score": 0.000718,
   "first_seen": "2026-12-17T19:23:42Z",
   "last_updated": "2026-12-17T19:23:42Z",
   "pulse": [
@@ -1032,137 +1225,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001152,
+  "score": 0.000501,
   "first_seen": "2026-12-17T15:14:28Z",
   "last_updated": "2026-12-17T15:14:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "edb75240549d9c4eddb4f90f27897f1648980178",
-  "article_ids": [
-   "edb75240549d9c4eddb4f90f27897f1648980178"
-  ],
-  "lead_article_id": "edb75240549d9c4eddb4f90f27897f1648980178",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-handed-cash-boost-35068086",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United handed cash boost after FIFA reach £195m agreement",
-  "headline": "Manchester United handed cash boost after FIFA reach £195m agreement",
-  "rewritten": false,
-  "description": "Man United have learnt how much they will receive after FIFA agreed a £195million deal over the distribution of the solidarity pot from the 2025 men's Club World Cup.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000791,
-  "first_seen": "2026-12-17T10:54:06Z",
-  "last_updated": "2026-12-17T10:54:06Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "df494f04aacbd18729bcc542b0f4d91bdb5c0286",
-  "article_ids": [
-   "df494f04aacbd18729bcc542b0f4d91bdb5c0286"
-  ],
-  "lead_article_id": "df494f04aacbd18729bcc542b0f4d91bdb5c0286",
-  "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-  "headline": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-  "rewritten": false,
-  "description": "Pacy Frenchman open to initial loan move United blocked in bid to sign Jean-Philippe Mateta Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence.",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000759,
-  "first_seen": "2026-12-17T10:25:31Z",
-  "last_updated": "2026-12-17T10:25:31Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e2ed9a90f86881c2a4fb145a0b4fb7d3c7b96db9",
-  "article_ids": [
-   "e2ed9a90f86881c2a4fb145a0b4fb7d3c7b96db9"
-  ],
-  "lead_article_id": "e2ed9a90f86881c2a4fb145a0b4fb7d3c7b96db9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/scott-mctominay-napoli-brawl-fiorentina-35067144",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Scott McTominay left bleeding from the mouth as ex-Man United star sees red in ugly brawl",
-  "headline": "Scott McTominay left bleeding from the mouth as ex-Man United star sees red in ugly brawl",
-  "rewritten": false,
-  "description": "Scott McTominay has thrived in the Serie A having made the move to Napoli in 2024, although he will quickly look to forget Wednesday's Coppa Italia match with Fiorentina",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000618,
-  "first_seen": "2026-12-17T08:02:53Z",
-  "last_updated": "2026-12-17T08:02:53Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cfeb8c50fd4468c9615f1edf506071aa85d658b3",
-  "article_ids": [
-   "cfeb8c50fd4468c9615f1edf506071aa85d658b3"
-  ],
-  "lead_article_id": "cfeb8c50fd4468c9615f1edf506071aa85d658b3",
-  "url": "https://strettynews.com/2026/12/17/united-women-win-newcastle-shootout-to-top-players-cup-league-phase",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "United Women win Newcastle shootout to top Players Cup league phase",
-  "headline": "United Women win Newcastle shootout to top Players Cup league phase",
-  "rewritten": false,
-  "description": "Manchester United Women beat Newcastle 5-3 on penalties after a goalless draw at St James' Park to finish top of the Players Cup league phase.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000579,
-  "first_seen": "2026-12-17T07:18:48Z",
-  "last_updated": "2026-12-17T07:18:48Z",
   "pulse": [
    0,
    0,
