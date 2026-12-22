@@ -24,7 +24,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.147715,
+  "score": 1.841643,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-21T19:15:27Z",
   "pulse": [
@@ -59,7 +59,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.464896,
+  "score": 1.144493,
   "first_seen": "2026-12-21T05:30:00Z",
   "last_updated": "2026-12-21T14:14:15Z",
   "pulse": [
@@ -93,7 +93,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.33046,
+  "score": 0.930702,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-21T12:19:27Z",
   "pulse": [
@@ -125,7 +125,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.915941,
+  "score": 0.78541,
   "first_seen": "2026-12-21T19:29:07Z",
   "last_updated": "2026-12-21T19:29:07Z",
   "pulse": [
@@ -157,7 +157,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.907872,
+  "score": 0.77849,
   "first_seen": "2026-12-21T19:10:44Z",
   "last_updated": "2026-12-21T19:10:44Z",
   "pulse": [
@@ -189,7 +189,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.90074,
+  "score": 0.772375,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
   "pulse": [
@@ -221,7 +221,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.784253,
+  "score": 0.608254,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
   "pulse": [
@@ -253,73 +253,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.757648,
+  "score": 0.548427,
   "first_seen": "2026-12-21T12:54:57Z",
   "last_updated": "2026-12-21T12:54:57Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4186fcf7ff879e463649b7663c1a1fe50b420655",
-  "article_ids": [
-   "4186fcf7ff879e463649b7663c1a1fe50b420655"
-  ],
-  "lead_article_id": "4186fcf7ff879e463649b7663c1a1fe50b420655",
-  "url": "https://strettynews.com/2026/12/21/spurs-end-united-womens-16-game-unbeaten-run-as-olid-looks-to-january-for-forwards",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Spurs end United Women’s 16-game unbeaten run as Olid looks to January for forwards",
-  "headline": "Spurs end United Women’s 16-game unbeaten run as Olid looks to January for forwards",
-  "rewritten": false,
-  "description": "Tottenham won 1-0 at Leigh Sports Village to beat Manchester United Women for the first time and end a club-record run.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.600853,
-  "first_seen": "2026-12-21T08:38:46Z",
-  "last_updated": "2026-12-21T08:38:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "68a9a43741b8945fbdf1eab85cca00b644bba488",
-  "article_ids": [
-   "68a9a43741b8945fbdf1eab85cca00b644bba488"
-  ],
-  "lead_article_id": "68a9a43741b8945fbdf1eab85cca00b644bba488",
-  "url": "https://strettynews.com/2026/12/21/havertz-strikes-as-arsenal-edge-united-3-2-despite-bruno-fernandes-double",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Havertz strikes as Arsenal edge United 3-2 despite Bruno Fernandes double",
-  "headline": "Havertz strikes as Arsenal edge United 3-2 despite Bruno Fernandes double",
-  "rewritten": false,
-  "description": "Ben White set up two goals as the Premier League leaders held off Pochettino's side at the Emirates, leaving United bottom of the table.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.532293,
-  "first_seen": "2026-12-21T07:14:52Z",
-  "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
    0,
    0,
@@ -351,9 +287,73 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.521938,
+  "score": 0.447556,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T16:31:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4186fcf7ff879e463649b7663c1a1fe50b420655",
+  "article_ids": [
+   "4186fcf7ff879e463649b7663c1a1fe50b420655"
+  ],
+  "lead_article_id": "4186fcf7ff879e463649b7663c1a1fe50b420655",
+  "url": "https://strettynews.com/2026/12/21/spurs-end-united-womens-16-game-unbeaten-run-as-olid-looks-to-january-for-forwards",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Spurs end United Women’s 16-game unbeaten run as Olid looks to January for forwards",
+  "headline": "Spurs end United Women’s 16-game unbeaten run as Olid looks to January for forwards",
+  "rewritten": false,
+  "description": "Tottenham won 1-0 at Leigh Sports Village to beat Manchester United Women for the first time and end a club-record run.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.378839,
+  "first_seen": "2026-12-21T08:38:46Z",
+  "last_updated": "2026-12-21T08:38:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "68a9a43741b8945fbdf1eab85cca00b644bba488",
+  "article_ids": [
+   "68a9a43741b8945fbdf1eab85cca00b644bba488"
+  ],
+  "lead_article_id": "68a9a43741b8945fbdf1eab85cca00b644bba488",
+  "url": "https://strettynews.com/2026/12/21/havertz-strikes-as-arsenal-edge-united-3-2-despite-bruno-fernandes-double",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Havertz strikes as Arsenal edge United 3-2 despite Bruno Fernandes double",
+  "headline": "Havertz strikes as Arsenal edge United 3-2 despite Bruno Fernandes double",
+  "rewritten": false,
+  "description": "Ben White set up two goals as the Premier League leaders held off Pochettino's side at the Emirates, leaving United bottom of the table.",
+  "outlets": [
+   "Stretty News"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.335612,
+  "first_seen": "2026-12-21T07:14:52Z",
+  "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
    0,
    0,
@@ -383,7 +383,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.498899,
+  "score": 0.314557,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
@@ -429,7 +429,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.28889,
+  "score": 0.182146,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-20T21:07:19Z",
   "pulse": [
@@ -461,7 +461,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.267096,
+  "score": 0.168405,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-20T23:17:20Z",
   "pulse": [
@@ -493,7 +493,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.254256,
+  "score": 0.160309,
   "first_seen": "2026-12-20T22:43:13Z",
   "last_updated": "2026-12-20T22:43:13Z",
   "pulse": [
@@ -525,7 +525,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.242366,
+  "score": 0.152812,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
   "pulse": [
@@ -565,7 +565,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.212122,
+  "score": 0.133744,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:57:36Z",
   "pulse": [
@@ -597,7 +597,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.176095,
+  "score": 0.111028,
   "first_seen": "2026-12-20T18:24:25Z",
   "last_updated": "2026-12-20T18:28:51Z",
   "pulse": [
@@ -629,7 +629,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.163553,
+  "score": 0.10312,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -661,7 +661,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.14224,
+  "score": 0.089683,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
   "pulse": [
@@ -694,7 +694,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.142035,
+  "score": 0.089553,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T06:00:00Z",
   "pulse": [
@@ -733,7 +733,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.137387,
+  "score": 0.086623,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-21T05:30:00Z",
   "pulse": [
@@ -765,7 +765,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.119702,
+  "score": 0.075472,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
   "pulse": [
@@ -799,7 +799,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.078834,
+  "score": 0.049705,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-21T05:00:00Z",
   "pulse": [
@@ -833,7 +833,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.076953,
+  "score": 0.048519,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-20T06:00:00Z",
   "pulse": [
@@ -872,7 +872,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02637,
+  "score": 0.016626,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:20:54Z",
   "pulse": [
@@ -904,7 +904,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025136,
+  "score": 0.015848,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -936,7 +936,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020625,
+  "score": 0.013004,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
@@ -968,7 +968,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010557,
+  "score": 0.006656,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -1000,7 +1000,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009932,
+  "score": 0.006262,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -1032,7 +1032,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009253,
+  "score": 0.005834,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -1065,7 +1065,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005077,
+  "score": 0.003201,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
@@ -1097,7 +1097,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001453,
+  "score": 0.000916,
   "first_seen": "2026-12-18T10:15:00Z",
   "last_updated": "2026-12-18T11:06:46Z",
   "pulse": [
@@ -1129,7 +1129,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001421,
+  "score": 0.000896,
   "first_seen": "2026-12-18T10:51:23Z",
   "last_updated": "2026-12-18T10:51:23Z",
   "pulse": [
@@ -1162,7 +1162,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001146,
+  "score": 0.000723,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-18T08:26:43Z",
   "pulse": [
@@ -1194,7 +1194,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001124,
+  "score": 0.000709,
   "first_seen": "2026-12-16T07:28:27Z",
   "last_updated": "2026-12-18T08:08:51Z",
   "pulse": [
@@ -1226,41 +1226,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001047,
+  "score": 0.00066,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-18T07:19:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "28802d81420438c9218101958de06454abed4ae7",
-  "article_ids": [
-   "28802d81420438c9218101958de06454abed4ae7"
-  ],
-  "lead_article_id": "28802d81420438c9218101958de06454abed4ae7",
-  "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League: 10 things to look out for this weekend",
-  "headline": "Premier League: 10 things to look out for this weekend",
-  "rewritten": false,
-  "description": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of Newcastle’s away fans on the proposal to leave St James’…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000556,
-  "first_seen": "2026-12-18T00:01:51Z",
-  "last_updated": "2026-12-18T00:01:51Z",
   "pulse": [
    0,
    0,
