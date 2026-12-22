@@ -1,32 +1,93 @@
 [
  {
-  "id": "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
+  "id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
   "article_ids": [
-   "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
-   "a4afe3f897ce98ae91de84f5a37057b1a6fe7449",
-   "73615dd49299d6fbc646fd76296a0a4696424110",
-   "975d2e7f36e91c2c049059810854ba852b997a4c",
-   "9ef6dca0990796de695bb51b359306aba84bdc2a",
-   "100c892c175b9b505e05aeaee3e72097f2c2e01f"
+   "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
+   "565d507bf3736da81884b2877fef105389c460a8"
   ],
-  "lead_article_id": "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
-  "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+  "lead_article_id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
+  "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
   "source_name": "Manchester United | The Guardian",
   "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League: 10 talking points from the weekend’s action",
-  "headline": "Premier League: 10 talking points from the weekend’s action",
+  "original_headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+  "headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
   "rewritten": false,
-  "description": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt Latest table | Top scorers | Follow us over on TikTok Manchester United will be bottom of the table on…",
+  "description": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro…",
   "outlets": [
    "BBC Sport",
-   "MEN - Manchester United FC",
    "Manchester United | The Guardian"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [],
-  "score": 1.841643,
-  "first_seen": "2026-12-18T15:51:22Z",
-  "last_updated": "2026-12-21T19:15:27Z",
+  "score": 1.59236,
+  "first_seen": "2026-12-21T19:10:44Z",
+  "last_updated": "2026-12-22T10:12:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
+  "article_ids": [
+   "1b70ed66062c859fb1a02151e2cebaf0c6008631",
+   "5190aa5d867d20f34719a592fd0fd45a82312ec4"
+  ],
+  "lead_article_id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd players need to acknowledge relegation battle - Rooney",
+  "headline": "Man Utd players need to acknowledge relegation battle - Rooney",
+  "rewritten": false,
+  "description": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under…",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.308272,
+  "first_seen": "2026-12-20T23:17:20Z",
+  "last_updated": "2026-12-22T09:49:51Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9a20f7deb972ee61239f25f3d0ed62d07411b255",
+  "article_ids": [
+   "9a20f7deb972ee61239f25f3d0ed62d07411b255"
+  ],
+  "lead_article_id": "9a20f7deb972ee61239f25f3d0ed62d07411b255",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/ryan-giggs-surprised-manchester-united-35088610",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
+  "headline": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
+  "rewritten": false,
+  "description": "Man Utd youngster Shea Lacey has made a positive impact when he has made appearances from the bench this season.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.935658,
+  "first_seen": "2026-12-22T09:05:35Z",
+  "last_updated": "2026-12-22T09:05:35Z",
   "pulse": [
    0,
    0,
@@ -39,29 +100,136 @@
   ]
  },
  {
-  "id": "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
+  "id": "232407ac9501c354ab2879b64c45ba3625e2e4dd",
   "article_ids": [
-   "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
-   "3ac8df54e8fddbdd7c3f46578b06a66a9d5651bc",
-   "e7be09079a7a72709e7ca62b002f5ff7d9ca8dea"
+   "232407ac9501c354ab2879b64c45ba3625e2e4dd"
   ],
-  "lead_article_id": "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
-  "url": "https://www.bbc.co.uk/sport/football/videos/c6233l2m04xzo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Should Manchester United sell rather than buy in January?",
-  "headline": "Should Manchester United sell rather than buy in January?",
+  "lead_article_id": "232407ac9501c354ab2879b64c45ba3625e2e4dd",
+  "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/wayne-rooney-heads-favourite-manchester-35088688",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney heads to favourite Manchester restaurant with Coleen and kids after jungle victory",
+  "headline": "Wayne Rooney heads to favourite Manchester restaurant with Coleen and kids after jungle victory",
   "rewritten": false,
-  "description": "Should Manchester United prioritise selling rather than buying in the upcoming January transfer window?",
+  "description": "Jungle king and queen Wayne and Coleen Rooney enjoyed a festive day out in Manchester with their kids Kai, Klay, Kit and Cass",
   "outlets": [
-   "BBC Sport",
    "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.144493,
-  "first_seen": "2026-12-21T05:30:00Z",
-  "last_updated": "2026-12-21T14:14:15Z",
+  "score": 0.933102,
+  "first_seen": "2026-12-22T08:59:54Z",
+  "last_updated": "2026-12-22T08:59:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
+  "article_ids": [
+   "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
+   "34a2faaed2756b61843992d56c70fbd998da272f",
+   "7e7edbbbe9c9019974d795cfceed0603aa3fd5f6"
+  ],
+  "lead_article_id": "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-transfer-news-pochettino-35084726",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "How Man United could line up after January as green light given for transfers worth £229m",
+  "headline": "How Man United could line up after January as green light given for transfers worth £229m",
+  "rewritten": false,
+  "description": "Manchester United are expected to have a hectic January transfer window as Mauricio Pochettino desperately tries to reverse years and years of decline",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.855699,
+  "first_seen": "2026-12-22T06:00:00Z",
+  "last_updated": "2026-12-22T08:53:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
+  "article_ids": [
+   "437d922aba95645e3fc6d41c495c9c6790a2540f",
+   "486a896fa192f11ac01953f11eed535ade6de671",
+   "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
+   "9ec616ae7bf1c0f57920331c0f1eb8136f33eb63",
+   "0d6856c9f251228a5cfece17cea187e8167773d9",
+   "a996d6698f7cb0cdf92545659524e78530c4f931",
+   "8c7a0bea9c454ff8a7ca5583fc5a962d0dce869f",
+   "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
+   "a4afe3f897ce98ae91de84f5a37057b1a6fe7449",
+   "975d2e7f36e91c2c049059810854ba852b997a4c",
+   "9ef6dca0990796de695bb51b359306aba84bdc2a"
+  ],
+  "lead_article_id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35082143",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
+  "headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
+  "rewritten": false,
+  "description": "Man Utd will be bottom of the Premier League on Christmas Day after they were beaten 3-2 by Arsenal at the Emirates.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.610774,
+  "first_seen": "2026-12-17T13:00:38Z",
+  "last_updated": "2026-12-21T16:15:39Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d280ade4aa56ec1fc2def8ce8008f65c6256f59c",
+  "article_ids": [
+   "d280ade4aa56ec1fc2def8ce8008f65c6256f59c"
+  ],
+  "lead_article_id": "d280ade4aa56ec1fc2def8ce8008f65c6256f59c",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-thiago-35087768",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United have perfect welcome gift for Igor Thiago as 'contact made' over stunning transfer",
+  "headline": "Man United have perfect welcome gift for Igor Thiago as 'contact made' over stunning transfer",
+  "rewritten": false,
+  "description": "Manchester United are said to have sounded out the Brentford striker",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.503892,
+  "first_seen": "2026-12-21T19:29:07Z",
+  "last_updated": "2026-12-21T19:29:07Z",
   "pulse": [
    0,
    0,
@@ -93,73 +261,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.930702,
+  "score": 0.483982,
   "first_seen": "2026-12-18T15:51:22Z",
   "last_updated": "2026-12-21T12:19:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d280ade4aa56ec1fc2def8ce8008f65c6256f59c",
-  "article_ids": [
-   "d280ade4aa56ec1fc2def8ce8008f65c6256f59c"
-  ],
-  "lead_article_id": "d280ade4aa56ec1fc2def8ce8008f65c6256f59c",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-thiago-35087768",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United have perfect welcome gift for Igor Thiago as 'contact made' over stunning transfer",
-  "headline": "Man United have perfect welcome gift for Igor Thiago as 'contact made' over stunning transfer",
-  "rewritten": false,
-  "description": "Manchester United are said to have sounded out the Brentford striker",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.78541,
-  "first_seen": "2026-12-21T19:29:07Z",
-  "last_updated": "2026-12-21T19:29:07Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
-  "article_ids": [
-   "d1c1809c2bd21c3650d3e78228d20a36f0c2b012"
-  ],
-  "lead_article_id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
-  "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-  "headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-  "rewritten": false,
-  "description": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.77849,
-  "first_seen": "2026-12-21T19:10:44Z",
-  "last_updated": "2026-12-21T19:10:44Z",
   "pulse": [
    0,
    0,
@@ -189,9 +293,78 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.772375,
+  "score": 0.479219,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "73615dd49299d6fbc646fd76296a0a4696424110",
+  "article_ids": [
+   "73615dd49299d6fbc646fd76296a0a4696424110",
+   "100c892c175b9b505e05aeaee3e72097f2c2e01f"
+  ],
+  "lead_article_id": "73615dd49299d6fbc646fd76296a0a4696424110",
+  "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-bottom-place-misery-echoes-relegation-season-1936-37",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United’s bottom place misery echoes relegation season of 1936-37",
+  "headline": "Manchester United’s bottom place misery echoes relegation season of 1936-37",
+  "rewritten": false,
+  "description": "United are currently on 11 points, just as they were at this stage of the 1936-37 season, which ended in relegation.",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.441184,
+  "first_seen": "2026-12-18T15:51:22Z",
+  "last_updated": "2026-12-21T19:15:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
+  "article_ids": [
+   "ac454f6815fcc735b31510407358966c34c5f204",
+   "a225af12db420e0aff3b12c5a98d179bd9575e8f",
+   "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
+   "e7be09079a7a72709e7ca62b002f5ff7d9ca8dea"
+  ],
+  "lead_article_id": "ac454f6815fcc735b31510407358966c34c5f204",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-budget-new-staff-member-35075701",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
+  "headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
+  "rewritten": false,
+  "description": "Man Utd have three games left before the January transfer window and could find themselves bottom of the league on Christmas Day.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.357312,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-21T14:14:15Z",
   "pulse": [
    0,
    0,
@@ -221,41 +394,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.608254,
+  "score": 0.316304,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "94c86ca1eb27d60a0618ae74b774aca641448974",
-  "article_ids": [
-   "94c86ca1eb27d60a0618ae74b774aca641448974"
-  ],
-  "lead_article_id": "94c86ca1eb27d60a0618ae74b774aca641448974",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-might-stumbled-upon-35084474",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United might have stumbled upon a solution to unlock their attack",
-  "headline": "Manchester United might have stumbled upon a solution to unlock their attack",
-  "rewritten": false,
-  "description": "Man Utd produced an excellent attacking performance in the second half at the Emirates and it gives Mauricio Pochettino a blueprint going forward.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.548427,
-  "first_seen": "2026-12-21T12:54:57Z",
-  "last_updated": "2026-12-21T12:54:57Z",
   "pulse": [
    0,
    0,
@@ -287,9 +428,75 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.447556,
+  "score": 0.24191,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T16:31:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "94c86ca1eb27d60a0618ae74b774aca641448974",
+  "article_ids": [
+   "114327ba82a973a76228f1583169226624f45d17",
+   "94c86ca1eb27d60a0618ae74b774aca641448974"
+  ],
+  "lead_article_id": "114327ba82a973a76228f1583169226624f45d17",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-rejects-idea-manchester-35082758",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino rejects idea of Manchester United formation change after Arsenal game",
+  "headline": "Mauricio Pochettino rejects idea of Manchester United formation change after Arsenal game",
+  "rewritten": false,
+  "description": "Man Utd delivered a rousing second-half performance against Arsenal after appearing to change formation at the break.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.233557,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-21T12:54:57Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a6c2d0ef16e5703cb60d843878f94b97e4d980f3",
+  "article_ids": [
+   "a6c2d0ef16e5703cb60d843878f94b97e4d980f3",
+   "184fa17f1fc052c150c4b213140aaae711fc0339"
+  ],
+  "lead_article_id": "a6c2d0ef16e5703cb60d843878f94b97e4d980f3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-arsenal-transfer-news-35077705",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "I joined Man United from Arsenal after they lied - but I do have one regret about transfer",
+  "headline": "I joined Man United from Arsenal after they lied - but I do have one regret about transfer",
+  "rewritten": false,
+  "description": "Manchester United travel to north London to play Arsenal on Sunday, with one man who played for both clubs expected to have a close eye on the Premier League clash",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.213925,
+  "first_seen": "2026-12-18T10:58:14Z",
+  "last_updated": "2026-12-22T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -319,7 +526,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.378839,
+  "score": 0.197003,
   "first_seen": "2026-12-21T08:38:46Z",
   "last_updated": "2026-12-21T08:38:46Z",
   "pulse": [
@@ -351,7 +558,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.335612,
+  "score": 0.174524,
   "first_seen": "2026-12-21T07:14:52Z",
   "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
@@ -383,7 +590,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.314557,
+  "score": 0.163575,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
@@ -398,30 +605,23 @@
   ]
  },
  {
-  "id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
+  "id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
   "article_ids": [
-   "d514d699dd5706e2a8fca12f382711bb6e0eaf51",
    "42b7612b6789d2f4b20b309181b4eefc4d89933c",
-   "437d922aba95645e3fc6d41c495c9c6790a2540f",
-   "486a896fa192f11ac01953f11eed535ade6de671",
-   "9ec616ae7bf1c0f57920331c0f1eb8136f33eb63",
-   "0d6856c9f251228a5cfece17cea187e8167773d9",
-   "a996d6698f7cb0cdf92545659524e78530c4f931",
    "7ae43dcd3073cdd07ea925de50a62d213da414fe",
-   "8c7a0bea9c454ff8a7ca5583fc5a962d0dce869f",
    "fda37a58b8fa39585102b20375be51f2fdbcb8a8",
    "eaf819feb5e023adfbc8d4276afba0178091a9d8",
    "95de50571a86bb34f7744a0a567aab2c111d4e26",
    "fa61d050d7880641fd35f5e4a0208005f8909175"
   ],
-  "lead_article_id": "d514d699dd5706e2a8fca12f382711bb6e0eaf51",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-two-results-away-35070666",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United are two results away from the ultimate embarrassment",
-  "headline": "Manchester United are two results away from the ultimate embarrassment",
+  "lead_article_id": "42b7612b6789d2f4b20b309181b4eefc4d89933c",
+  "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+  "headline": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
   "rewritten": false,
-  "description": "Man Utd are 19th in the Premier League heading into this weekend's games but the situation could get worse at Christmas.",
+  "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble…",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC",
@@ -429,7 +629,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.182146,
+  "score": 0.156418,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-20T21:07:19Z",
   "pulse": [
@@ -444,26 +644,31 @@
   ]
  },
  {
-  "id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
+  "id": "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
   "article_ids": [
-   "1b70ed66062c859fb1a02151e2cebaf0c6008631"
+   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+   "cfb039d7a1933d07590fb7809ff977183b16fd29",
+   "e12e363343793491f0d91b735a237301f712c941",
+   "a3ee32e454ac62a8b11ad7e6579fa64310c9c3f1",
+   "3ac8df54e8fddbdd7c3f46578b06a66a9d5651bc"
   ],
-  "lead_article_id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
+  "lead_article_id": "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no",
   "source_name": "BBC Sport",
   "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd players need to acknowledge relegation battle - Rooney",
-  "headline": "Man Utd players need to acknowledge relegation battle - Rooney",
+  "original_headline": "Do Manchester United need to spend big to stay up?",
+  "headline": "Do Manchester United need to spend big to stay up?",
   "rewritten": false,
-  "description": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under…",
+  "description": "Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation.",
   "outlets": [
-   "BBC Sport"
+   "BBC Sport",
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.168405,
-  "first_seen": "2026-12-20T23:17:20Z",
-  "last_updated": "2026-12-20T23:17:20Z",
+  "score": 0.087043,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-21T11:55:05Z",
   "pulse": [
    0,
    0,
@@ -493,9 +698,48 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.160309,
+  "score": 0.083364,
   "first_seen": "2026-12-20T22:43:13Z",
   "last_updated": "2026-12-20T22:43:13Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
+  "article_ids": [
+   "e879af390bdf34929211537b8b78cc11263604e1",
+   "7f97c3b2c605343aa09495354d34df3cab96954a",
+   "680d9953f7bc2abbaf437467d3e5716451e91669",
+   "eb8ef74164669c49a802ac2af6821e690f8c569d",
+   "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66"
+  ],
+  "lead_article_id": "e879af390bdf34929211537b8b78cc11263604e1",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd boss Pochettino happy with Rashford talks",
+  "headline": "Man Utd boss Pochettino happy with Rashford talks",
+  "rewritten": false,
+  "description": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 0.080407,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-20T15:57:36Z",
   "pulse": [
    0,
    0,
@@ -525,81 +769,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.152812,
+  "score": 0.079465,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c40512e59c8274809366772a7cb2d813ae641ac5",
-  "article_ids": [
-   "c40512e59c8274809366772a7cb2d813ae641ac5",
-   "e879af390bdf34929211537b8b78cc11263604e1",
-   "7f97c3b2c605343aa09495354d34df3cab96954a",
-   "eb8ef74164669c49a802ac2af6821e690f8c569d",
-   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
-   "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66"
-  ],
-  "lead_article_id": "c40512e59c8274809366772a7cb2d813ae641ac5",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-chat-marcus-35072679",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
-  "headline": "Mauricio Pochettino reveals chat with Marcus Rashford after Man United forward's night out",
-  "rewritten": false,
-  "description": "Man Utd boss Mauricio Pochettino spoke to Marcus Rashford this week after the forward went out in London on Sunday night.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 4,
-  "topics": [],
-  "score": 0.133744,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-20T15:57:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
-  "article_ids": [
-   "bf714b97ef253f2852171ae9b5f4eb5be02bc0df"
-  ],
-  "lead_article_id": "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-  "headline": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-  "rewritten": false,
-  "description": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.111028,
-  "first_seen": "2026-12-20T18:24:25Z",
-  "last_updated": "2026-12-20T18:28:51Z",
   "pulse": [
    0,
    0,
@@ -629,7 +801,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.10312,
+  "score": 0.053624,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -661,81 +833,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.089683,
+  "score": 0.046637,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "680d9953f7bc2abbaf437467d3e5716451e91669",
-  "article_ids": [
-   "680d9953f7bc2abbaf437467d3e5716451e91669",
-   "114327ba82a973a76228f1583169226624f45d17"
-  ],
-  "lead_article_id": "680d9953f7bc2abbaf437467d3e5716451e91669",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-convinced-manchester-united-35076742",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
-  "headline": "Why Mauricio Pochettino is 'convinced' about Manchester United after what he saw this week",
-  "rewritten": false,
-  "description": "Mauricio Pochettino has had his first free week as Man Utd head coach ahead of Sunday's Premier League trip to Arsenal.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.089553,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-21T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-  "article_ids": [
-   "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-   "13ba9555d90f2d6e16c3e07bfca640e852ea22af",
-   "ac454f6815fcc735b31510407358966c34c5f204",
-   "cfb039d7a1933d07590fb7809ff977183b16fd29",
-   "a225af12db420e0aff3b12c5a98d179bd9575e8f",
-   "e12e363343793491f0d91b735a237301f712c941",
-   "a3ee32e454ac62a8b11ad7e6579fa64310c9c3f1"
-  ],
-  "lead_article_id": "d6c37cc401688370b6fbe242b1e9814a79ea9962",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-makes-man-united-35072684",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
-  "headline": "Mauricio Pochettino makes Man United January transfer window statement but disagrees with £100m question",
-  "rewritten": false,
-  "description": "Man Utd want to strengthen their squad in January and Mauricio Pochettino insists they can still target elite-level players.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.086623,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-21T05:30:00Z",
   "pulse": [
    0,
    0,
@@ -765,7 +865,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.075472,
+  "score": 0.039247,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
   "pulse": [
@@ -799,7 +899,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.049705,
+  "score": 0.025847,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-21T05:00:00Z",
   "pulse": [
@@ -814,65 +914,30 @@
   ]
  },
  {
-  "id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
+  "id": "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
   "article_ids": [
-   "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-   "a6c2d0ef16e5703cb60d843878f94b97e4d980f3"
-  ],
-  "lead_article_id": "6e29227cf12f0c0752d58e9dc8725a95f5b20bae",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cj3vggg6rwd0o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "headline": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
-  "rewritten": false,
-  "description": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.048519,
-  "first_seen": "2026-12-18T10:58:14Z",
-  "last_updated": "2026-12-20T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "article_ids": [
-   "d2faa5d690063ef763102df7543638163aff4a81",
-   "30f87272b7626af31e473b5303f580f942ab47ea",
    "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
    "5cf90cd044280e7cc8f7dc4ad9c430bd2bc36a01",
    "41dc40bd229b98f552b46b849472d97a81077602",
    "14c2a8c9765ef0f50c15d744ab26764900f21d0d",
    "699ee59f45544f07cf24b233e9ae2f611936f5e5",
+   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
    "ad7c3c38a74ca287795a934a9dde43765aea0669"
   ],
-  "lead_article_id": "d2faa5d690063ef763102df7543638163aff4a81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-injury-news-arsenal-35068008",
+  "lead_article_id": "4d48c583c50726a2f8f78d4d690cbeb0982f7ddb",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/sesko-cunha-yoro-martinez-man-35070248",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
-  "headline": "Five players set to miss Arsenal vs Man United as key man ruled out",
+  "original_headline": "Sesko, Cunha, Yoro, Martinez - Man United injury news and return dates before Arsenal",
+  "headline": "Sesko, Cunha, Yoro, Martinez - Man United injury news and return dates before Arsenal",
   "rewritten": false,
-  "description": "All the latest Manchester United injury news ahead of the trip to Arsenal",
+  "description": "Manchester United travel to the Emirates to face Arsenal this weekend and they will do so without some key players.",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016626,
+  "score": 0.009871,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:20:54Z",
   "pulse": [
@@ -904,7 +969,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015848,
+  "score": 0.008241,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -936,7 +1001,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013004,
+  "score": 0.006763,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
@@ -968,7 +1033,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006656,
+  "score": 0.003461,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -1000,7 +1065,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006262,
+  "score": 0.003256,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -1032,7 +1097,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005834,
+  "score": 0.003034,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
   "pulse": [
@@ -1065,170 +1130,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003201,
+  "score": 0.001665,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-19T07:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6b80becd1c153a92767e142b9abb33180f852561",
-  "article_ids": [
-   "6b80becd1c153a92767e142b9abb33180f852561"
-  ],
-  "lead_article_id": "6b80becd1c153a92767e142b9abb33180f852561",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-issue-team-news-35072687",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
-  "headline": "Manchester United issue team news update as Mauricio Pochettino drops Shea Lacey hint",
-  "rewritten": false,
-  "description": "Man Utd boss Mauricio Pochettino has praised the impact that young winger Shea Lacey is having on the team.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000916,
-  "first_seen": "2026-12-18T10:15:00Z",
-  "last_updated": "2026-12-18T11:06:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "de3836116ba12000f32ea815919d3cbb28e656dc",
-  "article_ids": [
-   "de3836116ba12000f32ea815919d3cbb28e656dc"
-  ],
-  "lead_article_id": "de3836116ba12000f32ea815919d3cbb28e656dc",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-jason-wilcox-ausilio-35073548",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
-  "headline": "7 deals from Man United's top target to replace Jason Wilcox and the £97.5m robbery says a lot",
-  "rewritten": false,
-  "description": "Manchester United appear to have found a viable replacement for Jason Wilcox and the seasoned sporting director has a telling track record",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000896,
-  "first_seen": "2026-12-18T10:51:23Z",
-  "last_updated": "2026-12-18T10:51:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-  "article_ids": [
-   "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-   "79a651d961e007066d240d26e8e28b2776220f6d"
-  ],
-  "lead_article_id": "202836a4a7fd35678cf8cfb0a4a20fcefd6e58ae",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'Bring on relegation' - why some Man Utd fans want the drop",
-  "headline": "'Bring on relegation' - why some Man Utd fans want the drop",
-  "rewritten": false,
-  "description": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000723,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-18T08:26:43Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7c0f36909d1f8898a1ef6274a86e1d1a454971f9",
-  "article_ids": [
-   "7c0f36909d1f8898a1ef6274a86e1d1a454971f9"
-  ],
-  "lead_article_id": "7c0f36909d1f8898a1ef6274a86e1d1a454971f9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-amorim-real-madrid-35072779",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United on red alert as striker wanted by Ruben Amorim drops bombshell statement",
-  "headline": "Man United on red alert as striker wanted by Ruben Amorim drops bombshell statement",
-  "rewritten": false,
-  "description": "Manchester United have been put on notice as a forward once wanted by ex-manager Ruben Amorim has declared he wishes to leave his current side",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000709,
-  "first_seen": "2026-12-16T07:28:27Z",
-  "last_updated": "2026-12-18T08:08:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1f9d379df61ec036b81c69be4229eaa929082417",
-  "article_ids": [
-   "1f9d379df61ec036b81c69be4229eaa929082417"
-  ],
-  "lead_article_id": "1f9d379df61ec036b81c69be4229eaa929082417",
-  "url": "https://strettynews.com/2026/12/18/cunha-admits-self-doubt-has-hit-united-before-arsenal-trip-that-could-leave-them-bottom",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Cunha admits self-doubt has hit United before Arsenal trip that could leave them bottom",
-  "headline": "Cunha admits self-doubt has hit United before Arsenal trip that could leave them bottom",
-  "rewritten": false,
-  "description": "Matheus Cunha says confidence problems lie behind Manchester United's awful season, but he insists the squad can win at the Emirates on Sunday.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00066,
-  "first_seen": "2026-12-16T19:22:19Z",
-  "last_updated": "2026-12-18T07:19:45Z",
   "pulse": [
    0,
    0,
