@@ -1,5 +1,57 @@
 [
  {
+  "id": "9445e347ab825dd02c304d3f161aac6ee3f4c639",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/paul-scholes-united-striker-transfer-35093764",
+  "title": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
+  "summary": "Manchester United sorely need a proven goalscorer and Paul Scholes reckons he knows just the short-term signing for Mauricio Pochettino",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-22T22:15:16Z",
+  "fetched": "2026-12-23T00:23:05.188272Z"
+ },
+ {
+  "id": "69f97d0c75d47ec1a3c61d5423c5a28c4bb8ff89",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cmvgglvew8j9o",
+  "title": "Which striker will Manchester United target in January?",
+  "summary": "Guillem Balague and Julien Laurens on two of Manchester United's January transfer targets",
+  "source_id": "bbc-sport",
+  "source_name": "BBC Sport",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-22T19:52:12Z",
+  "fetched": "2026-12-23T00:23:05.188272Z"
+ },
+ {
+  "id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+  "title": "Man Utd consider move for England striker Toney",
+  "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+  "source_id": "bbc-sport",
+  "source_name": "BBC Sport",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-22T19:46:42Z",
+  "fetched": "2026-12-23T00:23:05.188272Z"
+ },
+ {
+  "id": "e7f829fcbe3b181fe6cf95756dd055db3b39f013",
+  "url": "https://thepeoplesperson.com/2026/12/22/ollie-watkins-says-no-to-man-united-return-from-al-hilal-325913",
+  "title": "“Made this step for a reason…”: Ex-PL striker wanted by United in January issues surprise update on future",
+  "summary": "Ollie Watkins says he is happy at Al-Hilal and has no interest in returning to the Premier League amid Manchester United links.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-22T19:16:49Z",
+  "fetched": "2026-12-23T00:23:05.188272Z"
+ },
+ {
   "id": "e2f7cfaea19f3c3878643abb9e9a0502d244b195",
   "url": "https://thepeoplesperson.com/2026/12/22/man-united-and-arsenal-eye-alex-freeman-at-villarreal-325911",
   "title": "United battling Arsenal to sign La Liga star who is a boyhood Red Devils fan - report",
@@ -1961,19 +2013,6 @@
   "topics": [],
   "published": "2026-12-18T23:00:01Z",
   "fetched": "2026-12-19T00:23:40.908834Z"
- },
- {
-  "id": "7f97c3b2c605343aa09495354d34df3cab96954a",
-  "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
-  "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
-  "summary": "Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’",
-  "source_id": "manchester-united-the-guardian",
-  "source_name": "Manchester United | The Guardian",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-18T22:42:02Z",
-  "fetched": "2026-12-22T19:11:45.430277Z"
  },
  {
   "id": "139efd7e518309330ec2e6c166bddd29873b7669",
