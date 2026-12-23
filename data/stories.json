@@ -1,27 +1,89 @@
 [
  {
-  "id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
+  "id": "a6b7234f2c013f549f53d5147970400be62f92dd",
   "article_ids": [
-   "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
-   "565d507bf3736da81884b2877fef105389c460a8"
+   "a6b7234f2c013f549f53d5147970400be62f92dd"
   ],
-  "lead_article_id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
-  "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-  "headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+  "lead_article_id": "a6b7234f2c013f549f53d5147970400be62f92dd",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+  "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
   "rewritten": false,
-  "description": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro…",
+  "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
   "outlets": [
-   "BBC Sport",
-   "Manchester United | The Guardian"
+   "BBC Sport"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.965058,
-  "first_seen": "2026-12-21T19:10:44Z",
-  "last_updated": "2026-12-22T10:12:36Z",
+  "score": 0.995098,
+  "first_seen": "2026-12-23T06:57:24Z",
+  "last_updated": "2026-12-23T06:57:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "4161df23bde70df7fe8f6379519d704cceba3820",
+  "article_ids": [
+   "4161df23bde70df7fe8f6379519d704cceba3820"
+  ],
+  "lead_article_id": "4161df23bde70df7fe8f6379519d704cceba3820",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United have given 7 stars January transfer green lights for £143million boost",
+  "headline": "Man United have given 7 stars January transfer green lights for £143million boost",
+  "rewritten": false,
+  "description": "Manchester United will be in desperate need of reinforcements in the January transfer window and they could sanction seven exits to raise funds",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.954102,
+  "first_seen": "2026-12-23T05:30:00Z",
+  "last_updated": "2026-12-23T05:30:00Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
+  "article_ids": [
+   "055e422019f5a43b7b0036f8a1ff28f0a8c9db81"
+  ],
+  "lead_article_id": "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-season-35089144",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
+  "headline": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
+  "rewritten": false,
+  "description": "Man Utd have taken 11 points from 16 Premier League games, meaning they will spend Christmas Day at the bottom of the table.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.940423,
+  "first_seen": "2026-12-23T05:00:00Z",
+  "last_updated": "2026-12-23T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -51,7 +113,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.94032,
+  "score": 0.773953,
   "first_seen": "2026-12-22T22:15:16Z",
   "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
@@ -83,7 +145,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.877744,
+  "score": 0.722448,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
   "pulse": [
@@ -115,7 +177,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.875423,
+  "score": 0.720538,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-22T19:46:42Z",
   "pulse": [
@@ -147,7 +209,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.807922,
+  "score": 0.588105,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-22T17:00:00Z",
   "pulse": [
@@ -179,9 +241,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.798604,
+  "score": 0.56799,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-22T16:35:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
+  "article_ids": [
+   "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
+   "565d507bf3736da81884b2877fef105389c460a8"
+  ],
+  "lead_article_id": "d1c1809c2bd21c3650d3e78228d20a36f0c2b012",
+  "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+  "headline": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+  "rewritten": false,
+  "description": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro…",
+  "outlets": [
+   "BBC Sport",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.538109,
+  "first_seen": "2026-12-21T19:10:44Z",
+  "last_updated": "2026-12-22T10:12:36Z",
   "pulse": [
    0,
    0,
@@ -213,7 +309,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.775709,
+  "score": 0.432529,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-22T09:49:51Z",
   "pulse": [
@@ -245,7 +341,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.722223,
+  "score": 0.420109,
   "first_seen": "2026-12-22T13:07:03Z",
   "last_updated": "2026-12-22T13:07:03Z",
   "pulse": [
@@ -278,7 +374,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.702773,
+  "score": 0.406029,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T13:00:00Z",
   "pulse": [
@@ -310,7 +406,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.681176,
+  "score": 0.379819,
   "first_seen": "2026-12-22T11:57:14Z",
   "last_updated": "2026-12-22T11:57:14Z",
   "pulse": [
@@ -342,7 +438,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.557712,
+  "score": 0.310976,
   "first_seen": "2026-12-22T09:38:45Z",
   "last_updated": "2026-12-22T09:38:45Z",
   "pulse": [
@@ -374,7 +470,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.531631,
+  "score": 0.296433,
   "first_seen": "2026-12-22T09:05:35Z",
   "last_updated": "2026-12-22T09:05:35Z",
   "pulse": [
@@ -406,7 +502,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.527285,
+  "score": 0.29401,
   "first_seen": "2026-12-22T08:59:54Z",
   "last_updated": "2026-12-22T08:59:54Z",
   "pulse": [
@@ -423,28 +519,30 @@
  {
   "id": "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
   "article_ids": [
-   "e12e363343793491f0d91b735a237301f712c941",
-   "75907b9a272b4c8ea754fe0245715352213a9165",
+   "a225af12db420e0aff3b12c5a98d179bd9575e8f",
+   "a3ee32e454ac62a8b11ad7e6579fa64310c9c3f1",
+   "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
    "3ac8df54e8fddbdd7c3f46578b06a66a9d5651bc",
+   "e7be09079a7a72709e7ca62b002f5ff7d9ca8dea",
    "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
    "34a2faaed2756b61843992d56c70fbd998da272f",
    "7e7edbbbe9c9019974d795cfceed0603aa3fd5f6"
   ],
-  "lead_article_id": "e12e363343793491f0d91b735a237301f712c941",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd's January signings need 'mentality for a relegation battle'",
-  "headline": "Man Utd's January signings need 'mentality for a relegation battle'",
+  "lead_article_id": "a225af12db420e0aff3b12c5a98d179bd9575e8f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/academy-hope-cunha-role-simakan-35076108",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Academy hope, Cunha role, Simakan deal - Manchester United questions answered",
+  "headline": "Academy hope, Cunha role, Simakan deal - Manchester United questions answered",
   "rewritten": false,
-  "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+  "description": "Man Utd face a crucial three games in their season ahead of the January transfer window opening and they could be bottom of the league on Christmas Day.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.349195,
+  "score": 0.197233,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T08:53:40Z",
   "pulse": [
@@ -491,7 +589,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.168549,
+  "score": 0.093982,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T15:31:50Z",
   "pulse": [
@@ -530,7 +628,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.166184,
+  "score": 0.092663,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-21T12:19:27Z",
   "pulse": [
@@ -562,7 +660,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.163518,
+  "score": 0.091177,
   "first_seen": "2026-12-21T19:29:07Z",
   "last_updated": "2026-12-21T19:29:07Z",
   "pulse": [
@@ -594,7 +692,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.155512,
+  "score": 0.086712,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
   "pulse": [
@@ -628,47 +726,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.143169,
+  "score": 0.07983,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-21T19:15:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ac454f6815fcc735b31510407358966c34c5f204",
-  "article_ids": [
-   "ac454f6815fcc735b31510407358966c34c5f204",
-   "cfb039d7a1933d07590fb7809ff977183b16fd29",
-   "a225af12db420e0aff3b12c5a98d179bd9575e8f",
-   "a3ee32e454ac62a8b11ad7e6579fa64310c9c3f1",
-   "2b09a017ca5cb3b6394d26a56d2dedcdd86c02d9",
-   "e7be09079a7a72709e7ca62b002f5ff7d9ca8dea"
-  ],
-  "lead_article_id": "ac454f6815fcc735b31510407358966c34c5f204",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-budget-new-staff-member-35075701",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
-  "headline": "Transfer budget, new staff member and pre-season plans - Manchester United Notebook",
-  "rewritten": false,
-  "description": "Man Utd have three games left before the January transfer window and could find themselves bottom of the league on Christmas Day.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.115951,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-21T14:14:15Z",
   "pulse": [
    0,
    0,
@@ -698,7 +758,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.102644,
+  "score": 0.057233,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
   "pulse": [
@@ -731,7 +791,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.095957,
+  "score": 0.053505,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-22T05:00:00Z",
   "pulse": [
@@ -763,7 +823,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.092548,
+  "score": 0.051604,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T12:54:57Z",
   "pulse": [
@@ -797,9 +857,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.078502,
+  "score": 0.043772,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T16:31:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e12e363343793491f0d91b735a237301f712c941",
+  "article_ids": [
+   "e12e363343793491f0d91b735a237301f712c941",
+   "75907b9a272b4c8ea754fe0245715352213a9165"
+  ],
+  "lead_article_id": "e12e363343793491f0d91b735a237301f712c941",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd's January signings need 'mentality for a relegation battle'",
+  "headline": "Man Utd's January signings need 'mentality for a relegation battle'",
+  "rewritten": false,
+  "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.03669,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-21T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -829,7 +923,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.06393,
+  "score": 0.035647,
   "first_seen": "2026-12-21T08:38:46Z",
   "last_updated": "2026-12-21T08:38:46Z",
   "pulse": [
@@ -861,7 +955,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.056635,
+  "score": 0.031579,
   "first_seen": "2026-12-21T07:14:52Z",
   "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
@@ -893,7 +987,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.053082,
+  "score": 0.029598,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
@@ -926,7 +1020,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038745,
+  "score": 0.021604,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-21T05:00:00Z",
   "pulse": [
@@ -962,7 +1056,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.027053,
+  "score": 0.015085,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:57:36Z",
   "pulse": [
@@ -994,7 +1088,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.027052,
+  "score": 0.015084,
   "first_seen": "2026-12-20T22:43:13Z",
   "last_updated": "2026-12-20T22:43:13Z",
   "pulse": [
@@ -1026,7 +1120,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025787,
+  "score": 0.014379,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
   "pulse": [
@@ -1058,7 +1152,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017402,
+  "score": 0.009703,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -1090,7 +1184,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015134,
+  "score": 0.008439,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
   "pulse": [
@@ -1123,7 +1217,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015112,
+  "score": 0.008426,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T06:00:00Z",
   "pulse": [
@@ -1155,7 +1249,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012736,
+  "score": 0.007102,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
   "pulse": [
@@ -1187,7 +1281,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002674,
+  "score": 0.001491,
   "first_seen": "2026-12-19T20:00:45Z",
   "last_updated": "2026-12-19T20:00:45Z",
   "pulse": [
@@ -1219,7 +1313,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002195,
+  "score": 0.001224,
   "first_seen": "2026-12-16T19:22:19Z",
   "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
@@ -1251,7 +1345,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001123,
+  "score": 0.000626,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-19T10:00:00Z",
   "pulse": [
@@ -1283,7 +1377,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001057,
+  "score": 0.000589,
   "first_seen": "2026-12-19T09:17:45Z",
   "last_updated": "2026-12-19T09:17:45Z",
   "pulse": [
@@ -1315,41 +1409,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000985,
+  "score": 0.000549,
   "first_seen": "2026-12-19T08:28:43Z",
   "last_updated": "2026-12-19T08:28:43Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ab1e3afd48163e15eb4e75779c7523760b70d0d9",
-  "article_ids": [
-   "ab1e3afd48163e15eb4e75779c7523760b70d0d9"
-  ],
-  "lead_article_id": "ab1e3afd48163e15eb4e75779c7523760b70d0d9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-glazers-richard-arnold-35077539",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What the one ex-Man United staff member that Glazers 'regret' losing is up to now",
-  "headline": "What the one ex-Man United staff member that Glazers 'regret' losing is up to now",
-  "rewritten": false,
-  "description": "The Glazer Family are thought to harbour regrets over letting one executive in particular leave, as the club's fortunes go from bad to worse and fans grow increasingly impatient with how the club is run",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000866,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-19T07:00:00Z",
   "pulse": [
    0,
    0,
