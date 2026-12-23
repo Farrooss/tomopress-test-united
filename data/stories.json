@@ -1,5 +1,39 @@
 [
  {
+  "id": "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
+  "article_ids": [
+   "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
+   "91332f1c47897089ae25a184c33908e6215649a6"
+  ],
+  "lead_article_id": "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
+  "url": "https://strettynews.com/2026/12/22/bottom-placed-united-host-a-forest-side-unbeaten-in-five-after-glasners-best-display",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Bottom-placed United host a Forest side unbeaten in five after Glasner’s best display",
+  "headline": "Bottom-placed United host a Forest side unbeaten in five after Glasner’s best display",
+  "rewritten": false,
+  "description": "Nottingham Forest beat Everton 2-1 to arrive at Old Trafford unbeaten in five games, with Liam Delap expected to be fit.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.267549,
+  "first_seen": "2026-12-22T09:38:45Z",
+  "last_updated": "2026-12-23T17:58:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "0811b0999757376644764ab9ce42a4ff17084445",
   "article_ids": [
    "0811b0999757376644764ab9ce42a4ff17084445",
@@ -19,7 +53,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.352348,
+  "score": 1.152379,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
@@ -34,9 +68,74 @@
   ]
  },
  {
+  "id": "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d",
+  "article_ids": [
+   "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d"
+  ],
+  "lead_article_id": "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-stars-bring-christmas-35093040",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
+  "headline": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
+  "rewritten": false,
+  "description": "Players from Manchester United paid a festive visit to children at Royal Manchester Children's hospital",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.961644,
+  "first_seen": "2026-12-23T19:53:45Z",
+  "last_updated": "2026-12-23T19:53:45Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+  "article_ids": [
+   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a"
+  ],
+  "lead_article_id": "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/martinez-de-ligt-sesko-yoro-35099160",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+  "headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+  "rewritten": false,
+  "description": "Mauricio Pochettino will give the latest Manchester United team news on Boxing Day ahead of his side's clash with Nottingham Forest in the Premier League.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.934762,
+  "first_seen": "2026-12-23T18:54:51Z",
+  "last_updated": "2026-12-23T18:54:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "41eda6e11b8892fc6128756738b20af8be89b2c5",
   "article_ids": [
-   "41eda6e11b8892fc6128756738b20af8be89b2c5"
+   "41eda6e11b8892fc6128756738b20af8be89b2c5",
+   "8f4f1e202d8b191ef57e48cafe3b0d4ef2077d76"
   ],
   "lead_article_id": "41eda6e11b8892fc6128756738b20af8be89b2c5",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/beckham-alex-ferguson-manchester-united-35097398",
@@ -51,9 +150,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.987914,
+  "score": 0.841833,
   "first_seen": "2026-12-23T15:17:19Z",
-  "last_updated": "2026-12-23T15:17:19Z",
+  "last_updated": "2026-12-23T18:12:59Z",
   "pulse": [
    0,
    0,
@@ -61,7 +160,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0
   ]
  },
@@ -83,7 +182,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.905645,
+  "score": 0.771729,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -115,7 +214,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.904251,
+  "score": 0.770542,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-23T12:13:29Z",
   "pulse": [
@@ -149,7 +248,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.792786,
+  "score": 0.675559,
   "first_seen": "2026-12-23T07:40:11Z",
   "last_updated": "2026-12-23T11:55:31Z",
   "pulse": [
@@ -181,7 +280,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.776627,
+  "score": 0.57968,
   "first_seen": "2026-12-23T06:57:24Z",
   "last_updated": "2026-12-23T06:57:24Z",
   "pulse": [
@@ -213,7 +312,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.744631,
+  "score": 0.510946,
   "first_seen": "2026-12-23T05:30:00Z",
   "last_updated": "2026-12-23T05:30:00Z",
   "pulse": [
@@ -245,7 +344,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.733956,
+  "score": 0.489284,
   "first_seen": "2026-12-23T05:00:00Z",
   "last_updated": "2026-12-23T05:00:00Z",
   "pulse": [
@@ -260,26 +359,27 @@
   ]
  },
  {
-  "id": "9445e347ab825dd02c304d3f161aac6ee3f4c639",
+  "id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
   "article_ids": [
-   "9445e347ab825dd02c304d3f161aac6ee3f4c639"
+   "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
+   "b91fb6f7de26d3832aa5c14d2ada53d713368808"
   ],
-  "lead_article_id": "9445e347ab825dd02c304d3f161aac6ee3f4c639",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/paul-scholes-united-striker-transfer-35093764",
+  "lead_article_id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
+  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
-  "headline": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
+  "original_headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
+  "headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
   "rewritten": false,
-  "description": "Manchester United sorely need a proven goalscorer and Paul Scholes reckons he knows just the short-term signing for Mauricio Pochettino",
+  "description": "Man United fans are becoming increasingly worried about potentially being relegated",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.440771,
-  "first_seen": "2026-12-22T22:15:16Z",
-  "last_updated": "2026-12-22T22:15:16Z",
+  "score": 0.395334,
+  "first_seen": "2026-12-22T13:07:03Z",
+  "last_updated": "2026-12-23T15:50:16Z",
   "pulse": [
    0,
    0,
@@ -312,7 +412,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.404978,
+  "score": 0.345095,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-23T14:43:20Z",
   "pulse": [
@@ -320,7 +420,39 @@
    0,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9445e347ab825dd02c304d3f161aac6ee3f4c639",
+  "article_ids": [
+   "9445e347ab825dd02c304d3f161aac6ee3f4c639"
+  ],
+  "lead_article_id": "9445e347ab825dd02c304d3f161aac6ee3f4c639",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/paul-scholes-united-striker-transfer-35093764",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
+  "headline": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
+  "rewritten": false,
+  "description": "Manchester United sorely need a proven goalscorer and Paul Scholes reckons he knows just the short-term signing for Mauricio Pochettino",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.272731,
+  "first_seen": "2026-12-22T22:15:16Z",
+  "last_updated": "2026-12-22T22:15:16Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0
@@ -344,7 +476,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.3585,
+  "score": 0.221825,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
   "pulse": [
@@ -376,7 +508,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.355664,
+  "score": 0.22007,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-22T19:46:42Z",
   "pulse": [
@@ -408,7 +540,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.279573,
+  "score": 0.172988,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-22T17:00:00Z",
   "pulse": [
@@ -442,7 +574,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.255806,
+  "score": 0.158282,
   "first_seen": "2026-12-21T19:10:44Z",
   "last_updated": "2026-12-22T10:12:36Z",
   "pulse": [
@@ -476,41 +608,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.205615,
+  "score": 0.127226,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-22T09:49:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "article_ids": [
-   "2408cb9f43e57b3eacbaa6a64ed42058bca34538"
-  ],
-  "lead_article_id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "rewritten": false,
-  "description": "Man United fans are becoming increasingly worried about potentially being relegated",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.199711,
-  "first_seen": "2026-12-22T13:07:03Z",
-  "last_updated": "2026-12-22T13:07:03Z",
   "pulse": [
    0,
    0,
@@ -540,7 +640,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.184006,
+  "score": 0.113855,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T12:10:20Z",
   "pulse": [
@@ -572,41 +672,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.180558,
+  "score": 0.111722,
   "first_seen": "2026-12-22T11:57:14Z",
   "last_updated": "2026-12-22T11:57:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
-  "article_ids": [
-   "575f3a01d50756d77bcca4795ed0c2bdef61ff46"
-  ],
-  "lead_article_id": "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
-  "url": "https://strettynews.com/2026/12/22/bottom-placed-united-host-a-forest-side-unbeaten-in-five-after-glasners-best-display",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Bottom-placed United host a Forest side unbeaten in five after Glasner’s best display",
-  "headline": "Bottom-placed United host a Forest side unbeaten in five after Glasner’s best display",
-  "rewritten": false,
-  "description": "Nottingham Forest beat Everton 2-1 to arrive at Old Trafford unbeaten in five games, with Liam Delap expected to be fit.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.147831,
-  "first_seen": "2026-12-22T09:38:45Z",
-  "last_updated": "2026-12-22T09:38:45Z",
   "pulse": [
    0,
    0,
@@ -636,7 +704,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.140918,
+  "score": 0.087194,
   "first_seen": "2026-12-22T09:05:35Z",
   "last_updated": "2026-12-22T09:05:35Z",
   "pulse": [
@@ -668,7 +736,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.139766,
+  "score": 0.086482,
   "first_seen": "2026-12-22T08:59:54Z",
   "last_updated": "2026-12-22T08:59:54Z",
   "pulse": [
@@ -709,7 +777,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.120706,
+  "score": 0.074688,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T13:00:00Z",
   "pulse": [
@@ -756,7 +824,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.044677,
+  "score": 0.027644,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T15:31:50Z",
   "pulse": [
@@ -788,7 +856,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043343,
+  "score": 0.026819,
   "first_seen": "2026-12-21T19:29:07Z",
   "last_updated": "2026-12-21T19:29:07Z",
   "pulse": [
@@ -820,7 +888,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.041221,
+  "score": 0.025506,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
   "pulse": [
@@ -854,7 +922,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.037949,
+  "score": 0.023481,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-21T19:15:27Z",
   "pulse": [
@@ -886,7 +954,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.027208,
+  "score": 0.016835,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
   "pulse": [
@@ -919,7 +987,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025435,
+  "score": 0.015738,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-22T05:00:00Z",
   "pulse": [
@@ -953,7 +1021,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020808,
+  "score": 0.012875,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T16:31:05Z",
   "pulse": [
@@ -986,7 +1054,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02009,
+  "score": 0.012431,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T12:54:57Z",
   "pulse": [
@@ -1024,7 +1092,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.018306,
+  "score": 0.011327,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-20T21:07:19Z",
   "pulse": [
@@ -1056,7 +1124,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016946,
+  "score": 0.010485,
   "first_seen": "2026-12-21T08:38:46Z",
   "last_updated": "2026-12-21T08:38:46Z",
   "pulse": [
@@ -1088,7 +1156,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015012,
+  "score": 0.009289,
   "first_seen": "2026-12-21T07:14:52Z",
   "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
@@ -1120,7 +1188,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01407,
+  "score": 0.008706,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
@@ -1153,7 +1221,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01027,
+  "score": 0.006355,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-21T05:00:00Z",
   "pulse": [
@@ -1185,7 +1253,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007171,
+  "score": 0.004437,
   "first_seen": "2026-12-20T22:43:13Z",
   "last_updated": "2026-12-20T22:43:13Z",
   "pulse": [
@@ -1221,7 +1289,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.007171,
+  "score": 0.004437,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:57:36Z",
   "pulse": [
@@ -1253,7 +1321,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006835,
+  "score": 0.004229,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
   "pulse": [
@@ -1285,7 +1353,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004613,
+  "score": 0.002854,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -1317,7 +1385,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004012,
+  "score": 0.002482,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
   "pulse": [
@@ -1349,73 +1417,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003376,
+  "score": 0.002089,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
-  "article_ids": [
-   "c7b626b92f7acd1c7b39df537e11fe524e61f968"
-  ],
-  "lead_article_id": "c7b626b92f7acd1c7b39df537e11fe524e61f968",
-  "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-  "headline": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
-  "rewritten": false,
-  "description": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000709,
-  "first_seen": "2026-12-19T20:00:45Z",
-  "last_updated": "2026-12-19T20:00:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5f050727831d188dac1a5e2c46e4bc62c1483fef",
-  "article_ids": [
-   "5f050727831d188dac1a5e2c46e4bc62c1483fef"
-  ],
-  "lead_article_id": "5f050727831d188dac1a5e2c46e4bc62c1483fef",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-matheus-cunha-arsenal-35079818",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Matheus Cunha makes 'I can't look you in the eye' admission with Man United update",
-  "headline": "Matheus Cunha makes 'I can't look you in the eye' admission with Man United update",
-  "rewritten": false,
-  "description": "Matheus Cunha has given a brutally honest interview ahead of Manchester United's trip to Arsenal",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000582,
-  "first_seen": "2026-12-16T19:22:19Z",
-  "last_updated": "2026-12-19T17:43:48Z",
   "pulse": [
    0,
    0,
