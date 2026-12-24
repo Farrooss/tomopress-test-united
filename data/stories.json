@@ -1,5 +1,39 @@
 [
  {
+  "id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
+  "article_ids": [
+   "966982f0bbc0b7451d0efa08db26676fee3f0876",
+   "840f8938df2f1aedfd8888b0a3abc23373d503ab"
+  ],
+  "lead_article_id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-announce-new-35091135",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
+  "headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
+  "rewritten": false,
+  "description": "Man Utd fans are keen to keep the spotlight on the club's ownership as they attempt to force a change.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.05396,
+  "first_seen": "2026-12-22T17:00:00Z",
+  "last_updated": "2026-12-24T10:18:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
   "article_ids": [
    "7f3d34cb161e5779e321a3f55c48d27b8917a830",
@@ -19,9 +53,234 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.273124,
+  "score": 1.02419,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-24T08:05:23Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0002df1b6909eb456cb80180bee239a199afb0e8",
+  "article_ids": [
+   "0002df1b6909eb456cb80180bee239a199afb0e8"
+  ],
+  "lead_article_id": "0002df1b6909eb456cb80180bee239a199afb0e8",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/christmas-kickabout-thats-far-more-35102963",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "The Christmas kickabout that's far more than just a Christmas kickabout",
+  "headline": "The Christmas kickabout that's far more than just a Christmas kickabout",
+  "rewritten": false,
+  "description": "\"This year we thought, let's help those in need\"",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.988109,
+  "first_seen": "2026-12-24T17:14:56Z",
+  "last_updated": "2026-12-24T17:14:56Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "e0a97a5e69a4da1fb219af3fbcf4f867284e69ba",
+  "article_ids": [
+   "e0a97a5e69a4da1fb219af3fbcf4f867284e69ba"
+  ],
+  "lead_article_id": "e0a97a5e69a4da1fb219af3fbcf4f867284e69ba",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+  "headline": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+  "rewritten": false,
+  "description": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.898052,
+  "first_seen": "2026-12-24T13:56:24Z",
+  "last_updated": "2026-12-24T13:56:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e5fcd53cc17ad5d591427cf76c87fc668d6d1c4d",
+  "article_ids": [
+   "e5fcd53cc17ad5d591427cf76c87fc668d6d1c4d"
+  ],
+  "lead_article_id": "e5fcd53cc17ad5d591427cf76c87fc668d6d1c4d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-bruno-fernandes-neville-35102657",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Bruno Fernandes 'wanted to come off' in Man United loss as Gary Neville claims he has evidence",
+  "headline": "Bruno Fernandes 'wanted to come off' in Man United loss as Gary Neville claims he has evidence",
+  "rewritten": false,
+  "description": "Gary Neville has spoken to the Manchester United captain about the incident against Liverpool",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.894292,
+  "first_seen": "2026-12-24T13:47:41Z",
+  "last_updated": "2026-12-24T13:47:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "93c23a90c9fc647414625b82cb41004a89753254",
+  "article_ids": [
+   "93c23a90c9fc647414625b82cb41004a89753254"
+  ],
+  "lead_article_id": "93c23a90c9fc647414625b82cb41004a89753254",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-team-35101681",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United receive huge team news boost ahead of Premier League clash",
+  "headline": "Manchester United receive huge team news boost ahead of Premier League clash",
+  "rewritten": false,
+  "description": "Man Utd have games against Nottingham Forest and Sunderland wedged between Christmas and New Year's Eve.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.853223,
+  "first_seen": "2026-12-24T12:10:01Z",
+  "last_updated": "2026-12-24T12:10:01Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "eaf8de4127f1102a7ef068c58604c523d1ce9599",
+  "article_ids": [
+   "eaf8de4127f1102a7ef068c58604c523d1ce9599"
+  ],
+  "lead_article_id": "eaf8de4127f1102a7ef068c58604c523d1ce9599",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/might-time-manchester-united-something-35099872",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "It might be time for Manchester United to do something that was unthinkable not long ago",
+  "headline": "It might be time for Manchester United to do something that was unthinkable not long ago",
+  "rewritten": false,
+  "description": "Man Utd forward Amad has struggled for form again this season, despite having performed well at the World Cup over the summer.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.846881,
+  "first_seen": "2026-12-24T11:54:31Z",
+  "last_updated": "2026-12-24T11:54:31Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "625482e9512de9826ffdd21ffc308262f2a0512e",
+  "article_ids": [
+   "625482e9512de9826ffdd21ffc308262f2a0512e",
+   "08d0c026bf10dde91daa8c53e286722981b980b0"
+  ],
+  "lead_article_id": "625482e9512de9826ffdd21ffc308262f2a0512e",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-hard-new-man-35100500",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
+  "headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
+  "rewritten": false,
+  "description": "Manchester United are rock bottom of the Premier League at Christmas, and Mauricio Pochettino is doing all he can to rally his troops and turn things around",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.810143,
+  "first_seen": "2026-12-24T10:22:23Z",
+  "last_updated": "2026-12-24T14:32:35Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54",
+  "article_ids": [
+   "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54"
+  ],
+  "lead_article_id": "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-what-hes-35100039",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino reveals what he's looking for in transfer window at Manchester United",
+  "headline": "Mauricio Pochettino reveals what he's looking for in transfer window at Manchester United",
+  "rewritten": false,
+  "description": "Manchester United plan to strengthen Mauricio Pochettino's squad when the January transfer window opens in just over a week.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.799214,
+  "first_seen": "2026-12-24T09:54:10Z",
+  "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
    0,
    0,
@@ -54,7 +313,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.007595,
+  "score": 0.780121,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-24T05:00:00Z",
   "pulse": [
@@ -66,38 +325,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "id": "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54",
-  "article_ids": [
-   "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54"
-  ],
-  "lead_article_id": "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-what-hes-35100039",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino reveals what he's looking for in transfer window at Manchester United",
-  "headline": "Mauricio Pochettino reveals what he's looking for in transfer window at Manchester United",
-  "rewritten": false,
-  "description": "Manchester United plan to strengthen Mauricio Pochettino's squad when the January transfer window opens in just over a week.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.993466,
-  "first_seen": "2026-12-24T09:54:10Z",
-  "last_updated": "2026-12-24T09:54:10Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
   ]
  },
  {
@@ -118,7 +345,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.837751,
+  "score": 0.612217,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
   "pulse": [
@@ -152,7 +379,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.687646,
+  "score": 0.35801,
   "first_seen": "2026-12-22T09:38:45Z",
   "last_updated": "2026-12-23T17:58:55Z",
   "pulse": [
@@ -184,7 +411,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.582674,
+  "score": 0.303358,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
   "pulse": [
@@ -216,7 +443,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.535164,
+  "score": 0.278623,
   "first_seen": "2026-12-23T18:54:51Z",
   "last_updated": "2026-12-23T18:54:51Z",
   "pulse": [
@@ -249,7 +476,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.462922,
+  "score": 0.241011,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
   "pulse": [
@@ -283,7 +510,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.386258,
+  "score": 0.201098,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
@@ -315,7 +542,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.301147,
+  "score": 0.156786,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -347,7 +574,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.299758,
+  "score": 0.156063,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-23T12:13:29Z",
   "pulse": [
@@ -379,7 +606,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.189907,
+  "score": 0.098871,
   "first_seen": "2026-12-23T06:57:24Z",
   "last_updated": "2026-12-23T06:57:24Z",
   "pulse": [
@@ -412,7 +639,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.189485,
+  "score": 0.098652,
   "first_seen": "2026-12-22T13:07:03Z",
   "last_updated": "2026-12-23T15:50:16Z",
   "pulse": [
@@ -444,7 +671,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.16739,
+  "score": 0.087148,
   "first_seen": "2026-12-23T05:30:00Z",
   "last_updated": "2026-12-23T05:30:00Z",
   "pulse": [
@@ -476,7 +703,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.160293,
+  "score": 0.083453,
   "first_seen": "2026-12-23T05:00:00Z",
   "last_updated": "2026-12-23T05:00:00Z",
   "pulse": [
@@ -494,6 +721,7 @@
   "id": "75907b9a272b4c8ea754fe0245715352213a9165",
   "article_ids": [
    "75907b9a272b4c8ea754fe0245715352213a9165",
+   "114327ba82a973a76228f1583169226624f45d17",
    "65cdc976a6d0cbecfaf9a20a6de4b3a9ffa3a646",
    "4fb6ca8accbfa6439b8e88055758c45230efeb35"
   ],
@@ -511,7 +739,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.155084,
+  "score": 0.080741,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-23T14:43:20Z",
   "pulse": [
@@ -554,7 +782,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.132928,
+  "score": 0.069207,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-23T11:55:31Z",
   "pulse": [
@@ -586,7 +814,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.089349,
+  "score": 0.046518,
   "first_seen": "2026-12-22T22:15:16Z",
   "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
@@ -618,41 +846,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.072671,
+  "score": 0.037835,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
-  "article_ids": [
-   "966982f0bbc0b7451d0efa08db26676fee3f0876"
-  ],
-  "lead_article_id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-announce-new-35091135",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
-  "headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
-  "rewritten": false,
-  "description": "Man Utd fans are keen to keep the spotlight on the club's ownership as they attempt to force a change.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.056672,
-  "first_seen": "2026-12-22T17:00:00Z",
-  "last_updated": "2026-12-22T17:00:00Z",
   "pulse": [
    0,
    0,
@@ -684,7 +880,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.051854,
+  "score": 0.026997,
   "first_seen": "2026-12-21T19:10:44Z",
   "last_updated": "2026-12-22T10:12:36Z",
   "pulse": [
@@ -718,7 +914,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.04168,
+  "score": 0.0217,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-22T09:49:51Z",
   "pulse": [
@@ -750,7 +946,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.0373,
+  "score": 0.019419,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T12:10:20Z",
   "pulse": [
@@ -782,7 +978,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.036601,
+  "score": 0.019055,
   "first_seen": "2026-12-22T11:57:14Z",
   "last_updated": "2026-12-22T11:57:14Z",
   "pulse": [
@@ -814,7 +1010,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028565,
+  "score": 0.014872,
   "first_seen": "2026-12-22T09:05:35Z",
   "last_updated": "2026-12-22T09:05:35Z",
   "pulse": [
@@ -846,7 +1042,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028332,
+  "score": 0.01475,
   "first_seen": "2026-12-22T08:59:54Z",
   "last_updated": "2026-12-22T08:59:54Z",
   "pulse": [
@@ -879,7 +1075,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012592,
+  "score": 0.006556,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-22T05:00:00Z",
   "pulse": [
@@ -924,7 +1120,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.01065,
+  "score": 0.005545,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T16:15:39Z",
   "pulse": [
@@ -956,7 +1152,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008786,
+  "score": 0.004574,
   "first_seen": "2026-12-21T19:29:07Z",
   "last_updated": "2026-12-21T19:29:07Z",
   "pulse": [
@@ -988,7 +1184,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008356,
+  "score": 0.00435,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
   "pulse": [
@@ -1020,7 +1216,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005515,
+  "score": 0.002871,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
   "pulse": [
@@ -1054,7 +1250,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004218,
+  "score": 0.002196,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T16:31:05Z",
   "pulse": [
@@ -1091,7 +1287,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.003711,
+  "score": 0.001932,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-20T21:07:19Z",
   "pulse": [
@@ -1123,7 +1319,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003435,
+  "score": 0.001788,
   "first_seen": "2026-12-21T08:38:46Z",
   "last_updated": "2026-12-21T08:38:46Z",
   "pulse": [
@@ -1155,7 +1351,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003043,
+  "score": 0.001584,
   "first_seen": "2026-12-21T07:14:52Z",
   "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
@@ -1187,7 +1383,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002852,
+  "score": 0.001485,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
@@ -1220,44 +1416,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002082,
+  "score": 0.001084,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-21T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
-  "article_ids": [
-   "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
-   "ad7c3c38a74ca287795a934a9dde43765aea0669",
-   "b37981e28e30f6f1c1f60ca65ad2d5c1b5616d66",
-   "114327ba82a973a76228f1583169226624f45d17"
-  ],
-  "lead_article_id": "e64aea4a672cd2e61df648b6bbe9c0b6caff26c2",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/marcus-rashford-manchester-united-arsenal-35081922",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Marcus Rashford returns for Man United as Mauricio Pochettino makes Arsenal changes",
-  "headline": "Marcus Rashford returns for Man United as Mauricio Pochettino makes Arsenal changes",
-  "rewritten": false,
-  "description": "Manchester United travel to Arsenal this afternoon aiming to avoid finishing the day bottom of the Premier League table",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001754,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-21T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -1287,7 +1448,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001454,
+  "score": 0.000757,
   "first_seen": "2026-12-20T22:43:13Z",
   "last_updated": "2026-12-20T22:43:13Z",
   "pulse": [
@@ -1319,41 +1480,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001386,
+  "score": 0.000721,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3025d5d3906cf310087ea8a216e43d350ed5148f",
-  "article_ids": [
-   "3025d5d3906cf310087ea8a216e43d350ed5148f"
-  ],
-  "lead_article_id": "3025d5d3906cf310087ea8a216e43d350ed5148f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-arsenal-penalty-keane-35082463",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Roy Keane and Ian Wright in blistering row live on air during Arsenal vs Man United",
-  "headline": "Roy Keane and Ian Wright in blistering row live on air during Arsenal vs Man United",
-  "rewritten": false,
-  "description": "The pair clashed in the Sky Sports studio",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000935,
-  "first_seen": "2026-12-20T17:37:41Z",
-  "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
    0,
    0,
@@ -1374,50 +1503,18 @@
   "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
   "source_name": "Manchester United | The Guardian",
   "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Arsenal v Manchester United: Premier League – live",
-  "headline": "Arsenal v Manchester United: Premier League – live",
+  "original_headline": "Arsenal 3-2 Manchester United: Premier League – as it happened",
+  "headline": "Arsenal 3-2 Manchester United: Premier League – as it happened",
   "rewritten": false,
-  "description": "⚽ Premier League updates from the 4.30pm GMT kick-off ⚽ Live scores | Latest table | Follow on TikTok | Mail Scott For the third time in four Premier League matches, Crystal Palace have suffered stoppage-time heartache.",
+  "description": "Arsenal survived a spirited comeback by Manchester United, who will be bottom at Christmas Let’s illustrate that in another way. This is surreal, bordering on psychedelic.",
   "outlets": [
    "Manchester United | The Guardian"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000813,
+  "score": 0.000573,
   "first_seen": "2026-12-20T16:01:00Z",
-  "last_updated": "2026-12-20T16:01:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "03219e694496a66db061faf1df34681896875f56",
-  "article_ids": [
-   "03219e694496a66db061faf1df34681896875f56"
-  ],
-  "lead_article_id": "03219e694496a66db061faf1df34681896875f56",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/wayne-rooney-kai-man-united-35081695",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Wayne Rooney's comments create awkward situation for son Kai at Man United",
-  "headline": "Wayne Rooney's comments create awkward situation for son Kai at Man United",
-  "rewritten": false,
-  "description": "Manchester United icon Wayne Rooney has named several current squad members he believes should no longer be part of the Old Trafford picture and his verdict could prove problematic for his son Kai",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000684,
-  "first_seen": "2026-12-20T14:01:32Z",
-  "last_updated": "2026-12-20T14:01:32Z",
+  "last_updated": "2026-12-20T19:30:37Z",
   "pulse": [
    0,
    0,
