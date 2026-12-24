@@ -19,7 +19,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.05396,
+  "score": 0.886393,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-24T10:18:41Z",
   "pulse": [
@@ -34,28 +34,26 @@
   ]
  },
  {
-  "id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
   "article_ids": [
-   "7f3d34cb161e5779e321a3f55c48d27b8917a830",
-   "5693e162df211e561cf19638c9238e62a6c6ac89"
+   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c"
   ],
-  "lead_article_id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd consider move for England striker Toney",
-  "headline": "Man Utd consider move for England striker Toney",
+  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
   "rewritten": false,
-  "description": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
+   "Manchester United | The Guardian"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.02419,
-  "first_seen": "2026-12-22T19:46:42Z",
-  "last_updated": "2026-12-24T08:05:23Z",
+  "score": 0.871757,
+  "first_seen": "2026-12-24T18:00:30Z",
+  "last_updated": "2026-12-24T18:00:30Z",
   "pulse": [
    0,
    0,
@@ -85,7 +83,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.988109,
+  "score": 0.852845,
   "first_seen": "2026-12-24T17:14:56Z",
   "last_updated": "2026-12-24T17:14:56Z",
   "pulse": [
@@ -95,7 +93,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0
   ]
  },
@@ -117,7 +115,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.898052,
+  "score": 0.775116,
   "first_seen": "2026-12-24T13:56:24Z",
   "last_updated": "2026-12-24T13:56:24Z",
   "pulse": [
@@ -149,9 +147,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.894292,
+  "score": 0.771871,
   "first_seen": "2026-12-24T13:47:41Z",
   "last_updated": "2026-12-24T13:47:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+  "article_ids": [
+   "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+   "5693e162df211e561cf19638c9238e62a6c6ac89"
+  ],
+  "lead_article_id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd consider move for England striker Toney",
+  "headline": "Man Utd consider move for England striker Toney",
+  "rewritten": false,
+  "description": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.757619,
+  "first_seen": "2026-12-22T19:46:42Z",
+  "last_updated": "2026-12-24T08:05:23Z",
   "pulse": [
    0,
    0,
@@ -181,7 +213,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.853223,
+  "score": 0.736423,
   "first_seen": "2026-12-24T12:10:01Z",
   "last_updated": "2026-12-24T12:10:01Z",
   "pulse": [
@@ -213,7 +245,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.846881,
+  "score": 0.730949,
   "first_seen": "2026-12-24T11:54:31Z",
   "last_updated": "2026-12-24T11:54:31Z",
   "pulse": [
@@ -246,7 +278,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.810143,
+  "score": 0.699241,
   "first_seen": "2026-12-24T10:22:23Z",
   "last_updated": "2026-12-24T14:32:35Z",
   "pulse": [
@@ -278,44 +310,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.799214,
+  "score": 0.65647,
   "first_seen": "2026-12-24T09:54:10Z",
   "last_updated": "2026-12-24T09:54:10Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "73615dd49299d6fbc646fd76296a0a4696424110",
-  "article_ids": [
-   "73615dd49299d6fbc646fd76296a0a4696424110",
-   "100c892c175b9b505e05aeaee3e72097f2c2e01f",
-   "186d7e9787b851c9b3eb6a9f18647e9131deb51b"
-  ],
-  "lead_article_id": "73615dd49299d6fbc646fd76296a0a4696424110",
-  "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-bottom-place-misery-echoes-relegation-season-1936-37",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s bottom place misery echoes relegation season of 1936-37",
-  "headline": "Manchester United’s bottom place misery echoes relegation season of 1936-37",
-  "rewritten": false,
-  "description": "United are currently on 11 points, just as they were at this stage of the 1936-37 season, which ended in relegation.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.780121,
-  "first_seen": "2026-12-17T13:00:38Z",
-  "last_updated": "2026-12-24T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -345,7 +342,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.612217,
+  "score": 0.393642,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
   "pulse": [
@@ -379,7 +376,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.35801,
+  "score": 0.230192,
   "first_seen": "2026-12-22T09:38:45Z",
   "last_updated": "2026-12-23T17:58:55Z",
   "pulse": [
@@ -411,9 +408,51 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.303358,
+  "score": 0.195052,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "73615dd49299d6fbc646fd76296a0a4696424110",
+  "article_ids": [
+   "83a67da7c9ba7c050732b5b595b8a599b427c95d",
+   "a4afe3f897ce98ae91de84f5a37057b1a6fe7449",
+   "73615dd49299d6fbc646fd76296a0a4696424110",
+   "975d2e7f36e91c2c049059810854ba852b997a4c",
+   "9ef6dca0990796de695bb51b359306aba84bdc2a",
+   "100c892c175b9b505e05aeaee3e72097f2c2e01f",
+   "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
+   "b91fb6f7de26d3832aa5c14d2ada53d713368808",
+   "186d7e9787b851c9b3eb6a9f18647e9131deb51b"
+  ],
+  "lead_article_id": "83a67da7c9ba7c050732b5b595b8a599b427c95d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/sir-jim-ratcliffes-two-word-35081750",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Sir Jim Ratcliffe's two-word response about Manchester United has come back to haunt him",
+  "headline": "Sir Jim Ratcliffe's two-word response about Manchester United has come back to haunt him",
+  "rewritten": false,
+  "description": "Man Utd lost 3-2 to Arsenal in the Premier League on Sunday, meaning they will spend Christmas Day bottom of the league.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.189191,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-24T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -443,7 +482,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.278623,
+  "score": 0.179148,
   "first_seen": "2026-12-23T18:54:51Z",
   "last_updated": "2026-12-23T18:54:51Z",
   "pulse": [
@@ -476,7 +515,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.241011,
+  "score": 0.154965,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
   "pulse": [
@@ -510,7 +549,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.201098,
+  "score": 0.129301,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
@@ -542,7 +581,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.156786,
+  "score": 0.10081,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -574,7 +613,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.156063,
+  "score": 0.100345,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-23T12:13:29Z",
   "pulse": [
@@ -606,42 +645,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.098871,
+  "score": 0.063572,
   "first_seen": "2026-12-23T06:57:24Z",
   "last_updated": "2026-12-23T06:57:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "article_ids": [
-   "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-   "b91fb6f7de26d3832aa5c14d2ada53d713368808"
-  ],
-  "lead_article_id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "rewritten": false,
-  "description": "Man United fans are becoming increasingly worried about potentially being relegated",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.098652,
-  "first_seen": "2026-12-22T13:07:03Z",
-  "last_updated": "2026-12-23T15:50:16Z",
   "pulse": [
    0,
    0,
@@ -671,77 +677,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.087148,
+  "score": 0.056034,
   "first_seen": "2026-12-23T05:30:00Z",
   "last_updated": "2026-12-23T05:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
-  "article_ids": [
-   "055e422019f5a43b7b0036f8a1ff28f0a8c9db81"
-  ],
-  "lead_article_id": "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-season-35089144",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
-  "headline": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
-  "rewritten": false,
-  "description": "Man Utd have taken 11 points from 16 Premier League games, meaning they will spend Christmas Day at the bottom of the table.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.083453,
-  "first_seen": "2026-12-23T05:00:00Z",
-  "last_updated": "2026-12-23T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "75907b9a272b4c8ea754fe0245715352213a9165",
-  "article_ids": [
-   "75907b9a272b4c8ea754fe0245715352213a9165",
-   "114327ba82a973a76228f1583169226624f45d17",
-   "65cdc976a6d0cbecfaf9a20a6de4b3a9ffa3a646",
-   "4fb6ca8accbfa6439b8e88055758c45230efeb35"
-  ],
-  "lead_article_id": "75907b9a272b4c8ea754fe0245715352213a9165",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-names-manchester-united-35082617",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
-  "headline": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
-  "rewritten": false,
-  "description": "Only one team has conceded more goals in the Premier League this season than Manchester United and it's becoming a major issue for Mauricio Pochettino.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.080741,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-23T14:43:20Z",
   "pulse": [
    0,
    0,
@@ -782,7 +720,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.069207,
+  "score": 0.044498,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-23T11:55:31Z",
   "pulse": [
@@ -814,7 +752,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.046518,
+  "score": 0.02991,
   "first_seen": "2026-12-22T22:15:16Z",
   "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
@@ -846,9 +784,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.037835,
+  "score": 0.024327,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "75907b9a272b4c8ea754fe0245715352213a9165",
+  "article_ids": [
+   "75907b9a272b4c8ea754fe0245715352213a9165",
+   "114327ba82a973a76228f1583169226624f45d17",
+   "4fb6ca8accbfa6439b8e88055758c45230efeb35"
+  ],
+  "lead_article_id": "75907b9a272b4c8ea754fe0245715352213a9165",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-names-manchester-united-35082617",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
+  "headline": "Mauricio Pochettino names Manchester United weakness he is trying to fix",
+  "rewritten": false,
+  "description": "Only one team has conceded more goals in the Premier League this season than Manchester United and it's becoming a major issue for Mauricio Pochettino.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.022852,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-23T14:43:20Z",
   "pulse": [
    0,
    0,
@@ -880,7 +852,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.026997,
+  "score": 0.017358,
   "first_seen": "2026-12-21T19:10:44Z",
   "last_updated": "2026-12-22T10:12:36Z",
   "pulse": [
@@ -914,9 +886,41 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.0217,
+  "score": 0.013953,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-22T09:49:51Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
+  "article_ids": [
+   "2408cb9f43e57b3eacbaa6a64ed42058bca34538"
+  ],
+  "lead_article_id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
+  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
+  "headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
+  "rewritten": false,
+  "description": "Man United fans are becoming increasingly worried about potentially being relegated",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.013552,
+  "first_seen": "2026-12-22T13:07:03Z",
+  "last_updated": "2026-12-22T13:07:03Z",
   "pulse": [
    0,
    0,
@@ -946,7 +950,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019419,
+  "score": 0.012486,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T12:10:20Z",
   "pulse": [
@@ -978,7 +982,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019055,
+  "score": 0.012252,
   "first_seen": "2026-12-22T11:57:14Z",
   "last_updated": "2026-12-22T11:57:14Z",
   "pulse": [
@@ -1010,7 +1014,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014872,
+  "score": 0.009562,
   "first_seen": "2026-12-22T09:05:35Z",
   "last_updated": "2026-12-22T09:05:35Z",
   "pulse": [
@@ -1042,7 +1046,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01475,
+  "score": 0.009484,
   "first_seen": "2026-12-22T08:59:54Z",
   "last_updated": "2026-12-22T08:59:54Z",
   "pulse": [
@@ -1075,54 +1079,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006556,
+  "score": 0.004215,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-22T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
-  "article_ids": [
-   "437d922aba95645e3fc6d41c495c9c6790a2540f",
-   "486a896fa192f11ac01953f11eed535ade6de671",
-   "bf714b97ef253f2852171ae9b5f4eb5be02bc0df",
-   "9ec616ae7bf1c0f57920331c0f1eb8136f33eb63",
-   "0d6856c9f251228a5cfece17cea187e8167773d9",
-   "a996d6698f7cb0cdf92545659524e78530c4f931",
-   "8c7a0bea9c454ff8a7ca5583fc5a962d0dce869f",
-   "eaf819feb5e023adfbc8d4276afba0178091a9d8",
-   "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
-   "a4afe3f897ce98ae91de84f5a37057b1a6fe7449",
-   "975d2e7f36e91c2c049059810854ba852b997a4c",
-   "9ef6dca0990796de695bb51b359306aba84bdc2a"
-  ],
-  "lead_article_id": "437d922aba95645e3fc6d41c495c9c6790a2540f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35082143",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
-  "headline": "Manchester United player ratings vs Arsenal as three get 4/10 but Bruno Fernandes good",
-  "rewritten": false,
-  "description": "Man Utd will be bottom of the Premier League on Christmas Day after they were beaten 3-2 by Arsenal at the Emirates.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.005545,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-21T16:15:39Z",
   "pulse": [
    0,
    0,
@@ -1152,9 +1111,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004574,
+  "score": 0.002941,
   "first_seen": "2026-12-21T19:29:07Z",
   "last_updated": "2026-12-21T19:29:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
+  "article_ids": [
+   "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
+   "65cdc976a6d0cbecfaf9a20a6de4b3a9ffa3a646"
+  ],
+  "lead_article_id": "e4f1aa83de26e0a936b3793ac881cf38d56651c5",
+  "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Premier League: 10 talking points from the weekend’s action",
+  "headline": "Premier League: 10 talking points from the weekend’s action",
+  "rewritten": false,
+  "description": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt Latest table | Top scorers | Follow us over on TikTok Manchester United will be bottom of the table on…",
+  "outlets": [
+   "BBC Sport",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.002899,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-21T12:19:27Z",
   "pulse": [
    0,
    0,
@@ -1184,7 +1177,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00435,
+  "score": 0.002797,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
   "pulse": [
@@ -1216,7 +1209,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002871,
+  "score": 0.001846,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
   "pulse": [
@@ -1250,46 +1243,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002196,
+  "score": 0.001412,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T16:31:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7ae43dcd3073cdd07ea925de50a62d213da414fe",
-  "article_ids": [
-   "7ae43dcd3073cdd07ea925de50a62d213da414fe",
-   "fda37a58b8fa39585102b20375be51f2fdbcb8a8",
-   "95de50571a86bb34f7744a0a567aab2c111d4e26",
-   "fa61d050d7880641fd35f5e4a0208005f8909175"
-  ],
-  "lead_article_id": "7ae43dcd3073cdd07ea925de50a62d213da414fe",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/it-wont-happen-bruno-fernandes-35081754",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
-  "headline": "'It won't happen' - Bruno Fernandes comes out fighting after Manchester United defeat to Arsenal",
-  "rewritten": false,
-  "description": "Man Utd lost 3-2 to Arsenal in the Premier League on Sunday, slumping to the bottom of the Premier League table.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.001932,
-  "first_seen": "2026-12-17T13:00:38Z",
-  "last_updated": "2026-12-20T21:07:19Z",
   "pulse": [
    0,
    0,
@@ -1319,7 +1275,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001788,
+  "score": 0.00115,
   "first_seen": "2026-12-21T08:38:46Z",
   "last_updated": "2026-12-21T08:38:46Z",
   "pulse": [
@@ -1351,7 +1307,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001584,
+  "score": 0.001019,
   "first_seen": "2026-12-21T07:14:52Z",
   "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
@@ -1383,138 +1339,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001485,
+  "score": 0.000955,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "04df83e0e635b1f79c36d93a4555efb2e5e05e5a",
-  "article_ids": [
-   "04df83e0e635b1f79c36d93a4555efb2e5e05e5a",
-   "83a67da7c9ba7c050732b5b595b8a599b427c95d"
-  ],
-  "lead_article_id": "04df83e0e635b1f79c36d93a4555efb2e5e05e5a",
-  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/sir-jim-ratcliffe-watches-manchester-35082913",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Sir Jim Ratcliffe watches on as Manchester United slump to new low at Arsenal",
-  "headline": "Sir Jim Ratcliffe watches on as Manchester United slump to new low at Arsenal",
-  "rewritten": false,
-  "description": "The co-owner of the club has faced criticism from supporters",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001084,
-  "first_seen": "2026-12-16T12:52:35Z",
-  "last_updated": "2026-12-21T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7a045669185faeea980e869f01a459f735a651c4",
-  "article_ids": [
-   "7a045669185faeea980e869f01a459f735a651c4"
-  ],
-  "lead_article_id": "7a045669185faeea980e869f01a459f735a651c4",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cmwyyw54wvpgo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd fan: 'Something I never thought I'd say!'",
-  "headline": "Man Utd fan: 'Something I never thought I'd say!'",
-  "rewritten": false,
-  "description": "Manchester United fan Jay Motty faces seeing his side at the bottom of the Premier League at Christmas.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000757,
-  "first_seen": "2026-12-20T22:43:13Z",
-  "last_updated": "2026-12-20T22:43:13Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ca2690a9aa2c024c9d04798f96332936039dee5e",
-  "article_ids": [
-   "ca2690a9aa2c024c9d04798f96332936039dee5e"
-  ],
-  "lead_article_id": "ca2690a9aa2c024c9d04798f96332936039dee5e",
-  "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-  "headline": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
-  "rewritten": false,
-  "description": "Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange teams.",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000721,
-  "first_seen": "2026-12-20T22:10:03Z",
-  "last_updated": "2026-12-20T22:10:03Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c984b0014f25757a618409f85d9e947bd4c79c8d",
-  "article_ids": [
-   "c984b0014f25757a618409f85d9e947bd4c79c8d"
-  ],
-  "lead_article_id": "c984b0014f25757a618409f85d9e947bd4c79c8d",
-  "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Arsenal 3-2 Manchester United: Premier League – as it happened",
-  "headline": "Arsenal 3-2 Manchester United: Premier League – as it happened",
-  "rewritten": false,
-  "description": "Arsenal survived a spirited comeback by Manchester United, who will be bottom at Christmas Let’s illustrate that in another way. This is surreal, bordering on psychedelic.",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000573,
-  "first_seen": "2026-12-20T16:01:00Z",
-  "last_updated": "2026-12-20T19:30:37Z",
   "pulse": [
    0,
    0,
