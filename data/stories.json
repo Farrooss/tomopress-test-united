@@ -19,9 +19,73 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.267549,
+  "score": 1.090827,
   "first_seen": "2026-12-22T09:38:45Z",
   "last_updated": "2026-12-23T17:58:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d",
+  "article_ids": [
+   "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d"
+  ],
+  "lead_article_id": "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-stars-bring-christmas-35093040",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
+  "headline": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
+  "rewritten": false,
+  "description": "Players from Manchester United paid a festive visit to children at Royal Manchester Children's hospital",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.827571,
+  "first_seen": "2026-12-23T19:53:45Z",
+  "last_updated": "2026-12-23T19:53:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+  "article_ids": [
+   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a"
+  ],
+  "lead_article_id": "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/martinez-de-ligt-sesko-yoro-35099160",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+  "headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+  "rewritten": false,
+  "description": "Mauricio Pochettino will give the latest Manchester United team news on Boxing Day ahead of his side's clash with Nottingham Forest in the Premier League.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.804437,
+  "first_seen": "2026-12-23T18:54:51Z",
+  "last_updated": "2026-12-23T18:54:51Z",
   "pulse": [
    0,
    0,
@@ -53,73 +117,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.152379,
+  "score": 0.751445,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d",
-  "article_ids": [
-   "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d"
-  ],
-  "lead_article_id": "4bac0d4ff6093982fa1f2c9f9d7d1fa76f28c70d",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-stars-bring-christmas-35093040",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
-  "headline": "Manchester United stars bring Christmas cheer to poorly children facing festive season in hospital",
-  "rewritten": false,
-  "description": "Players from Manchester United paid a festive visit to children at Royal Manchester Children's hospital",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.961644,
-  "first_seen": "2026-12-23T19:53:45Z",
-  "last_updated": "2026-12-23T19:53:45Z",
-  "pulse": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
-  "article_ids": [
-   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a"
-  ],
-  "lead_article_id": "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/martinez-de-ligt-sesko-yoro-35099160",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
-  "headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
-  "rewritten": false,
-  "description": "Mauricio Pochettino will give the latest Manchester United team news on Boxing Day ahead of his side's clash with Nottingham Forest in the Premier League.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.934762,
-  "first_seen": "2026-12-23T18:54:51Z",
-  "last_updated": "2026-12-23T18:54:51Z",
   "pulse": [
    0,
    0,
@@ -150,7 +150,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.841833,
+  "score": 0.724465,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
   "pulse": [
@@ -182,7 +182,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.771729,
+  "score": 0.585866,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -214,7 +214,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.770542,
+  "score": 0.583165,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-23T12:13:29Z",
   "pulse": [
@@ -248,7 +248,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.675559,
+  "score": 0.502512,
   "first_seen": "2026-12-23T07:40:11Z",
   "last_updated": "2026-12-23T11:55:31Z",
   "pulse": [
@@ -280,9 +280,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.57968,
+  "score": 0.369454,
   "first_seen": "2026-12-23T06:57:24Z",
   "last_updated": "2026-12-23T06:57:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
+  "article_ids": [
+   "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
+   "b91fb6f7de26d3832aa5c14d2ada53d713368808"
+  ],
+  "lead_article_id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
+  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
+  "headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
+  "rewritten": false,
+  "description": "Man United fans are becoming increasingly worried about potentially being relegated",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.340216,
+  "first_seen": "2026-12-22T13:07:03Z",
+  "last_updated": "2026-12-23T15:50:16Z",
   "pulse": [
    0,
    0,
@@ -312,7 +345,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.510946,
+  "score": 0.325648,
   "first_seen": "2026-12-23T05:30:00Z",
   "last_updated": "2026-12-23T05:30:00Z",
   "pulse": [
@@ -344,42 +377,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.489284,
+  "score": 0.311842,
   "first_seen": "2026-12-23T05:00:00Z",
   "last_updated": "2026-12-23T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "article_ids": [
-   "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-   "b91fb6f7de26d3832aa5c14d2ada53d713368808"
-  ],
-  "lead_article_id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "rewritten": false,
-  "description": "Man United fans are becoming increasingly worried about potentially being relegated",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.395334,
-  "first_seen": "2026-12-22T13:07:03Z",
-  "last_updated": "2026-12-23T15:50:16Z",
   "pulse": [
    0,
    0,
@@ -412,7 +412,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.345095,
+  "score": 0.296982,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-23T14:43:20Z",
   "pulse": [
@@ -444,7 +444,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.272731,
+  "score": 0.173823,
   "first_seen": "2026-12-22T22:15:16Z",
   "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
@@ -476,7 +476,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.221825,
+  "score": 0.141379,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
   "pulse": [
@@ -508,7 +508,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.22007,
+  "score": 0.14026,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-22T19:46:42Z",
   "pulse": [
@@ -540,7 +540,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.172988,
+  "score": 0.110253,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-22T17:00:00Z",
   "pulse": [
@@ -574,7 +574,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.158282,
+  "score": 0.10088,
   "first_seen": "2026-12-21T19:10:44Z",
   "last_updated": "2026-12-22T10:12:36Z",
   "pulse": [
@@ -608,7 +608,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.127226,
+  "score": 0.081087,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-22T09:49:51Z",
   "pulse": [
@@ -640,7 +640,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.113855,
+  "score": 0.072565,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T12:10:20Z",
   "pulse": [
@@ -672,7 +672,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.111722,
+  "score": 0.071205,
   "first_seen": "2026-12-22T11:57:14Z",
   "last_updated": "2026-12-22T11:57:14Z",
   "pulse": [
@@ -704,7 +704,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.087194,
+  "score": 0.055573,
   "first_seen": "2026-12-22T09:05:35Z",
   "last_updated": "2026-12-22T09:05:35Z",
   "pulse": [
@@ -736,7 +736,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.086482,
+  "score": 0.055118,
   "first_seen": "2026-12-22T08:59:54Z",
   "last_updated": "2026-12-22T08:59:54Z",
   "pulse": [
@@ -777,7 +777,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.074688,
+  "score": 0.047602,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T13:00:00Z",
   "pulse": [
@@ -824,7 +824,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.027644,
+  "score": 0.017619,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T15:31:50Z",
   "pulse": [
@@ -856,7 +856,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026819,
+  "score": 0.017093,
   "first_seen": "2026-12-21T19:29:07Z",
   "last_updated": "2026-12-21T19:29:07Z",
   "pulse": [
@@ -888,7 +888,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025506,
+  "score": 0.016256,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
   "pulse": [
@@ -922,7 +922,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.023481,
+  "score": 0.014966,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-21T19:15:27Z",
   "pulse": [
@@ -954,7 +954,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016835,
+  "score": 0.01073,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
   "pulse": [
@@ -987,7 +987,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015738,
+  "score": 0.010031,
   "first_seen": "2026-12-18T10:58:14Z",
   "last_updated": "2026-12-22T05:00:00Z",
   "pulse": [
@@ -1021,7 +1021,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012875,
+  "score": 0.008206,
   "first_seen": "2026-12-21T00:00:44Z",
   "last_updated": "2026-12-21T16:31:05Z",
   "pulse": [
@@ -1054,7 +1054,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012431,
+  "score": 0.007923,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-21T12:54:57Z",
   "pulse": [
@@ -1092,7 +1092,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.011327,
+  "score": 0.007219,
   "first_seen": "2026-12-17T13:00:38Z",
   "last_updated": "2026-12-20T21:07:19Z",
   "pulse": [
@@ -1124,7 +1124,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010485,
+  "score": 0.006683,
   "first_seen": "2026-12-21T08:38:46Z",
   "last_updated": "2026-12-21T08:38:46Z",
   "pulse": [
@@ -1156,7 +1156,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009289,
+  "score": 0.00592,
   "first_seen": "2026-12-21T07:14:52Z",
   "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
@@ -1188,7 +1188,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008706,
+  "score": 0.005549,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
@@ -1221,7 +1221,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006355,
+  "score": 0.00405,
   "first_seen": "2026-12-16T12:52:35Z",
   "last_updated": "2026-12-21T05:00:00Z",
   "pulse": [
@@ -1253,7 +1253,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004437,
+  "score": 0.002828,
   "first_seen": "2026-12-20T22:43:13Z",
   "last_updated": "2026-12-20T22:43:13Z",
   "pulse": [
@@ -1289,7 +1289,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.004437,
+  "score": 0.002828,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-20T15:57:36Z",
   "pulse": [
@@ -1321,7 +1321,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004229,
+  "score": 0.002696,
   "first_seen": "2026-12-20T22:10:03Z",
   "last_updated": "2026-12-20T22:10:03Z",
   "pulse": [
@@ -1353,7 +1353,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002854,
+  "score": 0.001819,
   "first_seen": "2026-12-20T17:37:41Z",
   "last_updated": "2026-12-20T17:37:41Z",
   "pulse": [
@@ -1385,7 +1385,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002482,
+  "score": 0.001582,
   "first_seen": "2026-12-20T16:01:00Z",
   "last_updated": "2026-12-20T16:01:00Z",
   "pulse": [
@@ -1417,7 +1417,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002089,
+  "score": 0.001331,
   "first_seen": "2026-12-20T14:01:32Z",
   "last_updated": "2026-12-20T14:01:32Z",
   "pulse": [
