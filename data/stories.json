@@ -1,39 +1,5 @@
 [
  {
-  "id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
-  "article_ids": [
-   "966982f0bbc0b7451d0efa08db26676fee3f0876",
-   "840f8938df2f1aedfd8888b0a3abc23373d503ab"
-  ],
-  "lead_article_id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-announce-new-35091135",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
-  "headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
-  "rewritten": false,
-  "description": "Man Utd fans are keen to keep the spotlight on the club's ownership as they attempt to force a change.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.886393,
-  "first_seen": "2026-12-22T17:00:00Z",
-  "last_updated": "2026-12-24T10:18:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
   "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
   "article_ids": [
    "871e9dc4fded5d06ab81f63d43c26a31bb53d50c"
@@ -51,7 +17,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.871757,
+  "score": 0.771369,
   "first_seen": "2026-12-24T18:00:30Z",
   "last_updated": "2026-12-24T18:00:30Z",
   "pulse": [
@@ -83,7 +49,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.852845,
+  "score": 0.754634,
   "first_seen": "2026-12-24T17:14:56Z",
   "last_updated": "2026-12-24T17:14:56Z",
   "pulse": [
@@ -115,7 +81,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.775116,
+  "score": 0.645252,
   "first_seen": "2026-12-24T13:56:24Z",
   "last_updated": "2026-12-24T13:56:24Z",
   "pulse": [
@@ -147,7 +113,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.771871,
+  "score": 0.637181,
   "first_seen": "2026-12-24T13:47:41Z",
   "last_updated": "2026-12-24T13:47:41Z",
   "pulse": [
@@ -162,28 +128,61 @@
   ]
  },
  {
-  "id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+  "id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
   "article_ids": [
-   "7f3d34cb161e5779e321a3f55c48d27b8917a830",
-   "5693e162df211e561cf19638c9238e62a6c6ac89"
+   "966982f0bbc0b7451d0efa08db26676fee3f0876",
+   "840f8938df2f1aedfd8888b0a3abc23373d503ab"
   ],
-  "lead_article_id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd consider move for England striker Toney",
-  "headline": "Man Utd consider move for England striker Toney",
+  "lead_article_id": "966982f0bbc0b7451d0efa08db26676fee3f0876",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-fans-announce-new-35091135",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
+  "headline": "Manchester United fans announce new protest plan ahead of Nottingham Forest game",
   "rewritten": false,
-  "description": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+  "description": "Man Utd fans are keen to keep the spotlight on the club's ownership as they attempt to force a change.",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
+   "MEN - Manchester United FC",
+   "Stretty News"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.757619,
-  "first_seen": "2026-12-22T19:46:42Z",
-  "last_updated": "2026-12-24T08:05:23Z",
+  "score": 0.61408,
+  "first_seen": "2026-12-22T17:00:00Z",
+  "last_updated": "2026-12-24T10:18:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "625482e9512de9826ffdd21ffc308262f2a0512e",
+  "article_ids": [
+   "625482e9512de9826ffdd21ffc308262f2a0512e",
+   "08d0c026bf10dde91daa8c53e286722981b980b0"
+  ],
+  "lead_article_id": "625482e9512de9826ffdd21ffc308262f2a0512e",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-hard-new-man-35100500",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
+  "headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
+  "rewritten": false,
+  "description": "Manchester United are rock bottom of the Premier League at Christmas, and Mauricio Pochettino is doing all he can to rally his troops and turn things around",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.602723,
+  "first_seen": "2026-12-24T10:22:23Z",
+  "last_updated": "2026-12-24T14:32:35Z",
   "pulse": [
    0,
    0,
@@ -213,7 +212,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.736423,
+  "score": 0.553365,
   "first_seen": "2026-12-24T12:10:01Z",
   "last_updated": "2026-12-24T12:10:01Z",
   "pulse": [
@@ -245,7 +244,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.730949,
+  "score": 0.541117,
   "first_seen": "2026-12-24T11:54:31Z",
   "last_updated": "2026-12-24T11:54:31Z",
   "pulse": [
@@ -260,27 +259,28 @@
   ]
  },
  {
-  "id": "625482e9512de9826ffdd21ffc308262f2a0512e",
+  "id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
   "article_ids": [
-   "625482e9512de9826ffdd21ffc308262f2a0512e",
-   "08d0c026bf10dde91daa8c53e286722981b980b0"
+   "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+   "5693e162df211e561cf19638c9238e62a6c6ac89"
   ],
-  "lead_article_id": "625482e9512de9826ffdd21ffc308262f2a0512e",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettinos-hard-new-man-35100500",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
-  "headline": "Mauricio Pochettino's 'hard' new Man United rule changes as Michael Carrick regime scrapped",
+  "lead_article_id": "7f3d34cb161e5779e321a3f55c48d27b8917a830",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd consider move for England striker Toney",
+  "headline": "Man Utd consider move for England striker Toney",
   "rewritten": false,
-  "description": "Manchester United are rock bottom of the Premier League at Christmas, and Mauricio Pochettino is doing all he can to rally his troops and turn things around",
+  "description": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
   "outlets": [
+   "BBC Sport",
    "MEN - Manchester United FC"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.699241,
-  "first_seen": "2026-12-24T10:22:23Z",
-  "last_updated": "2026-12-24T14:32:35Z",
+  "score": 0.524867,
+  "first_seen": "2026-12-22T19:46:42Z",
+  "last_updated": "2026-12-24T08:05:23Z",
   "pulse": [
    0,
    0,
@@ -310,7 +310,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.65647,
+  "score": 0.454793,
   "first_seen": "2026-12-24T09:54:10Z",
   "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
@@ -342,7 +342,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.393642,
+  "score": 0.272709,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
   "pulse": [
@@ -376,7 +376,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.230192,
+  "score": 0.159474,
   "first_seen": "2026-12-22T09:38:45Z",
   "last_updated": "2026-12-23T17:58:55Z",
   "pulse": [
@@ -408,7 +408,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.195052,
+  "score": 0.13513,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
   "pulse": [
@@ -450,7 +450,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.189191,
+  "score": 0.131069,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-24T05:00:00Z",
   "pulse": [
@@ -482,7 +482,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.179148,
+  "score": 0.124111,
   "first_seen": "2026-12-23T18:54:51Z",
   "last_updated": "2026-12-23T18:54:51Z",
   "pulse": [
@@ -515,7 +515,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.154965,
+  "score": 0.107357,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
   "pulse": [
@@ -549,7 +549,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.129301,
+  "score": 0.089578,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
@@ -581,7 +581,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.10081,
+  "score": 0.06984,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -613,7 +613,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.100345,
+  "score": 0.069518,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-23T12:13:29Z",
   "pulse": [
@@ -645,7 +645,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.063572,
+  "score": 0.044042,
   "first_seen": "2026-12-23T06:57:24Z",
   "last_updated": "2026-12-23T06:57:24Z",
   "pulse": [
@@ -677,7 +677,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.056034,
+  "score": 0.03882,
   "first_seen": "2026-12-23T05:30:00Z",
   "last_updated": "2026-12-23T05:30:00Z",
   "pulse": [
@@ -720,7 +720,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.044498,
+  "score": 0.030828,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-23T11:55:31Z",
   "pulse": [
@@ -752,7 +752,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02991,
+  "score": 0.020721,
   "first_seen": "2026-12-22T22:15:16Z",
   "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
@@ -784,7 +784,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024327,
+  "score": 0.016853,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
   "pulse": [
@@ -818,7 +818,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022852,
+  "score": 0.015832,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-23T14:43:20Z",
   "pulse": [
@@ -852,43 +852,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.017358,
+  "score": 0.012026,
   "first_seen": "2026-12-21T19:10:44Z",
   "last_updated": "2026-12-22T10:12:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
-  "article_ids": [
-   "1b70ed66062c859fb1a02151e2cebaf0c6008631",
-   "5190aa5d867d20f34719a592fd0fd45a82312ec4"
-  ],
-  "lead_article_id": "1b70ed66062c859fb1a02151e2cebaf0c6008631",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd players need to acknowledge relegation battle - Rooney",
-  "headline": "Man Utd players need to acknowledge relegation battle - Rooney",
-  "rewritten": false,
-  "description": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under…",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.013953,
-  "first_seen": "2026-12-20T23:17:20Z",
-  "last_updated": "2026-12-22T09:49:51Z",
   "pulse": [
    0,
    0,
@@ -918,7 +884,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013552,
+  "score": 0.009389,
   "first_seen": "2026-12-22T13:07:03Z",
   "last_updated": "2026-12-22T13:07:03Z",
   "pulse": [
@@ -950,7 +916,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012486,
+  "score": 0.00865,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-22T12:10:20Z",
   "pulse": [
@@ -982,9 +948,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012252,
+  "score": 0.008488,
   "first_seen": "2026-12-22T11:57:14Z",
   "last_updated": "2026-12-22T11:57:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5190aa5d867d20f34719a592fd0fd45a82312ec4",
+  "article_ids": [
+   "5190aa5d867d20f34719a592fd0fd45a82312ec4"
+  ],
+  "lead_article_id": "5190aa5d867d20f34719a592fd0fd45a82312ec4",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rooney-keane-pochettino-35089035",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
+  "headline": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
+  "rewritten": false,
+  "description": "Manchester United have struggled for form in the Premier League this season, with Roy Keane and Wayne Rooney having their say on the state of the club",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.007062,
+  "first_seen": "2026-12-20T23:17:20Z",
+  "last_updated": "2026-12-22T09:49:51Z",
   "pulse": [
    0,
    0,
@@ -1014,7 +1012,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009562,
+  "score": 0.006625,
   "first_seen": "2026-12-22T09:05:35Z",
   "last_updated": "2026-12-22T09:05:35Z",
   "pulse": [
@@ -1046,7 +1044,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009484,
+  "score": 0.006571,
   "first_seen": "2026-12-22T08:59:54Z",
   "last_updated": "2026-12-22T08:59:54Z",
   "pulse": [
@@ -1079,7 +1077,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004215,
+  "score": 0.00292,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-22T05:00:00Z",
   "pulse": [
@@ -1111,7 +1109,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002941,
+  "score": 0.002038,
   "first_seen": "2026-12-21T19:29:07Z",
   "last_updated": "2026-12-21T19:29:07Z",
   "pulse": [
@@ -1145,7 +1143,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.002899,
+  "score": 0.002009,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-21T12:19:27Z",
   "pulse": [
@@ -1177,9 +1175,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002797,
+  "score": 0.001938,
   "first_seen": "2026-12-21T18:54:21Z",
   "last_updated": "2026-12-21T18:54:21Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d6a69adf6ce1f25ea0e2be992c0cb011df16c7b8",
+  "article_ids": [
+   "d6a69adf6ce1f25ea0e2be992c0cb011df16c7b8"
+  ],
+  "lead_article_id": "d6a69adf6ce1f25ea0e2be992c0cb011df16c7b8",
+  "url": "https://www.bbc.co.uk/sport/football/videos/c6wyy3z94gvgo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Softest of softest' - Commentators react to Maguire penalty call",
+  "headline": "'Softest of softest' - Commentators react to Maguire penalty call",
+  "rewritten": false,
+  "description": "Should Arsenal have been prepared for Harry Maguire to try and win a penalty for Manchester United?",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.001576,
+  "first_seen": "2026-12-21T00:00:44Z",
+  "last_updated": "2026-12-21T16:31:05Z",
   "pulse": [
    0,
    0,
@@ -1209,43 +1239,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001846,
+  "score": 0.001279,
   "first_seen": "2026-12-21T14:06:39Z",
   "last_updated": "2026-12-21T14:06:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3087846ed781f758419a2feb7779475dc38f11a6",
-  "article_ids": [
-   "3087846ed781f758419a2feb7779475dc38f11a6",
-   "04ef34a348e5c5166034e94691691a84daeceeb5",
-   "d6a69adf6ce1f25ea0e2be992c0cb011df16c7b8"
-  ],
-  "lead_article_id": "3087846ed781f758419a2feb7779475dc38f11a6",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-  "headline": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-  "rewritten": false,
-  "description": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was…",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001412,
-  "first_seen": "2026-12-21T00:00:44Z",
-  "last_updated": "2026-12-21T16:31:05Z",
   "pulse": [
    0,
    0,
@@ -1275,7 +1271,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00115,
+  "score": 0.000797,
   "first_seen": "2026-12-21T08:38:46Z",
   "last_updated": "2026-12-21T08:38:46Z",
   "pulse": [
@@ -1307,7 +1303,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001019,
+  "score": 0.000706,
   "first_seen": "2026-12-21T07:14:52Z",
   "last_updated": "2026-12-21T07:14:52Z",
   "pulse": [
@@ -1339,7 +1335,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000955,
+  "score": 0.000661,
   "first_seen": "2026-12-21T06:30:00Z",
   "last_updated": "2026-12-21T06:30:00Z",
   "pulse": [
