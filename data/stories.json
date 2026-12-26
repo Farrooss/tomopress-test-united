@@ -1,9 +1,152 @@
 [
  {
+  "id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
+  "article_ids": [
+   "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
+   "4d02c91cfe5a64d589f472aa5d5467ba2486c01f"
+  ],
+  "lead_article_id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-gave-manchester-united-35105598",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
+  "headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
+  "rewritten": false,
+  "description": "Man Utd spent Christmas Day at the foot of the Premier League table but Mauricio Pochettino was happy to give his squad the day off rather than calling them into Carrington",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.942084,
+  "first_seen": "2026-12-26T15:00:00Z",
+  "last_updated": "2026-12-26T15:29:27Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+  "article_ids": [
+   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
+   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+   "508b5e26e47e346959da42b0dabe55030a99e083",
+   "1dd3842f6e8cd4884d0326ddc448813375ea4156"
+  ],
+  "lead_article_id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-fernandez-35105858",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United receive positive answer as striker responds to transfer question",
+  "headline": "Man United receive positive answer as striker responds to transfer question",
+  "rewritten": false,
+  "description": "Manchester United are expected to be active in the January transfer marker with a forward among their priorities for Mauricio Pochettino's squad",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.838936,
+  "first_seen": "2026-12-26T10:33:20Z",
+  "last_updated": "2026-12-26T15:56:53Z",
+  "pulse": [
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ]
+ },
+ {
+  "id": "a8977a4b9f6ac00872589809b9da49147688e77f",
+  "article_ids": [
+   "a8977a4b9f6ac00872589809b9da49147688e77f",
+   "91332f1c47897089ae25a184c33908e6215649a6",
+   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+   "28b9e567d686be1681f96e816845f223d490bb2c",
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
+   "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6"
+  ],
+  "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
+  "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+  "headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+  "rewritten": false,
+  "description": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most…",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 1.04125,
+  "first_seen": "2026-12-22T09:38:45Z",
+  "last_updated": "2026-12-26T08:28:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
+  "article_ids": [
+   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62"
+  ],
+  "lead_article_id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
+  "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+  "headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+  "rewritten": false,
+  "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift…",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.971037,
+  "first_seen": "2026-12-26T15:14:46Z",
+  "last_updated": "2026-12-26T15:14:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
   "article_ids": [
    "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-   "d5467f6950a38262f0866b085d897772d192ab90"
+   "d5467f6950a38262f0866b085d897772d192ab90",
+   "81d8cbf4b916aed8201fe9eccd86a930f9c51629"
   ],
   "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
   "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
@@ -19,9 +162,41 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.164365,
+  "score": 0.96466,
   "first_seen": "2026-12-24T18:00:30Z",
-  "last_updated": "2026-12-26T04:00:00Z",
+  "last_updated": "2026-12-26T14:09:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "5928836f7a47e898c6bfb89fb183c3b1f3a4f725",
+  "article_ids": [
+   "5928836f7a47e898c6bfb89fb183c3b1f3a4f725"
+  ],
+  "lead_article_id": "5928836f7a47e898c6bfb89fb183c3b1f3a4f725",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-issue-statement-over-man-35105909",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Police issue statement over Man United protests ahead of first Old Trafford game after Carrington chaos",
+  "headline": "Police issue statement over Man United protests ahead of first Old Trafford game after Carrington chaos",
+  "rewritten": false,
+  "description": "Two officers were injured and an arrest was made after the team bus was stopped from leaving the training complex",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.890809,
+  "first_seen": "2026-12-26T12:15:37Z",
+  "last_updated": "2026-12-26T12:15:37Z",
   "pulse": [
    0,
    0,
@@ -51,9 +226,46 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.897383,
+  "score": 0.743468,
   "first_seen": "2026-12-26T06:00:00Z",
   "last_updated": "2026-12-26T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a6b7234f2c013f549f53d5147970400be62f92dd",
+  "article_ids": [
+   "a6b7234f2c013f549f53d5147970400be62f92dd",
+   "b91fb6f7de26d3832aa5c14d2ada53d713368808",
+   "186d7e9787b851c9b3eb6a9f18647e9131deb51b",
+   "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a"
+  ],
+  "lead_article_id": "a6b7234f2c013f549f53d5147970400be62f92dd",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+  "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+  "rewritten": false,
+  "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.380729,
+  "first_seen": "2026-12-11T05:00:00Z",
+  "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
    0,
    0,
@@ -83,43 +295,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.557246,
+  "score": 0.316885,
   "first_seen": "2026-12-25T19:00:00Z",
   "last_updated": "2026-12-25T19:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a6b7234f2c013f549f53d5147970400be62f92dd",
-  "article_ids": [
-   "a6b7234f2c013f549f53d5147970400be62f92dd",
-   "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a"
-  ],
-  "lead_article_id": "a6b7234f2c013f549f53d5147970400be62f92dd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "rewritten": false,
-  "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-  "outlets": [
-   "BBC Sport",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.556237,
-  "first_seen": "2026-12-23T06:57:24Z",
-  "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
    0,
    0,
@@ -149,7 +327,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.510996,
+  "score": 0.290585,
   "first_seen": "2026-12-25T18:00:00Z",
   "last_updated": "2026-12-25T18:00:00Z",
   "pulse": [
@@ -181,7 +359,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.429695,
+  "score": 0.244352,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -213,7 +391,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.429695,
+  "score": 0.244352,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -245,7 +423,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.394032,
+  "score": 0.224071,
   "first_seen": "2026-12-25T15:00:00Z",
   "last_updated": "2026-12-25T15:00:00Z",
   "pulse": [
@@ -277,7 +455,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.361329,
+  "score": 0.205474,
   "first_seen": "2026-12-25T14:00:00Z",
   "last_updated": "2026-12-25T14:00:00Z",
   "pulse": [
@@ -309,7 +487,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.33134,
+  "score": 0.188421,
   "first_seen": "2026-12-25T13:00:00Z",
   "last_updated": "2026-12-25T13:00:00Z",
   "pulse": [
@@ -341,7 +519,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.304895,
+  "score": 0.173382,
   "first_seen": "2026-12-25T12:02:24Z",
   "last_updated": "2026-12-25T12:02:24Z",
   "pulse": [
@@ -373,50 +551,13 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.30384,
+  "score": 0.172783,
   "first_seen": "2026-12-25T12:00:00Z",
   "last_updated": "2026-12-25T12:00:00Z",
   "pulse": [
    0,
    0,
    0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a8977a4b9f6ac00872589809b9da49147688e77f",
-  "article_ids": [
-   "a8977a4b9f6ac00872589809b9da49147688e77f",
-   "91332f1c47897089ae25a184c33908e6215649a6",
-   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
-   "28b9e567d686be1681f96e816845f223d490bb2c",
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53"
-  ],
-  "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
-  "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "rewritten": false,
-  "description": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most…",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.292819,
-  "first_seen": "2026-12-22T09:38:45Z",
-  "last_updated": "2026-12-26T08:27:06Z",
-  "pulse": [
-   0,
-   0,
-   1,
    0,
    0,
    0,
@@ -442,7 +583,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.255498,
+  "score": 0.145292,
   "first_seen": "2026-12-25T10:00:00Z",
   "last_updated": "2026-12-25T10:00:00Z",
   "pulse": [
@@ -474,7 +615,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.234293,
+  "score": 0.133234,
   "first_seen": "2026-12-25T09:00:00Z",
   "last_updated": "2026-12-25T09:00:00Z",
   "pulse": [
@@ -506,7 +647,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.215096,
+  "score": 0.122317,
   "first_seen": "2026-12-25T08:00:48Z",
   "last_updated": "2026-12-25T08:00:48Z",
   "pulse": [
@@ -538,7 +679,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.214848,
+  "score": 0.122176,
   "first_seen": "2026-12-25T08:00:00Z",
   "last_updated": "2026-12-25T08:00:00Z",
   "pulse": [
@@ -570,7 +711,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.205739,
+  "score": 0.116996,
   "first_seen": "2026-12-25T07:30:00Z",
   "last_updated": "2026-12-25T07:30:00Z",
   "pulse": [
@@ -602,7 +743,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.202389,
+  "score": 0.115091,
   "first_seen": "2026-12-25T07:18:38Z",
   "last_updated": "2026-12-25T07:18:38Z",
   "pulse": [
@@ -634,7 +775,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.180665,
+  "score": 0.102737,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -666,7 +807,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.180665,
+  "score": 0.102737,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -698,7 +839,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.173005,
+  "score": 0.098381,
   "first_seen": "2026-12-25T05:30:00Z",
   "last_updated": "2026-12-25T05:30:00Z",
   "pulse": [
@@ -730,7 +871,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.158646,
+  "score": 0.090216,
   "first_seen": "2026-12-25T04:30:00Z",
   "last_updated": "2026-12-25T04:30:00Z",
   "pulse": [
@@ -762,7 +903,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.15192,
+  "score": 0.086391,
   "first_seen": "2026-12-25T04:00:00Z",
   "last_updated": "2026-12-25T04:00:00Z",
   "pulse": [
@@ -780,6 +921,7 @@
   "id": "4161df23bde70df7fe8f6379519d704cceba3820",
   "article_ids": [
    "4161df23bde70df7fe8f6379519d704cceba3820",
+   "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
    "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
    "4db398119723c6ea8056bcb57a41d7bccac2d6ed"
   ],
@@ -796,7 +938,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.08404,
+  "score": 0.04779,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -828,7 +970,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.05985,
+  "score": 0.034034,
   "first_seen": "2026-12-24T17:14:56Z",
   "last_updated": "2026-12-24T17:14:56Z",
   "pulse": [
@@ -863,7 +1005,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.054844,
+  "score": 0.031188,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-25T05:00:00Z",
   "pulse": [
@@ -895,7 +1037,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.044932,
+  "score": 0.025551,
   "first_seen": "2026-12-24T13:56:24Z",
   "last_updated": "2026-12-24T13:56:24Z",
   "pulse": [
@@ -927,7 +1069,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.04437,
+  "score": 0.025232,
   "first_seen": "2026-12-24T13:47:41Z",
   "last_updated": "2026-12-24T13:47:41Z",
   "pulse": [
@@ -961,7 +1103,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.042761,
+  "score": 0.024317,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-24T10:18:41Z",
   "pulse": [
@@ -993,7 +1135,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038533,
+  "score": 0.021913,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-24T12:10:01Z",
   "pulse": [
@@ -1025,7 +1167,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.03768,
+  "score": 0.021427,
   "first_seen": "2026-12-24T11:54:31Z",
   "last_updated": "2026-12-24T11:54:31Z",
   "pulse": [
@@ -1059,43 +1201,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.036549,
+  "score": 0.020784,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-24T08:05:23Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "984b5c7056c1335677dd4b32310490d2cca66d6d",
-  "article_ids": [
-   "984b5c7056c1335677dd4b32310490d2cca66d6d",
-   "996cbc09a22b74bb2b3e5c247bf29ea1189588f4",
-   "8b40f8932d1529cbb437f2f5b1268d2e4a94c070"
-  ],
-  "lead_article_id": "984b5c7056c1335677dd4b32310490d2cca66d6d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-set-make-two-35090185",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United set to make two loan recalls in January transfer window",
-  "headline": "Manchester United set to make two loan recalls in January transfer window",
-  "rewritten": false,
-  "description": "Man Utd are planning to recall two young players from loans, with their spells away from Carrington not going to plan.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.028595,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-25T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -1125,7 +1233,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01899,
+  "score": 0.010799,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
   "pulse": [
@@ -1160,7 +1268,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014846,
+  "score": 0.008442,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
@@ -1192,7 +1300,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00941,
+  "score": 0.005351,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
   "pulse": [
@@ -1225,43 +1333,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007476,
+  "score": 0.004251,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "article_ids": [
-   "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-   "b91fb6f7de26d3832aa5c14d2ada53d713368808",
-   "186d7e9787b851c9b3eb6a9f18647e9131deb51b"
-  ],
-  "lead_article_id": "2408cb9f43e57b3eacbaa6a64ed42058bca34538",
-  "url": "https://www.manchestereveningnews.co.uk/news/uk-news/street-trader-pokes-fun-man-35090874",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "headline": "Street trader pokes fun at Man United crisis with 'Relegations' chocolate tubs",
-  "rewritten": false,
-  "description": "Man United fans are becoming increasingly worried about potentially being relegated",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.006545,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-24T05:00:00Z",
   "pulse": [
    0,
    0,
@@ -1293,7 +1367,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.006238,
+  "score": 0.003547,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
@@ -1325,7 +1399,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004863,
+  "score": 0.002766,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -1357,7 +1431,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002589,
+  "score": 0.001472,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-23T05:00:00Z",
   "pulse": [
@@ -1389,7 +1463,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001443,
+  "score": 0.000821,
   "first_seen": "2026-12-22T22:15:16Z",
   "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
@@ -1421,105 +1495,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001174,
+  "score": 0.000667,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "61cefc8dcabc856b8ddf5b1c1caa5727f05dab23",
-  "article_ids": [
-   "61cefc8dcabc856b8ddf5b1c1caa5727f05dab23"
-  ],
-  "lead_article_id": "61cefc8dcabc856b8ddf5b1c1caa5727f05dab23",
-  "url": "https://www.bbc.co.uk/news/videos/cmp3391y7yygo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Manchester United fans need to 'get behind' the players",
-  "headline": "Manchester United fans need to 'get behind' the players",
-  "rewritten": false,
-  "description": "Joe McGrath has a message for Manchester United fans this Christmas",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000591,
-  "first_seen": "2026-12-22T11:57:14Z",
-  "last_updated": "2026-12-22T11:57:14Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "565d507bf3736da81884b2877fef105389c460a8",
-  "article_ids": [
-   "565d507bf3736da81884b2877fef105389c460a8"
-  ],
-  "lead_article_id": "565d507bf3736da81884b2877fef105389c460a8",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Watkins has 'no interest' in Premier League return",
-  "headline": "Watkins has 'no interest' in Premier League return",
-  "rewritten": false,
-  "description": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000508,
-  "first_seen": "2026-12-21T19:10:44Z",
-  "last_updated": "2026-12-22T10:12:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5190aa5d867d20f34719a592fd0fd45a82312ec4",
-  "article_ids": [
-   "5190aa5d867d20f34719a592fd0fd45a82312ec4"
-  ],
-  "lead_article_id": "5190aa5d867d20f34719a592fd0fd45a82312ec4",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rooney-keane-pochettino-35089035",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
-  "headline": "Wayne Rooney picks sides in Roy Keane's row with Man United players - and fires huge dig",
-  "rewritten": false,
-  "description": "Manchester United have struggled for form in the Premier League this season, with Roy Keane and Wayne Rooney having their say on the state of the club",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000492,
-  "first_seen": "2026-12-20T23:17:20Z",
-  "last_updated": "2026-12-22T09:49:51Z",
   "pulse": [
    0,
    0,
