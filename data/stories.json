@@ -1,27 +1,59 @@
 [
  {
-  "id": "a6b7234f2c013f549f53d5147970400be62f92dd",
+  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
   "article_ids": [
-   "a6b7234f2c013f549f53d5147970400be62f92dd",
-   "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a"
+   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+   "d5467f6950a38262f0866b085d897772d192ab90"
   ],
-  "lead_article_id": "a6b7234f2c013f549f53d5147970400be62f92dd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
   "rewritten": false,
-  "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
   "outlets": [
-   "BBC Sport",
+   "MEN - Manchester United FC",
    "Manchester United | The Guardian"
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.891624,
-  "first_seen": "2026-12-23T06:57:24Z",
-  "last_updated": "2026-12-25T17:00:00Z",
+  "score": 1.164365,
+  "first_seen": "2026-12-24T18:00:30Z",
+  "last_updated": "2026-12-26T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ced083d036aecd05d747da053e8f8499bafa724a",
+  "article_ids": [
+   "ced083d036aecd05d747da053e8f8499bafa724a"
+  ],
+  "lead_article_id": "ced083d036aecd05d747da053e8f8499bafa724a",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+  "headline": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+  "rewritten": false,
+  "description": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.897383,
+  "first_seen": "2026-12-26T06:00:00Z",
+  "last_updated": "2026-12-26T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -51,9 +83,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.795787,
+  "score": 0.557246,
   "first_seen": "2026-12-25T19:00:00Z",
   "last_updated": "2026-12-25T19:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a6b7234f2c013f549f53d5147970400be62f92dd",
+  "article_ids": [
+   "a6b7234f2c013f549f53d5147970400be62f92dd",
+   "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a"
+  ],
+  "lead_article_id": "a6b7234f2c013f549f53d5147970400be62f92dd",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+  "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+  "rewritten": false,
+  "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+  "outlets": [
+   "BBC Sport",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.556237,
+  "first_seen": "2026-12-23T06:57:24Z",
+  "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
    0,
    0,
@@ -83,7 +149,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.773133,
+  "score": 0.510996,
   "first_seen": "2026-12-25T18:00:00Z",
   "last_updated": "2026-12-25T18:00:00Z",
   "pulse": [
@@ -115,7 +181,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.72974,
+  "score": 0.429695,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -147,7 +213,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.72974,
+  "score": 0.429695,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -179,7 +245,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.708966,
+  "score": 0.394032,
   "first_seen": "2026-12-25T15:00:00Z",
   "last_updated": "2026-12-25T15:00:00Z",
   "pulse": [
@@ -211,7 +277,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.653547,
+  "score": 0.361329,
   "first_seen": "2026-12-25T14:00:00Z",
   "last_updated": "2026-12-25T14:00:00Z",
   "pulse": [
@@ -243,43 +309,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.599305,
+  "score": 0.33134,
   "first_seen": "2026-12-25T13:00:00Z",
   "last_updated": "2026-12-25T13:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
-  "article_ids": [
-   "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
-   "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
-   "4db398119723c6ea8056bcb57a41d7bccac2d6ed"
-  ],
-  "lead_article_id": "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-35083299",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
-  "headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
-  "rewritten": false,
-  "description": "Manchester United sit bottom of the Premier League table on Christmas Day and need a busy January transfer window to drag themselves out of trouble",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.562706,
-  "first_seen": "2026-12-23T05:30:00Z",
-  "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
    0,
    0,
@@ -309,7 +341,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.551473,
+  "score": 0.304895,
   "first_seen": "2026-12-25T12:02:24Z",
   "last_updated": "2026-12-25T12:02:24Z",
   "pulse": [
@@ -341,13 +373,50 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.549565,
+  "score": 0.30384,
   "first_seen": "2026-12-25T12:00:00Z",
   "last_updated": "2026-12-25T12:00:00Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a8977a4b9f6ac00872589809b9da49147688e77f",
+  "article_ids": [
+   "a8977a4b9f6ac00872589809b9da49147688e77f",
+   "91332f1c47897089ae25a184c33908e6215649a6",
+   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+   "28b9e567d686be1681f96e816845f223d490bb2c",
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53"
+  ],
+  "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
+  "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+  "headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+  "rewritten": false,
+  "description": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most…",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.292819,
+  "first_seen": "2026-12-22T09:38:45Z",
+  "last_updated": "2026-12-26T08:27:06Z",
+  "pulse": [
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -373,7 +442,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.462128,
+  "score": 0.255498,
   "first_seen": "2026-12-25T10:00:00Z",
   "last_updated": "2026-12-25T10:00:00Z",
   "pulse": [
@@ -405,7 +474,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.423773,
+  "score": 0.234293,
   "first_seen": "2026-12-25T09:00:00Z",
   "last_updated": "2026-12-25T09:00:00Z",
   "pulse": [
@@ -437,7 +506,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.389051,
+  "score": 0.215096,
   "first_seen": "2026-12-25T08:00:48Z",
   "last_updated": "2026-12-25T08:00:48Z",
   "pulse": [
@@ -469,7 +538,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.388601,
+  "score": 0.214848,
   "first_seen": "2026-12-25T08:00:00Z",
   "last_updated": "2026-12-25T08:00:00Z",
   "pulse": [
@@ -501,7 +570,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.372126,
+  "score": 0.205739,
   "first_seen": "2026-12-25T07:30:00Z",
   "last_updated": "2026-12-25T07:30:00Z",
   "pulse": [
@@ -533,7 +602,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.366068,
+  "score": 0.202389,
   "first_seen": "2026-12-25T07:18:38Z",
   "last_updated": "2026-12-25T07:18:38Z",
   "pulse": [
@@ -565,7 +634,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.326774,
+  "score": 0.180665,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -597,7 +666,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.326774,
+  "score": 0.180665,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -629,7 +698,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.312919,
+  "score": 0.173005,
   "first_seen": "2026-12-25T05:30:00Z",
   "last_updated": "2026-12-25T05:30:00Z",
   "pulse": [
@@ -661,7 +730,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.286948,
+  "score": 0.158646,
   "first_seen": "2026-12-25T04:30:00Z",
   "last_updated": "2026-12-25T04:30:00Z",
   "pulse": [
@@ -693,7 +762,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.274783,
+  "score": 0.15192,
   "first_seen": "2026-12-25T04:00:00Z",
   "last_updated": "2026-12-25T04:00:00Z",
   "pulse": [
@@ -708,26 +777,28 @@
   ]
  },
  {
-  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "id": "4161df23bde70df7fe8f6379519d704cceba3820",
   "article_ids": [
-   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c"
+   "4161df23bde70df7fe8f6379519d704cceba3820",
+   "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
+   "4db398119723c6ea8056bcb57a41d7bccac2d6ed"
   ],
-  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "lead_article_id": "4161df23bde70df7fe8f6379519d704cceba3820",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United have given 7 stars January transfer green lights for £143million boost",
+  "headline": "Man United have given 7 stars January transfer green lights for £143million boost",
   "rewritten": false,
-  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
+  "description": "Manchester United will be in desperate need of reinforcements in the January transfer window and they could sanction seven exits to raise funds",
   "outlets": [
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.115615,
-  "first_seen": "2026-12-24T18:00:30Z",
-  "last_updated": "2026-12-24T18:00:30Z",
+  "score": 0.08404,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
    0,
    0,
@@ -757,7 +828,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.108253,
+  "score": 0.05985,
   "first_seen": "2026-12-24T17:14:56Z",
   "last_updated": "2026-12-24T17:14:56Z",
   "pulse": [
@@ -792,7 +863,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.099198,
+  "score": 0.054844,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-25T05:00:00Z",
   "pulse": [
@@ -824,7 +895,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.08127,
+  "score": 0.044932,
   "first_seen": "2026-12-24T13:56:24Z",
   "last_updated": "2026-12-24T13:56:24Z",
   "pulse": [
@@ -856,7 +927,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.080253,
+  "score": 0.04437,
   "first_seen": "2026-12-24T13:47:41Z",
   "last_updated": "2026-12-24T13:47:41Z",
   "pulse": [
@@ -890,9 +961,41 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.077344,
+  "score": 0.042761,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-24T10:18:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "93c23a90c9fc647414625b82cb41004a89753254",
+  "article_ids": [
+   "93c23a90c9fc647414625b82cb41004a89753254"
+  ],
+  "lead_article_id": "93c23a90c9fc647414625b82cb41004a89753254",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-receive-huge-team-35101681",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United receive huge team news boost ahead of Premier League clash",
+  "headline": "Manchester United receive huge team news boost ahead of Premier League clash",
+  "rewritten": false,
+  "description": "Man Utd have games against Nottingham Forest and Sunderland wedged between Christmas and New Year's Eve.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.038533,
+  "first_seen": "2026-12-23T12:13:29Z",
+  "last_updated": "2026-12-24T12:10:01Z",
   "pulse": [
    0,
    0,
@@ -922,7 +1025,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.068154,
+  "score": 0.03768,
   "first_seen": "2026-12-24T11:54:31Z",
   "last_updated": "2026-12-24T11:54:31Z",
   "pulse": [
@@ -956,7 +1059,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.066107,
+  "score": 0.036549,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-24T08:05:23Z",
   "pulse": [
@@ -971,27 +1074,28 @@
   ]
  },
  {
-  "id": "93c23a90c9fc647414625b82cb41004a89753254",
+  "id": "984b5c7056c1335677dd4b32310490d2cca66d6d",
   "article_ids": [
-   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
-   "93c23a90c9fc647414625b82cb41004a89753254"
+   "984b5c7056c1335677dd4b32310490d2cca66d6d",
+   "996cbc09a22b74bb2b3e5c247bf29ea1189588f4",
+   "8b40f8932d1529cbb437f2f5b1268d2e4a94c070"
   ],
-  "lead_article_id": "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/martinez-de-ligt-sesko-yoro-35099160",
+  "lead_article_id": "984b5c7056c1335677dd4b32310490d2cca66d6d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-set-make-two-35090185",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
-  "headline": "Martinez, De Ligt, Sesko, Yoro - Man United injury news and return dates before Nottingham Forest",
+  "original_headline": "Manchester United set to make two loan recalls in January transfer window",
+  "headline": "Manchester United set to make two loan recalls in January transfer window",
   "rewritten": false,
-  "description": "Mauricio Pochettino will give the latest Manchester United team news on Boxing Day ahead of his side's clash with Nottingham Forest in the Premier League.",
+  "description": "Man Utd are planning to recall two young players from loans, with their spells away from Carrington not going to plan.",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042346,
-  "first_seen": "2026-12-23T12:13:29Z",
-  "last_updated": "2026-12-24T12:10:01Z",
+  "score": 0.028595,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-25T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -1021,7 +1125,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034348,
+  "score": 0.01899,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
   "pulse": [
@@ -1036,28 +1140,29 @@
   ]
  },
  {
-  "id": "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
+  "id": "2931c13080f0afc97d781906530c7eac481d3d2f",
   "article_ids": [
-   "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
-   "91332f1c47897089ae25a184c33908e6215649a6"
+   "2931c13080f0afc97d781906530c7eac481d3d2f",
+   "c7d2f83ac3f2fe3eb4c00d429d5bdc90e1e0b38b",
+   "6c8990ba2666ca7d966b3b9eef9ad9a49af3d3ab",
+   "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54"
   ],
-  "lead_article_id": "575f3a01d50756d77bcca4795ed0c2bdef61ff46",
-  "url": "https://strettynews.com/2026/12/22/bottom-placed-united-host-a-forest-side-unbeaten-in-five-after-glasners-best-display",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Bottom-placed United host a Forest side unbeaten in five after Glasner’s best display",
-  "headline": "Bottom-placed United host a Forest side unbeaten in five after Glasner’s best display",
+  "lead_article_id": "2931c13080f0afc97d781906530c7eac481d3d2f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35093943",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
+  "headline": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
   "rewritten": false,
-  "description": "Nottingham Forest beat Everton 2-1 to arrive at Old Trafford unbeaten in five games, with Liam Delap expected to be fit.",
+  "description": "Manchester United are days away from the transfer window opening and may be forced to act for Mauricio Pochettino's side to march up the table",
   "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.020086,
-  "first_seen": "2026-12-22T09:38:45Z",
-  "last_updated": "2026-12-23T17:58:55Z",
+  "score": 0.014846,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
    0,
    0,
@@ -1087,7 +1192,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01702,
+  "score": 0.00941,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
   "pulse": [
@@ -1120,49 +1225,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013522,
+  "score": 0.007476,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
-  "article_ids": [
-   "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
-   "34a2faaed2756b61843992d56c70fbd998da272f",
-   "7e7edbbbe9c9019974d795cfceed0603aa3fd5f6",
-   "996cbc09a22b74bb2b3e5c247bf29ea1189588f4",
-   "4161df23bde70df7fe8f6379519d704cceba3820",
-   "2931c13080f0afc97d781906530c7eac481d3d2f",
-   "c7d2f83ac3f2fe3eb4c00d429d5bdc90e1e0b38b",
-   "6c8990ba2666ca7d966b3b9eef9ad9a49af3d3ab",
-   "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54"
-  ],
-  "lead_article_id": "ca67a3404601e3a7c5b1f0b26d06a7aee866b0a9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-transfer-news-pochettino-35084726",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "How Man United could line up after January as green light given for transfers worth £229m",
-  "headline": "How Man United could line up after January as green light given for transfers worth £229m",
-  "rewritten": false,
-  "description": "Manchester United are expected to have a hectic January transfer window as Mauricio Pochettino desperately tries to reverse years and years of decline",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.012794,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
    0,
    0,
@@ -1194,7 +1259,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011838,
+  "score": 0.006545,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-24T05:00:00Z",
   "pulse": [
@@ -1228,7 +1293,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.011282,
+  "score": 0.006238,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
@@ -1260,41 +1325,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008796,
+  "score": 0.004863,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a8977a4b9f6ac00872589809b9da49147688e77f",
-  "article_ids": [
-   "a8977a4b9f6ac00872589809b9da49147688e77f"
-  ],
-  "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
-  "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "rewritten": false,
-  "description": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.008756,
-  "first_seen": "2026-12-23T12:13:29Z",
-  "last_updated": "2026-12-23T12:13:29Z",
   "pulse": [
    0,
    0,
@@ -1324,7 +1357,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004682,
+  "score": 0.002589,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-23T05:00:00Z",
   "pulse": [
@@ -1356,7 +1389,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00261,
+  "score": 0.001443,
   "first_seen": "2026-12-22T22:15:16Z",
   "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
@@ -1388,41 +1421,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002123,
+  "score": 0.001174,
   "first_seen": "2026-12-22T19:52:12Z",
   "last_updated": "2026-12-22T19:52:12Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "984b5c7056c1335677dd4b32310490d2cca66d6d",
-  "article_ids": [
-   "984b5c7056c1335677dd4b32310490d2cca66d6d"
-  ],
-  "lead_article_id": "984b5c7056c1335677dd4b32310490d2cca66d6d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-set-make-two-35090185",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United set to make two loan recalls in January transfer window",
-  "headline": "Manchester United set to make two loan recalls in January transfer window",
-  "rewritten": false,
-  "description": "Man Utd are planning to recall two young players from loans, with their spells away from Carrington not going to plan.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00109,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-22T12:10:20Z",
   "pulse": [
    0,
    0,
@@ -1452,7 +1453,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001069,
+  "score": 0.000591,
   "first_seen": "2026-12-22T11:57:14Z",
   "last_updated": "2026-12-22T11:57:14Z",
   "pulse": [
@@ -1484,7 +1485,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000919,
+  "score": 0.000508,
   "first_seen": "2026-12-21T19:10:44Z",
   "last_updated": "2026-12-22T10:12:36Z",
   "pulse": [
@@ -1516,105 +1517,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000889,
+  "score": 0.000492,
   "first_seen": "2026-12-20T23:17:20Z",
   "last_updated": "2026-12-22T09:49:51Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9a20f7deb972ee61239f25f3d0ed62d07411b255",
-  "article_ids": [
-   "9a20f7deb972ee61239f25f3d0ed62d07411b255"
-  ],
-  "lead_article_id": "9a20f7deb972ee61239f25f3d0ed62d07411b255",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/ryan-giggs-surprised-manchester-united-35088610",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
-  "headline": "Ryan Giggs 'surprised' that Manchester United wonderkid isn't playing",
-  "rewritten": false,
-  "description": "Man Utd youngster Shea Lacey has made a positive impact when he has made appearances from the bench this season.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000834,
-  "first_seen": "2026-12-22T09:05:35Z",
-  "last_updated": "2026-12-22T09:05:35Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "232407ac9501c354ab2879b64c45ba3625e2e4dd",
-  "article_ids": [
-   "232407ac9501c354ab2879b64c45ba3625e2e4dd"
-  ],
-  "lead_article_id": "232407ac9501c354ab2879b64c45ba3625e2e4dd",
-  "url": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/wayne-rooney-heads-favourite-manchester-35088688",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Wayne Rooney heads to favourite Manchester restaurant with Coleen and kids after jungle victory",
-  "headline": "Wayne Rooney heads to favourite Manchester restaurant with Coleen and kids after jungle victory",
-  "rewritten": false,
-  "description": "Jungle king and queen Wayne and Coleen Rooney enjoyed a festive day out in Manchester with their kids Kai, Klay, Kit and Cass",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000828,
-  "first_seen": "2026-12-22T08:59:54Z",
-  "last_updated": "2026-12-22T08:59:54Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "184fa17f1fc052c150c4b213140aaae711fc0339",
-  "article_ids": [
-   "184fa17f1fc052c150c4b213140aaae711fc0339"
-  ],
-  "lead_article_id": "184fa17f1fc052c150c4b213140aaae711fc0339",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-statement-after-arsenal-35087082",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United statement after Arsenal will be put to the ultimate test this week",
-  "headline": "Manchester United statement after Arsenal will be put to the ultimate test this week",
-  "rewritten": false,
-  "description": "Man Utd delivered a much improved performance against Arsenal at the Emirates but now they have to back it up by winning two home games.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000585,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-22T05:00:00Z",
   "pulse": [
    0,
    0,
