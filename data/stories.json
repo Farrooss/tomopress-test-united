@@ -19,7 +19,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.526468,
+  "score": 1.031042,
   "first_seen": "2026-12-26T15:00:00Z",
   "last_updated": "2026-12-26T15:29:27Z",
   "pulse": [
@@ -51,7 +51,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.873478,
+  "score": 0.724917,
   "first_seen": "2026-12-26T19:55:04Z",
   "last_updated": "2026-12-26T19:55:04Z",
   "pulse": [
@@ -59,6 +59,45 @@
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "article_ids": [
+   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+   "d5467f6950a38262f0866b085d897772d192ab90",
+   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
+   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
+   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+   "3e56166820af8b077ba3327a70acc2bf91d209d3",
+   "cdf7654d31d7336011457e4ea7b4d8c325922ef8"
+  ],
+  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "rewritten": false,
+  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.62926,
+  "first_seen": "2026-12-24T18:00:30Z",
+  "last_updated": "2026-12-27T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
    0,
    0,
    0,
@@ -83,7 +122,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.794079,
+  "score": 0.572439,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
   "pulse": [
@@ -115,76 +154,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.778861,
+  "score": 0.540155,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-26T15:56:53Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-  "article_ids": [
-   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62"
-  ],
-  "lead_article_id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-  "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-  "headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-  "rewritten": false,
-  "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.76323,
-  "first_seen": "2026-12-26T15:14:46Z",
-  "last_updated": "2026-12-26T15:14:46Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-  "article_ids": [
-   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-   "d5467f6950a38262f0866b085d897772d192ab90",
-   "81d8cbf4b916aed8201fe9eccd86a930f9c51629"
-  ],
-  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-  "rewritten": false,
-  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.758218,
-  "first_seen": "2026-12-24T18:00:30Z",
-  "last_updated": "2026-12-26T14:09:00Z",
   "pulse": [
    0,
    0,
@@ -214,44 +186,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.686505,
+  "score": 0.392421,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-26T12:15:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-  "article_ids": [
-   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
-   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
-   "508b5e26e47e346959da42b0dabe55030a99e083"
-  ],
-  "lead_article_id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-fernandez-35105858",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United receive positive answer as striker responds to transfer question",
-  "headline": "Man United receive positive answer as striker responds to transfer question",
-  "rewritten": false,
-  "description": "Manchester United are expected to be active in the January transfer marker with a forward among their priorities for Mauricio Pochettino's squad",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.666534,
-  "first_seen": "2026-12-26T10:33:20Z",
-  "last_updated": "2026-12-26T14:31:05Z",
   "pulse": [
    0,
    0,
@@ -270,7 +207,6 @@
    "91332f1c47897089ae25a184c33908e6215649a6",
    "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
    "28b9e567d686be1681f96e816845f223d490bb2c",
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
    "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6"
   ],
   "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
@@ -288,7 +224,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.645003,
+  "score": 0.368697,
   "first_seen": "2026-12-22T09:38:45Z",
   "last_updated": "2026-12-26T08:28:45Z",
   "pulse": [
@@ -320,7 +256,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.399096,
+  "score": 0.228132,
   "first_seen": "2026-12-26T06:00:00Z",
   "last_updated": "2026-12-26T06:00:00Z",
   "pulse": [
@@ -335,29 +271,66 @@
   ]
  },
  {
-  "id": "a6b7234f2c013f549f53d5147970400be62f92dd",
+  "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
   "article_ids": [
-   "a6b7234f2c013f549f53d5147970400be62f92dd",
+   "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
+   "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
+   "4db398119723c6ea8056bcb57a41d7bccac2d6ed",
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
+   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
+   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+   "508b5e26e47e346959da42b0dabe55030a99e083"
+  ],
+  "lead_article_id": "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-35083299",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
+  "headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
+  "rewritten": false,
+  "description": "Manchester United sit bottom of the Premier League table on Christmas Day and need a busy January transfer window to drag themselves out of trouble",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.192035,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-26T14:31:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b91fb6f7de26d3832aa5c14d2ada53d713368808",
+  "article_ids": [
    "b91fb6f7de26d3832aa5c14d2ada53d713368808",
    "186d7e9787b851c9b3eb6a9f18647e9131deb51b",
    "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a"
   ],
-  "lead_article_id": "a6b7234f2c013f549f53d5147970400be62f92dd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+  "lead_article_id": "b91fb6f7de26d3832aa5c14d2ada53d713368808",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-premier-league-relegation-35097831",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United told relegation moment of no return - and it's sooner than feared",
+  "headline": "Man United told relegation moment of no return - and it's sooner than feared",
   "rewritten": false,
-  "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+  "description": "Manchester United are in deep trouble as they head into the festive period with the club sitting bottom of the Premier League",
   "outlets": [
-   "BBC Sport",
    "MEN - Manchester United FC",
    "Manchester United | The Guardian"
   ],
-  "outlet_count": 3,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.184874,
+  "score": 0.091843,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -389,7 +362,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.153872,
+  "score": 0.087957,
   "first_seen": "2026-12-25T19:00:00Z",
   "last_updated": "2026-12-25T19:00:00Z",
   "pulse": [
@@ -421,7 +394,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.141102,
+  "score": 0.080657,
   "first_seen": "2026-12-25T18:00:00Z",
   "last_updated": "2026-12-25T18:00:00Z",
   "pulse": [
@@ -453,7 +426,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.118652,
+  "score": 0.067824,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -485,7 +458,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.118652,
+  "score": 0.067824,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -517,7 +490,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.108804,
+  "score": 0.062195,
   "first_seen": "2026-12-25T15:00:00Z",
   "last_updated": "2026-12-25T15:00:00Z",
   "pulse": [
@@ -549,7 +522,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.099774,
+  "score": 0.057033,
   "first_seen": "2026-12-25T14:00:00Z",
   "last_updated": "2026-12-25T14:00:00Z",
   "pulse": [
@@ -581,7 +554,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.091493,
+  "score": 0.052299,
   "first_seen": "2026-12-25T13:00:00Z",
   "last_updated": "2026-12-25T13:00:00Z",
   "pulse": [
@@ -613,7 +586,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.084191,
+  "score": 0.048125,
   "first_seen": "2026-12-25T12:02:24Z",
   "last_updated": "2026-12-25T12:02:24Z",
   "pulse": [
@@ -645,7 +618,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.0839,
+  "score": 0.047959,
   "first_seen": "2026-12-25T12:00:00Z",
   "last_updated": "2026-12-25T12:00:00Z",
   "pulse": [
@@ -677,7 +650,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.070551,
+  "score": 0.040328,
   "first_seen": "2026-12-25T10:00:00Z",
   "last_updated": "2026-12-25T10:00:00Z",
   "pulse": [
@@ -709,7 +682,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.064695,
+  "score": 0.036981,
   "first_seen": "2026-12-25T09:00:00Z",
   "last_updated": "2026-12-25T09:00:00Z",
   "pulse": [
@@ -741,7 +714,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.059395,
+  "score": 0.033951,
   "first_seen": "2026-12-25T08:00:48Z",
   "last_updated": "2026-12-25T08:00:48Z",
   "pulse": [
@@ -773,7 +746,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.059326,
+  "score": 0.033912,
   "first_seen": "2026-12-25T08:00:00Z",
   "last_updated": "2026-12-25T08:00:00Z",
   "pulse": [
@@ -805,7 +778,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.056811,
+  "score": 0.032474,
   "first_seen": "2026-12-25T07:30:00Z",
   "last_updated": "2026-12-25T07:30:00Z",
   "pulse": [
@@ -837,7 +810,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.055886,
+  "score": 0.031946,
   "first_seen": "2026-12-25T07:18:38Z",
   "last_updated": "2026-12-25T07:18:38Z",
   "pulse": [
@@ -869,7 +842,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.049887,
+  "score": 0.028516,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -901,7 +874,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.049887,
+  "score": 0.028516,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -933,7 +906,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.047772,
+  "score": 0.027307,
   "first_seen": "2026-12-25T05:30:00Z",
   "last_updated": "2026-12-25T05:30:00Z",
   "pulse": [
@@ -965,7 +938,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043807,
+  "score": 0.025041,
   "first_seen": "2026-12-25T04:30:00Z",
   "last_updated": "2026-12-25T04:30:00Z",
   "pulse": [
@@ -997,44 +970,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.04195,
+  "score": 0.023979,
   "first_seen": "2026-12-25T04:00:00Z",
   "last_updated": "2026-12-25T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4161df23bde70df7fe8f6379519d704cceba3820",
-  "article_ids": [
-   "4161df23bde70df7fe8f6379519d704cceba3820",
-   "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
-   "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
-   "4db398119723c6ea8056bcb57a41d7bccac2d6ed"
-  ],
-  "lead_article_id": "4161df23bde70df7fe8f6379519d704cceba3820",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United have given 7 stars January transfer green lights for £143million boost",
-  "headline": "Man United have given 7 stars January transfer green lights for £143million boost",
-  "rewritten": false,
-  "description": "Manchester United will be in desperate need of reinforcements in the January transfer window and they could sanction seven exits to raise funds",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.023206,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
    0,
    0,
@@ -1064,7 +1002,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.016526,
+  "score": 0.009447,
   "first_seen": "2026-12-24T17:14:56Z",
   "last_updated": "2026-12-24T17:14:56Z",
   "pulse": [
@@ -1099,7 +1037,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015144,
+  "score": 0.008657,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-25T05:00:00Z",
   "pulse": [
@@ -1131,7 +1069,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012407,
+  "score": 0.007092,
   "first_seen": "2026-12-24T13:56:24Z",
   "last_updated": "2026-12-24T13:56:24Z",
   "pulse": [
@@ -1163,7 +1101,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012252,
+  "score": 0.007003,
   "first_seen": "2026-12-24T13:47:41Z",
   "last_updated": "2026-12-24T13:47:41Z",
   "pulse": [
@@ -1195,7 +1133,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01064,
+  "score": 0.006082,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-24T12:10:01Z",
   "pulse": [
@@ -1227,7 +1165,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010405,
+  "score": 0.005948,
   "first_seen": "2026-12-24T11:54:31Z",
   "last_updated": "2026-12-24T11:54:31Z",
   "pulse": [
@@ -1259,7 +1197,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00906,
+  "score": 0.005179,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-24T10:18:41Z",
   "pulse": [
@@ -1291,7 +1229,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007474,
+  "score": 0.004272,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-24T08:05:23Z",
   "pulse": [
@@ -1323,7 +1261,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005244,
+  "score": 0.002997,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
   "pulse": [
@@ -1358,7 +1296,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004099,
+  "score": 0.002343,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
@@ -1390,7 +1328,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002598,
+  "score": 0.001485,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
   "pulse": [
@@ -1423,7 +1361,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002064,
+  "score": 0.00118,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
   "pulse": [
@@ -1455,7 +1393,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001343,
+  "score": 0.000768,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -1487,41 +1425,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001069,
+  "score": 0.000611,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
-  "article_ids": [
-   "055e422019f5a43b7b0036f8a1ff28f0a8c9db81"
-  ],
-  "lead_article_id": "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-season-35089144",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
-  "headline": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
-  "rewritten": false,
-  "description": "Man Utd have taken 11 points from 16 Premier League games, meaning they will spend Christmas Day at the bottom of the table.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000715,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-23T05:00:00Z",
   "pulse": [
    0,
    0,

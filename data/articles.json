@@ -1,5 +1,57 @@
 [
  {
+  "id": "2f65ee35c023f68fad3ed9333e9ddf99eee3b996",
+  "url": "https://thepeoplesperson.com/2026/12/27/lloyd-kelly-offered-to-man-united-as-juventus-lower-price-326191",
+  "title": "Glorious opportunity for United to sign ex-Bournemouth star for less than his release clause - Fabrizio Romano",
+  "summary": "Fabrizio Romano says Juventus defender Lloyd Kelly has been offered to Manchester United ahead of the January transfer window.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-27T06:00:55Z",
+  "fetched": "2026-12-27T07:03:22.204098Z"
+ },
+ {
+  "id": "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/how-manchester-united-should-line-35099825",
+  "title": "How Manchester United should line up vs Nottingham Forest in Premier League fixture",
+  "summary": "Man Utd play Nottingham Forest in the Premier League this evening, so our writers have shared their preferred starting XIs.",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T06:00:00Z",
+  "fetched": "2026-12-27T07:03:22.204098Z"
+ },
+ {
+  "id": "3e56166820af8b077ba3327a70acc2bf91d209d3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-predicted-line-up-35098178",
+  "title": "Manchester United predicted line-up vs Nottingham Forest as Maurico Pochettino makes striker U-turn",
+  "summary": "Man United will hope to give their survival chances a boost today as they face Nottingham Forest at Old Trafford.",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T05:00:00Z",
+  "fetched": "2026-12-27T07:03:22.204098Z"
+ },
+ {
+  "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/baleba-yoro-sesko-de-ligt-35097555",
+  "title": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
+  "summary": "Man United face Nottingham Forest today knowing they need a win to boost their Premier League survival chances.",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-27T04:00:00Z",
+  "fetched": "2026-12-27T07:03:22.204098Z"
+ },
+ {
   "id": "a2d09e9e98e62399c1ace425f81d76e001bd442f",
   "url": "https://thepeoplesperson.com/2026/12/26/man-united-risk-losing-leicester-citys-louis-page-to-rivals-326189",
   "title": "United could miss out on long-term target as Liverpool and Chelsea plan January hijack - report",
@@ -1625,19 +1677,6 @@
   "fetched": "2026-12-23T07:07:35.608437Z"
  },
  {
-  "id": "a6b7234f2c013f549f53d5147970400be62f92dd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
-  "title": "'What happened to us can happen today' - Man Utd's relegation warning",
-  "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-  "source_id": "bbc-sport",
-  "source_name": "BBC Sport",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-23T06:57:24Z",
-  "fetched": "2026-12-23T07:07:35.608437Z"
- },
- {
   "id": "950fa8a2e7aec2e2c4c2a868896cc705308733d7",
   "url": "https://thepeoplesperson.com/2026/12/23/ivan-toney-open-to-man-united-january-transfer-move-325916",
   "title": "United target with 31 g/a this season open to January Old Trafford move – Sky Sports",
@@ -1661,32 +1700,6 @@
   "kind": "blog",
   "topics": [],
   "published": "2026-12-23T06:00:38Z",
-  "fetched": "2026-12-23T07:07:35.608437Z"
- },
- {
-  "id": "4161df23bde70df7fe8f6379519d704cceba3820",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-window-amad-35093786",
-  "title": "Man United have given 7 stars January transfer green lights for £143million boost",
-  "summary": "Manchester United will be in desperate need of reinforcements in the January transfer window and they could sanction seven exits to raise funds",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-23T05:30:00Z",
-  "fetched": "2026-12-23T07:07:35.608437Z"
- },
- {
-  "id": "055e422019f5a43b7b0036f8a1ff28f0a8c9db81",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-season-35089144",
-  "title": "Manchester United player ratings of the season so far with four 2/10s but two bright sparks",
-  "summary": "Man Utd have taken 11 points from 16 Premier League games, meaning they will spend Christmas Day at the bottom of the table.",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-23T05:00:00Z",
   "fetched": "2026-12-23T07:07:35.608437Z"
  },
  {
