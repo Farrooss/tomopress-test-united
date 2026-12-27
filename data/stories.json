@@ -19,7 +19,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.704292,
+  "score": 1.526468,
   "first_seen": "2026-12-26T15:00:00Z",
   "last_updated": "2026-12-26T15:29:27Z",
   "pulse": [
@@ -51,48 +51,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.975233,
+  "score": 0.873478,
   "first_seen": "2026-12-26T19:55:04Z",
   "last_updated": "2026-12-26T19:55:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a8977a4b9f6ac00872589809b9da49147688e77f",
-  "article_ids": [
-   "a8977a4b9f6ac00872589809b9da49147688e77f",
-   "91332f1c47897089ae25a184c33908e6215649a6",
-   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
-   "28b9e567d686be1681f96e816845f223d490bb2c",
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
-   "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6"
-  ],
-  "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
-  "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "rewritten": false,
-  "description": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most…",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.897698,
-  "first_seen": "2026-12-22T09:38:45Z",
-  "last_updated": "2026-12-26T08:28:45Z",
   "pulse": [
    0,
    0,
@@ -122,7 +83,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.886584,
+  "score": 0.794079,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
   "pulse": [
@@ -154,7 +115,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.869594,
+  "score": 0.778861,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-26T15:56:53Z",
   "pulse": [
@@ -186,7 +147,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.852142,
+  "score": 0.76323,
   "first_seen": "2026-12-26T15:14:46Z",
   "last_updated": "2026-12-26T15:14:46Z",
   "pulse": [
@@ -221,7 +182,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.846546,
+  "score": 0.758218,
   "first_seen": "2026-12-24T18:00:30Z",
   "last_updated": "2026-12-26T14:09:00Z",
   "pulse": [
@@ -253,7 +214,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.781737,
+  "score": 0.686505,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-26T12:15:37Z",
   "pulse": [
@@ -288,9 +249,48 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.744181,
+  "score": 0.666534,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-26T14:31:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a8977a4b9f6ac00872589809b9da49147688e77f",
+  "article_ids": [
+   "a8977a4b9f6ac00872589809b9da49147688e77f",
+   "91332f1c47897089ae25a184c33908e6215649a6",
+   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+   "28b9e567d686be1681f96e816845f223d490bb2c",
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
+   "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6"
+  ],
+  "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
+  "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+  "headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+  "rewritten": false,
+  "description": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most…",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.645003,
+  "first_seen": "2026-12-22T09:38:45Z",
+  "last_updated": "2026-12-26T08:28:45Z",
   "pulse": [
    0,
    0,
@@ -320,7 +320,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.555451,
+  "score": 0.399096,
   "first_seen": "2026-12-26T06:00:00Z",
   "last_updated": "2026-12-26T06:00:00Z",
   "pulse": [
@@ -357,7 +357,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.257303,
+  "score": 0.184874,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -389,7 +389,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.214156,
+  "score": 0.153872,
   "first_seen": "2026-12-25T19:00:00Z",
   "last_updated": "2026-12-25T19:00:00Z",
   "pulse": [
@@ -421,7 +421,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.196382,
+  "score": 0.141102,
   "first_seen": "2026-12-25T18:00:00Z",
   "last_updated": "2026-12-25T18:00:00Z",
   "pulse": [
@@ -453,7 +453,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.165137,
+  "score": 0.118652,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -485,7 +485,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.165137,
+  "score": 0.118652,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -517,7 +517,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.151431,
+  "score": 0.108804,
   "first_seen": "2026-12-25T15:00:00Z",
   "last_updated": "2026-12-25T15:00:00Z",
   "pulse": [
@@ -549,7 +549,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.138863,
+  "score": 0.099774,
   "first_seen": "2026-12-25T14:00:00Z",
   "last_updated": "2026-12-25T14:00:00Z",
   "pulse": [
@@ -581,7 +581,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.127338,
+  "score": 0.091493,
   "first_seen": "2026-12-25T13:00:00Z",
   "last_updated": "2026-12-25T13:00:00Z",
   "pulse": [
@@ -613,7 +613,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.117175,
+  "score": 0.084191,
   "first_seen": "2026-12-25T12:02:24Z",
   "last_updated": "2026-12-25T12:02:24Z",
   "pulse": [
@@ -645,7 +645,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.116769,
+  "score": 0.0839,
   "first_seen": "2026-12-25T12:00:00Z",
   "last_updated": "2026-12-25T12:00:00Z",
   "pulse": [
@@ -677,7 +677,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.098191,
+  "score": 0.070551,
   "first_seen": "2026-12-25T10:00:00Z",
   "last_updated": "2026-12-25T10:00:00Z",
   "pulse": [
@@ -709,7 +709,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.090041,
+  "score": 0.064695,
   "first_seen": "2026-12-25T09:00:00Z",
   "last_updated": "2026-12-25T09:00:00Z",
   "pulse": [
@@ -741,7 +741,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.082664,
+  "score": 0.059395,
   "first_seen": "2026-12-25T08:00:48Z",
   "last_updated": "2026-12-25T08:00:48Z",
   "pulse": [
@@ -773,7 +773,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.082568,
+  "score": 0.059326,
   "first_seen": "2026-12-25T08:00:00Z",
   "last_updated": "2026-12-25T08:00:00Z",
   "pulse": [
@@ -805,7 +805,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.079068,
+  "score": 0.056811,
   "first_seen": "2026-12-25T07:30:00Z",
   "last_updated": "2026-12-25T07:30:00Z",
   "pulse": [
@@ -837,7 +837,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.07778,
+  "score": 0.055886,
   "first_seen": "2026-12-25T07:18:38Z",
   "last_updated": "2026-12-25T07:18:38Z",
   "pulse": [
@@ -869,7 +869,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.069431,
+  "score": 0.049887,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -901,7 +901,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.069431,
+  "score": 0.049887,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -933,7 +933,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.066488,
+  "score": 0.047772,
   "first_seen": "2026-12-25T05:30:00Z",
   "last_updated": "2026-12-25T05:30:00Z",
   "pulse": [
@@ -965,7 +965,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.06097,
+  "score": 0.043807,
   "first_seen": "2026-12-25T04:30:00Z",
   "last_updated": "2026-12-25T04:30:00Z",
   "pulse": [
@@ -997,7 +997,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.058385,
+  "score": 0.04195,
   "first_seen": "2026-12-25T04:00:00Z",
   "last_updated": "2026-12-25T04:00:00Z",
   "pulse": [
@@ -1032,7 +1032,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.032297,
+  "score": 0.023206,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -1064,7 +1064,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.023001,
+  "score": 0.016526,
   "first_seen": "2026-12-24T17:14:56Z",
   "last_updated": "2026-12-24T17:14:56Z",
   "pulse": [
@@ -1099,7 +1099,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.021077,
+  "score": 0.015144,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-25T05:00:00Z",
   "pulse": [
@@ -1131,7 +1131,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017268,
+  "score": 0.012407,
   "first_seen": "2026-12-24T13:56:24Z",
   "last_updated": "2026-12-24T13:56:24Z",
   "pulse": [
@@ -1163,7 +1163,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017052,
+  "score": 0.012252,
   "first_seen": "2026-12-24T13:47:41Z",
   "last_updated": "2026-12-24T13:47:41Z",
   "pulse": [
@@ -1195,7 +1195,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014809,
+  "score": 0.01064,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-24T12:10:01Z",
   "pulse": [
@@ -1227,7 +1227,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014481,
+  "score": 0.010405,
   "first_seen": "2026-12-24T11:54:31Z",
   "last_updated": "2026-12-24T11:54:31Z",
   "pulse": [
@@ -1259,7 +1259,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01261,
+  "score": 0.00906,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-24T10:18:41Z",
   "pulse": [
@@ -1291,7 +1291,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010402,
+  "score": 0.007474,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-24T08:05:23Z",
   "pulse": [
@@ -1323,7 +1323,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007298,
+  "score": 0.005244,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
   "pulse": [
@@ -1358,7 +1358,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005705,
+  "score": 0.004099,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
@@ -1390,7 +1390,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003616,
+  "score": 0.002598,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
   "pulse": [
@@ -1423,7 +1423,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002873,
+  "score": 0.002064,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
   "pulse": [
@@ -1455,7 +1455,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001869,
+  "score": 0.001343,
   "first_seen": "2026-12-23T12:16:41Z",
   "last_updated": "2026-12-23T12:16:41Z",
   "pulse": [
@@ -1487,7 +1487,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001488,
+  "score": 0.001069,
   "first_seen": "2026-12-22T16:35:54Z",
   "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
@@ -1519,41 +1519,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.000995,
+  "score": 0.000715,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-23T05:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9445e347ab825dd02c304d3f161aac6ee3f4c639",
-  "article_ids": [
-   "9445e347ab825dd02c304d3f161aac6ee3f4c639"
-  ],
-  "lead_article_id": "9445e347ab825dd02c304d3f161aac6ee3f4c639",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/paul-scholes-united-striker-transfer-35093764",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
-  "headline": "Paul Scholes urges Man United to finally sign striker, 38, who agreed to join before",
-  "rewritten": false,
-  "description": "Manchester United sorely need a proven goalscorer and Paul Scholes reckons he knows just the short-term signing for Mauricio Pochettino",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000555,
-  "first_seen": "2026-12-22T22:15:16Z",
-  "last_updated": "2026-12-22T22:15:16Z",
   "pulse": [
    0,
    0,
