@@ -1,5 +1,107 @@
 [
  {
+  "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+  "article_ids": [
+   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+   "3e56166820af8b077ba3327a70acc2bf91d209d3",
+   "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
+   "c2d3825f79c9dd184f52b15bcb67c9b21720a1e4",
+   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f"
+  ],
+  "lead_article_id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/baleba-yoro-sesko-de-ligt-35097555",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
+  "headline": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
+  "rewritten": false,
+  "description": "Man United face Nottingham Forest today knowing they need a win to boost their Premier League survival chances.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.553228,
+  "first_seen": "2026-12-24T18:00:30Z",
+  "last_updated": "2026-12-27T14:14:32Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "b14356b90c8e544500fe3f64e3e11b9892fef301",
+  "article_ids": [
+   "b14356b90c8e544500fe3f64e3e11b9892fef301"
+  ],
+  "lead_article_id": "b14356b90c8e544500fe3f64e3e11b9892fef301",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-fans-stage-protest-35108937",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United fans to stage protest at Old Trafford today for first home game since blocking team coach",
+  "headline": "Manchester United fans to stage protest at Old Trafford today for first home game since blocking team coach",
+  "rewritten": false,
+  "description": "Supporters are planning to hold aloft green and gold placards in protest",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.974894,
+  "first_seen": "2026-12-27T13:34:22Z",
+  "last_updated": "2026-12-27T13:34:22Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "68b12e6c79397ba8523836adb3c90b8d7fa5d810",
+  "article_ids": [
+   "68b12e6c79397ba8523836adb3c90b8d7fa5d810"
+  ],
+  "lead_article_id": "68b12e6c79397ba8523836adb3c90b8d7fa5d810",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/major-changes-coming-trafford-2027-35071207",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "All the major changes coming to Trafford in 2027 and beyond",
+  "headline": "All the major changes coming to Trafford in 2027 and beyond",
+  "rewritten": false,
+  "description": "A 'once-in-a-generation' regeneration project, Man U's new stadium, 'one of the biggest' wellbeing resorts in the world and thousands upon thousands of new homes",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.814743,
+  "first_seen": "2026-12-27T07:21:33Z",
+  "last_updated": "2026-12-27T07:21:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
   "article_ids": [
    "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
@@ -19,9 +121,82 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.031042,
+  "score": 0.543186,
   "first_seen": "2026-12-26T15:00:00Z",
   "last_updated": "2026-12-26T15:29:27Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "461b89bc5ea60ab3846844f16e20b65f2140afaa",
+  "article_ids": [
+   "461b89bc5ea60ab3846844f16e20b65f2140afaa",
+   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f"
+  ],
+  "lead_article_id": "461b89bc5ea60ab3846844f16e20b65f2140afaa",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/alejandro-garnacho-united-villa-chelsea-35107198",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
+  "headline": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
+  "rewritten": false,
+  "description": "Alejandro Garnacho wants to leave Aston Villa in January with Unai Emery confirming the winger's desire to exit after being left out of eight consecutive Premier League squads",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.53226,
+  "first_seen": "2026-12-26T16:37:05Z",
+  "last_updated": "2026-12-27T13:52:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "91332f1c47897089ae25a184c33908e6215649a6",
+  "article_ids": [
+   "91332f1c47897089ae25a184c33908e6215649a6",
+   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
+   "d5467f6950a38262f0866b085d897772d192ab90",
+   "28b9e567d686be1681f96e816845f223d490bb2c",
+   "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6",
+   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
+   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62"
+  ],
+  "lead_article_id": "91332f1c47897089ae25a184c33908e6215649a6",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-guaranteed-without-four-35098976",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United guaranteed to be without four players for crucial Nottingham Forest game",
+  "headline": "Manchester United guaranteed to be without four players for crucial Nottingham Forest game",
+  "rewritten": false,
+  "description": "Man United will try to lift themselves from the foot of the Premier League table when they face Nottingham Forest the day after Boxing Day.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.524246,
+  "first_seen": "2026-12-22T09:38:45Z",
+  "last_updated": "2026-12-26T15:14:46Z",
   "pulse": [
    0,
    0,
@@ -51,80 +226,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.724917,
+  "score": 0.40139,
   "first_seen": "2026-12-26T19:55:04Z",
   "last_updated": "2026-12-26T19:55:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-  "article_ids": [
-   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-   "d5467f6950a38262f0866b085d897772d192ab90",
-   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
-   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-   "3e56166820af8b077ba3327a70acc2bf91d209d3",
-   "cdf7654d31d7336011457e4ea7b4d8c325922ef8"
-  ],
-  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
-  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-  "rewritten": false,
-  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.62926,
-  "first_seen": "2026-12-24T18:00:30Z",
-  "last_updated": "2026-12-27T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "461b89bc5ea60ab3846844f16e20b65f2140afaa",
-  "article_ids": [
-   "461b89bc5ea60ab3846844f16e20b65f2140afaa"
-  ],
-  "lead_article_id": "461b89bc5ea60ab3846844f16e20b65f2140afaa",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/alejandro-garnacho-united-villa-chelsea-35107198",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
-  "headline": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
-  "rewritten": false,
-  "description": "Alejandro Garnacho wants to leave Aston Villa in January with Unai Emery confirming the winger's desire to exit after being left out of eight consecutive Premier League squads",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.572439,
-  "first_seen": "2026-12-26T16:37:05Z",
-  "last_updated": "2026-12-26T16:37:05Z",
   "pulse": [
    0,
    0,
@@ -154,7 +258,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.540155,
+  "score": 0.284571,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-26T15:56:53Z",
   "pulse": [
@@ -186,7 +290,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.392421,
+  "score": 0.20674,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-26T12:15:37Z",
   "pulse": [
@@ -201,63 +305,27 @@
   ]
  },
  {
-  "id": "a8977a4b9f6ac00872589809b9da49147688e77f",
+  "id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
   "article_ids": [
-   "a8977a4b9f6ac00872589809b9da49147688e77f",
-   "91332f1c47897089ae25a184c33908e6215649a6",
-   "6ba407f7b4e86f7005fc380ee19202a7bd53b21a",
-   "28b9e567d686be1681f96e816845f223d490bb2c",
-   "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6"
-  ],
-  "lead_article_id": "a8977a4b9f6ac00872589809b9da49147688e77f",
-  "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "headline": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-  "rewritten": false,
-  "description": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most…",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.368697,
-  "first_seen": "2026-12-22T09:38:45Z",
-  "last_updated": "2026-12-26T08:28:45Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ced083d036aecd05d747da053e8f8499bafa724a",
-  "article_ids": [
+   "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
    "ced083d036aecd05d747da053e8f8499bafa724a"
   ],
-  "lead_article_id": "ced083d036aecd05d747da053e8f8499bafa724a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
-  "headline": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
+  "lead_article_id": "871e9dc4fded5d06ab81f63d43c26a31bb53d50c",
+  "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+  "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
   "rewritten": false,
-  "description": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
+  "description": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham…",
   "outlets": [
-   "MEN - Manchester United FC"
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.228132,
-  "first_seen": "2026-12-26T06:00:00Z",
+  "score": 0.16269,
+  "first_seen": "2026-12-24T18:00:30Z",
   "last_updated": "2026-12-26T06:00:00Z",
   "pulse": [
    0,
@@ -273,6 +341,7 @@
  {
   "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
   "article_ids": [
+   "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54",
    "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
    "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
    "4db398119723c6ea8056bcb57a41d7bccac2d6ed",
@@ -282,20 +351,20 @@
    "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
    "508b5e26e47e346959da42b0dabe55030a99e083"
   ],
-  "lead_article_id": "8b40f8932d1529cbb437f2f5b1268d2e4a94c070",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/manchester-united-january-transfer-window-35083299",
+  "lead_article_id": "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-reveals-what-hes-35100039",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
-  "headline": "Man United's dream January transfer window with Mateta agreement and Everton raid",
+  "original_headline": "Mauricio Pochettino reveals what he's looking for in transfer window at Manchester United",
+  "headline": "Mauricio Pochettino reveals what he's looking for in transfer window at Manchester United",
   "rewritten": false,
-  "description": "Manchester United sit bottom of the Premier League table on Christmas Day and need a busy January transfer window to drag themselves out of trouble",
+  "description": "Manchester United plan to strengthen Mauricio Pochettino's squad when the January transfer window opens in just over a week.",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.192035,
+  "score": 0.055009,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-26T14:31:05Z",
   "pulse": [
@@ -330,7 +399,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.091843,
+  "score": 0.048386,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-25T17:00:00Z",
   "pulse": [
@@ -362,7 +431,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.087957,
+  "score": 0.046338,
   "first_seen": "2026-12-25T19:00:00Z",
   "last_updated": "2026-12-25T19:00:00Z",
   "pulse": [
@@ -394,7 +463,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.080657,
+  "score": 0.042493,
   "first_seen": "2026-12-25T18:00:00Z",
   "last_updated": "2026-12-25T18:00:00Z",
   "pulse": [
@@ -426,7 +495,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.067824,
+  "score": 0.035732,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -458,7 +527,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.067824,
+  "score": 0.035732,
   "first_seen": "2026-12-25T16:00:00Z",
   "last_updated": "2026-12-25T16:00:00Z",
   "pulse": [
@@ -490,7 +559,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.062195,
+  "score": 0.032766,
   "first_seen": "2026-12-25T15:00:00Z",
   "last_updated": "2026-12-25T15:00:00Z",
   "pulse": [
@@ -522,7 +591,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.057033,
+  "score": 0.030047,
   "first_seen": "2026-12-25T14:00:00Z",
   "last_updated": "2026-12-25T14:00:00Z",
   "pulse": [
@@ -554,7 +623,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.052299,
+  "score": 0.027553,
   "first_seen": "2026-12-25T13:00:00Z",
   "last_updated": "2026-12-25T13:00:00Z",
   "pulse": [
@@ -586,7 +655,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.048125,
+  "score": 0.025354,
   "first_seen": "2026-12-25T12:02:24Z",
   "last_updated": "2026-12-25T12:02:24Z",
   "pulse": [
@@ -618,7 +687,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.047959,
+  "score": 0.025266,
   "first_seen": "2026-12-25T12:00:00Z",
   "last_updated": "2026-12-25T12:00:00Z",
   "pulse": [
@@ -650,7 +719,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.040328,
+  "score": 0.021246,
   "first_seen": "2026-12-25T10:00:00Z",
   "last_updated": "2026-12-25T10:00:00Z",
   "pulse": [
@@ -682,7 +751,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.036981,
+  "score": 0.019483,
   "first_seen": "2026-12-25T09:00:00Z",
   "last_updated": "2026-12-25T09:00:00Z",
   "pulse": [
@@ -714,7 +783,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.033951,
+  "score": 0.017887,
   "first_seen": "2026-12-25T08:00:48Z",
   "last_updated": "2026-12-25T08:00:48Z",
   "pulse": [
@@ -746,7 +815,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.033912,
+  "score": 0.017866,
   "first_seen": "2026-12-25T08:00:00Z",
   "last_updated": "2026-12-25T08:00:00Z",
   "pulse": [
@@ -778,7 +847,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.032474,
+  "score": 0.017108,
   "first_seen": "2026-12-25T07:30:00Z",
   "last_updated": "2026-12-25T07:30:00Z",
   "pulse": [
@@ -810,7 +879,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031946,
+  "score": 0.01683,
   "first_seen": "2026-12-25T07:18:38Z",
   "last_updated": "2026-12-25T07:18:38Z",
   "pulse": [
@@ -842,7 +911,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028516,
+  "score": 0.015023,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -874,7 +943,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028516,
+  "score": 0.015023,
   "first_seen": "2026-12-25T06:00:00Z",
   "last_updated": "2026-12-25T06:00:00Z",
   "pulse": [
@@ -906,7 +975,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.027307,
+  "score": 0.014386,
   "first_seen": "2026-12-25T05:30:00Z",
   "last_updated": "2026-12-25T05:30:00Z",
   "pulse": [
@@ -938,7 +1007,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025041,
+  "score": 0.013192,
   "first_seen": "2026-12-25T04:30:00Z",
   "last_updated": "2026-12-25T04:30:00Z",
   "pulse": [
@@ -970,7 +1039,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.023979,
+  "score": 0.012633,
   "first_seen": "2026-12-25T04:00:00Z",
   "last_updated": "2026-12-25T04:00:00Z",
   "pulse": [
@@ -1002,7 +1071,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009447,
+  "score": 0.004977,
   "first_seen": "2026-12-24T17:14:56Z",
   "last_updated": "2026-12-24T17:14:56Z",
   "pulse": [
@@ -1037,7 +1106,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008657,
+  "score": 0.004561,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-25T05:00:00Z",
   "pulse": [
@@ -1069,7 +1138,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007092,
+  "score": 0.003736,
   "first_seen": "2026-12-24T13:56:24Z",
   "last_updated": "2026-12-24T13:56:24Z",
   "pulse": [
@@ -1101,7 +1170,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007003,
+  "score": 0.00369,
   "first_seen": "2026-12-24T13:47:41Z",
   "last_updated": "2026-12-24T13:47:41Z",
   "pulse": [
@@ -1133,7 +1202,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006082,
+  "score": 0.003204,
   "first_seen": "2026-12-23T12:13:29Z",
   "last_updated": "2026-12-24T12:10:01Z",
   "pulse": [
@@ -1165,7 +1234,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005948,
+  "score": 0.003133,
   "first_seen": "2026-12-24T11:54:31Z",
   "last_updated": "2026-12-24T11:54:31Z",
   "pulse": [
@@ -1197,7 +1266,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005179,
+  "score": 0.002728,
   "first_seen": "2026-12-22T17:00:00Z",
   "last_updated": "2026-12-24T10:18:41Z",
   "pulse": [
@@ -1229,7 +1298,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004272,
+  "score": 0.002251,
   "first_seen": "2026-12-22T19:46:42Z",
   "last_updated": "2026-12-24T08:05:23Z",
   "pulse": [
@@ -1261,44 +1330,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002997,
+  "score": 0.001579,
   "first_seen": "2026-12-24T04:00:00Z",
   "last_updated": "2026-12-24T04:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2931c13080f0afc97d781906530c7eac481d3d2f",
-  "article_ids": [
-   "2931c13080f0afc97d781906530c7eac481d3d2f",
-   "c7d2f83ac3f2fe3eb4c00d429d5bdc90e1e0b38b",
-   "6c8990ba2666ca7d966b3b9eef9ad9a49af3d3ab",
-   "ef3abc014f1c2c82bc355c62e7a1f44e69c31c54"
-  ],
-  "lead_article_id": "2931c13080f0afc97d781906530c7eac481d3d2f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35093943",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
-  "headline": "Man United transfer news LIVE: Mauricio Pochettino in fresh plea as three striker targets named",
-  "rewritten": false,
-  "description": "Manchester United are days away from the transfer window opening and may be forced to act for Mauricio Pochettino's side to march up the table",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.002343,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-24T09:54:10Z",
   "pulse": [
    0,
    0,
@@ -1328,7 +1362,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001485,
+  "score": 0.000782,
   "first_seen": "2026-12-23T19:53:45Z",
   "last_updated": "2026-12-23T19:53:45Z",
   "pulse": [
@@ -1361,73 +1395,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00118,
+  "score": 0.000622,
   "first_seen": "2026-12-23T15:17:19Z",
   "last_updated": "2026-12-23T18:12:59Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a7cb19592d473053d0d2f242b0a0b9888049fd0e",
-  "article_ids": [
-   "a7cb19592d473053d0d2f242b0a0b9888049fd0e"
-  ],
-  "lead_article_id": "a7cb19592d473053d0d2f242b0a0b9888049fd0e",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-penalty-crystal-palace-35095970",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United get new penalty verdict as Premier League panel admit referee mistake",
-  "headline": "Man United get new penalty verdict as Premier League panel admit referee mistake",
-  "rewritten": false,
-  "description": "Manchester United lost 2-1 to Crystal Palace, a result that contributed to them sitting bottom of the Premier League table on Christmas Day",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000768,
-  "first_seen": "2026-12-23T12:16:41Z",
-  "last_updated": "2026-12-23T12:16:41Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9b81c32217496f1fcd6bddd01d2ecfcd053cfe67",
-  "article_ids": [
-   "9b81c32217496f1fcd6bddd01d2ecfcd053cfe67"
-  ],
-  "lead_article_id": "9b81c32217496f1fcd6bddd01d2ecfcd053cfe67",
-  "url": "https://strettynews.com/2026/12/23/uniteds-february-tv-dates-set-brighton-on-a-tuesday-night-arsenal-moved-to-sunday-28th",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "United’s February TV dates set: Brighton on a Tuesday night, Arsenal moved to Sunday 28th",
-  "headline": "United’s February TV dates set: Brighton on a Tuesday night, Arsenal moved to Sunday 28th",
-  "rewritten": false,
-  "description": "The Premier League has fixed the dates and kick-off times for Manchester United's February league games, including a Tuesday evening home match against Brighton.",
-  "outlets": [
-   "Stretty News"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000611,
-  "first_seen": "2026-12-22T16:35:54Z",
-  "last_updated": "2026-12-23T09:38:45Z",
   "pulse": [
    0,
    0,
