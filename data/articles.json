@@ -1,5 +1,44 @@
 [
  {
+  "id": "6bffd380dad063ac06f0de55c01588a3006553ac",
+  "url": "https://thepeoplesperson.com/2026/12/28/mauricio-pochettino-wants-conor-gallagher-at-man-united-326281",
+  "title": "Pochettino wants to sign his former Chelsea midfielder, 26-yo is an absolute workhorse - report",
+  "summary": "Man United boss Mauricio Pochettino is eyeing a reunion with Conor Gallagher, who played under him at Chelsea.",
+  "source_id": "the-peoples-person",
+  "source_name": "The Peoples Person",
+  "source_weight": 0.5,
+  "kind": "blog",
+  "topics": [],
+  "published": "2026-12-28T05:30:43Z",
+  "fetched": "2026-12-28T06:02:36.652048Z"
+ },
+ {
+  "id": "87f95ac18cd0bb55da78d225a0b03002b00990c1",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-manchester-united-players-spoke-35109982",
+  "title": "What Manchester United players spoke about before big win vs Nottingham Forest",
+  "summary": "Man United moved off the bottom of the Premier League table with a 2-0 win over Nottingham Forest on Sunday.",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-28T05:00:00Z",
+  "fetched": "2026-12-28T06:02:36.652048Z"
+ },
+ {
+  "id": "60ea8213792d7ff784a7edebed305252e2cbba72",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-explains-full-time-35109970",
+  "title": "Mauricio Pochettino explains his full-time reaction in Man United win vs Nottingham Forest",
+  "summary": "Manchester United beat Nottingham Forest 2-0 at Old Trafford to land Mauricio Pochettino his second win as the club's head coach.",
+  "source_id": "men-manchester-united-fc",
+  "source_name": "MEN - Manchester United FC",
+  "source_weight": 1.0,
+  "kind": "news",
+  "topics": [],
+  "published": "2026-12-28T04:00:00Z",
+  "fetched": "2026-12-28T06:02:36.652048Z"
+ },
+ {
   "id": "6b1ac180202aaf0e850aea2484b9d3a0d86bbc10",
   "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
   "title": "How Rashford gave Man Utd something different in number nine role",
@@ -1778,32 +1817,6 @@
   "kind": "blog",
   "topics": [],
   "published": "2026-12-24T05:27:09Z",
-  "fetched": "2026-12-24T10:07:46.432485Z"
- },
- {
-  "id": "186d7e9787b851c9b3eb6a9f18647e9131deb51b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/fire-sale-glazers-view-ticket-35094426",
-  "title": "Fire sale, Glazers' view and ticket prices - How much relegation will cost Manchester United",
-  "summary": "Man Utd are bottom of the Premier League on Christmas Day and the spectre of relegation is hanging over the club this season.",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-24T05:00:00Z",
-  "fetched": "2026-12-24T10:07:46.432485Z"
- },
- {
-  "id": "27f371d14f9608eefdb0275deda890526334c698",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/sir-jim-ratcliffe-failed-manchester-35096144",
-  "title": "Sir Jim Ratcliffe has FAILED with the Manchester United promise he made three years ago",
-  "summary": "It's three years since Sir Jim Ratcliffe got his foot in the door at Man Utd and it's hard to see how it could have gone much worse.",
-  "source_id": "men-manchester-united-fc",
-  "source_name": "MEN - Manchester United FC",
-  "source_weight": 1.0,
-  "kind": "news",
-  "topics": [],
-  "published": "2026-12-24T04:00:00Z",
   "fetched": "2026-12-24T10:07:46.432485Z"
  },
  {
