@@ -1,12 +1,50 @@
 [
  {
+  "id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
+  "article_ids": [
+   "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
+   "f5d6f1b372839528e397755eae24126e3318f736",
+   "145ed0abb71fcbeb4ff3063cc6ba25bc6851a8d6",
+   "667115c8eef3d4eb81bf15598105f8445be8b87f",
+   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0"
+  ],
+  "lead_article_id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
+  "url": "https://strettynews.com/2026/12/29/united-chase-first-back-to-back-league-wins-as-sunderland-arrive-without-angulo",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
+  "headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
+  "rewritten": false,
+  "description": "Manchester United can draw level with Sunderland by beating them at Old Trafford on Wednesday night. Cunha is expected back, but Martínez, De Ligt and Dorgu remain doubts for the final game of 2026.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.622712,
+  "first_seen": "2026-12-29T07:19:04Z",
+  "last_updated": "2026-12-29T16:00:18Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
   "article_ids": [
    "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
    "d754c2984ce5d7852e3304b757864794946f190b",
    "29dc4bff9be6cc8a046c89e382bf7824f9f0dc8a",
    "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
-   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20"
+   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
+   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f"
   ],
   "lead_article_id": "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rashford-bayern-transfer-35107697",
@@ -23,9 +61,233 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.294195,
+  "score": 0.99913,
   "first_seen": "2026-12-26T19:55:04Z",
-  "last_updated": "2026-12-29T05:00:00Z",
+  "last_updated": "2026-12-29T10:28:04Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
+  "article_ids": [
+   "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa"
+  ],
+  "lead_article_id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cx2441rzpl47o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
+  "headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
+  "rewritten": false,
+  "description": "Cristiano Ronaldo urged world leaders to \"stop the wars\" at the Globe Soccer Awards in Dubai, UAE, on Monday. The Al-Nassr captain was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.928904,
+  "first_seen": "2026-12-29T14:35:05Z",
+  "last_updated": "2026-12-29T14:35:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "08e711f8d63d6292a693529c9111297f976ab19e",
+  "article_ids": [
+   "08e711f8d63d6292a693529c9111297f976ab19e"
+  ],
+  "lead_article_id": "08e711f8d63d6292a693529c9111297f976ab19e",
+  "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+  "headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+  "rewritten": false,
+  "description": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.913752,
+  "first_seen": "2026-12-29T14:00:55Z",
+  "last_updated": "2026-12-29T14:00:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "article_ids": [
+   "105bd53caeb045e7abcd63d353fc21fdee33b278"
+  ],
+  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "rewritten": false,
+  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.913349,
+  "first_seen": "2026-12-29T14:00:00Z",
+  "last_updated": "2026-12-29T14:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
+  "article_ids": [
+   "cbf59e8b998ba5a244893217baabd60d72e0007d"
+  ],
+  "lead_article_id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-wayne-rooney-january-35114387",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "rewritten": false,
+  "description": "Wayne Rooney has pulled no punches as he discusses which Manchester United players he thinks should be sold in January",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.886245,
+  "first_seen": "2026-12-29T12:57:25Z",
+  "last_updated": "2026-12-29T12:57:25Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7bc459e3ce0e582cd345b046b0722f335aa37542",
+  "article_ids": [
+   "7bc459e3ce0e582cd345b046b0722f335aa37542"
+  ],
+  "lead_article_id": "7bc459e3ce0e582cd345b046b0722f335aa37542",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cky887ge664qo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Pochettino caught off guard by Balogun World Cup question",
+  "headline": "Pochettino caught off guard by Balogun World Cup question",
+  "rewritten": false,
+  "description": "Manchester United manager is caught off guard by Folarin Balogun World Cup question.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.860131,
+  "first_seen": "2026-12-29T11:55:17Z",
+  "last_updated": "2026-12-29T11:55:17Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a412d3fb3e3edc802b3c031edcbc87121bdb6ef0",
+  "article_ids": [
+   "a412d3fb3e3edc802b3c031edcbc87121bdb6ef0"
+  ],
+  "lead_article_id": "a412d3fb3e3edc802b3c031edcbc87121bdb6ef0",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Pogba urges legends to stop 'killing' Man Utd in media",
+  "headline": "Pogba urges legends to stop 'killing' Man Utd in media",
+  "rewritten": false,
+  "description": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.853813,
+  "first_seen": "2026-12-29T11:39:58Z",
+  "last_updated": "2026-12-29T11:39:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "article_ids": [
+   "10f66206abbc3fcfa5d1d6037d02f110198fa144"
+  ],
+  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "rewritten": false,
+  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.408874,
+  "first_seen": "2026-12-28T22:48:58Z",
+  "last_updated": "2026-12-28T22:48:58Z",
   "pulse": [
    0,
    0,
@@ -63,41 +325,9 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.833529,
+  "score": 0.383519,
   "first_seen": "2026-12-27T18:23:27Z",
   "last_updated": "2026-12-28T09:38:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "article_ids": [
-   "10f66206abbc3fcfa5d1d6037d02f110198fa144"
-  ],
-  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "rewritten": false,
-  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.76307,
-  "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2026-12-28T22:48:58Z",
   "pulse": [
    0,
    0,
@@ -127,7 +357,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.701246,
+  "score": 0.322654,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
   "pulse": [
@@ -159,7 +389,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.558324,
+  "score": 0.256893,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -191,7 +421,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.557371,
+  "score": 0.256455,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-28T17:25:57Z",
   "pulse": [
@@ -223,7 +453,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.507788,
+  "score": 0.233641,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -257,7 +487,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.471735,
+  "score": 0.217052,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -289,7 +519,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.451452,
+  "score": 0.20772,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
   "pulse": [
@@ -324,7 +554,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.450542,
+  "score": 0.207301,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-28T12:33:10Z",
   "pulse": [
@@ -356,7 +586,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.369644,
+  "score": 0.170079,
   "first_seen": "2026-12-27T19:14:52Z",
   "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
@@ -388,7 +618,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.348285,
+  "score": 0.160251,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -420,7 +650,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.348117,
+  "score": 0.160174,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
   "pulse": [
@@ -439,6 +669,7 @@
   "article_ids": [
    "d5467f6950a38262f0866b085d897772d192ab90",
    "28b9e567d686be1681f96e816845f223d490bb2c",
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
    "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6",
    "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
    "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
@@ -449,6 +680,7 @@
    "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
    "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
    "87f95ac18cd0bb55da78d225a0b03002b00990c1",
+   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
    "c72b6afeadd08fd16852f239def0d1e0988af551",
    "cc514349455fabbb46b31577b5f9d337efdc3571"
   ],
@@ -467,7 +699,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.304105,
+  "score": 0.139923,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
@@ -482,28 +714,26 @@
   ]
  },
  {
-  "id": "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a",
+  "id": "d04edd33a0e049325c5cbf73dbb025d97580d14d",
   "article_ids": [
-   "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a",
-   "c9338b5f32503d67273c0299dd30882e2dd4f0e9"
+   "d04edd33a0e049325c5cbf73dbb025d97580d14d"
   ],
-  "lead_article_id": "572c7a9a67bbcec4424a0d5d5ec46245ae6bad8a",
-  "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-  "headline": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+  "lead_article_id": "d04edd33a0e049325c5cbf73dbb025d97580d14d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-maguire-35110034",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
+  "headline": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
   "rewritten": false,
-  "description": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to…",
+  "description": "Manchester United are working on their January transfer targets",
   "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 0.242542,
-  "first_seen": "2026-12-11T05:00:00Z",
-  "last_updated": "2026-12-28T06:00:00Z",
+  "score": 0.10386,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -533,7 +763,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.209276,
+  "score": 0.096291,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
   "pulse": [
@@ -567,7 +797,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.124955,
+  "score": 0.057494,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-27T16:40:52Z",
   "pulse": [
@@ -603,7 +833,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.120428,
+  "score": 0.055411,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T04:00:00Z",
   "pulse": [
@@ -635,7 +865,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.116352,
+  "score": 0.053535,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -667,7 +897,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.096512,
+  "score": 0.044406,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
   "pulse": [
@@ -699,7 +929,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.094344,
+  "score": 0.043409,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
   "pulse": [
@@ -731,7 +961,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.084223,
+  "score": 0.038752,
   "first_seen": "2026-12-27T19:14:52Z",
   "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
@@ -764,49 +994,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.06451,
+  "score": 0.029682,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-  "article_ids": [
-   "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
-   "4db398119723c6ea8056bcb57a41d7bccac2d6ed",
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
-   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
-   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
-   "508b5e26e47e346959da42b0dabe55030a99e083",
-   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
-   "d04edd33a0e049325c5cbf73dbb025d97580d14d"
-  ],
-  "lead_article_id": "47bf5d1292806bbf37797298fb160ba1c0abbd4c",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-mauricio-pochettino-35067481",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United could have £145m added to January transfer warchest in boost for Mauricio Pochettino",
-  "headline": "Man United could have £145m added to January transfer warchest in boost for Mauricio Pochettino",
-  "rewritten": false,
-  "description": "Manchester United will seemingly need to spend in the January transfer window if they're to turn their dire season around",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.031671,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -836,9 +1026,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.029108,
+  "score": 0.013393,
   "first_seen": "2026-12-27T07:21:33Z",
   "last_updated": "2026-12-27T07:21:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+  "article_ids": [
+   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
+   "508b5e26e47e346959da42b0dabe55030a99e083",
+   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f"
+  ],
+  "lead_article_id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-fernandez-35105858",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United receive positive answer as striker responds to transfer question",
+  "headline": "Man United receive positive answer as striker responds to transfer question",
+  "rewritten": false,
+  "description": "Manchester United are expected to be active in the January transfer marker with a forward among their priorities for Mauricio Pochettino's squad",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.010701,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-27T13:52:36Z",
   "pulse": [
    0,
    0,
@@ -868,9 +1093,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008116,
+  "score": 0.003734,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+  "article_ids": [
+   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77"
+  ],
+  "lead_article_id": "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United can save millions in transfer window with three players",
+  "headline": "Man United can save millions in transfer window with three players",
+  "rewritten": false,
+  "description": "Manchester United head into the transfer window with a modest budget and will have to think carefully about how they proceed for Mauricio Pochettino",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.003048,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-26T14:16:33Z",
   "pulse": [
    0,
    0,
@@ -900,7 +1157,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005563,
+  "score": 0.00256,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-26T12:15:37Z",
   "pulse": [
@@ -932,7 +1189,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003234,
+  "score": 0.001488,
   "first_seen": "2026-12-24T18:00:30Z",
   "last_updated": "2026-12-26T06:00:00Z",
   "pulse": [
@@ -964,7 +1221,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001247,
+  "score": 0.000574,
   "first_seen": "2026-12-25T19:00:00Z",
   "last_updated": "2026-12-25T19:00:00Z",
   "pulse": [
@@ -996,297 +1253,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001143,
+  "score": 0.000526,
   "first_seen": "2026-12-25T18:00:00Z",
   "last_updated": "2026-12-25T18:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b2230901af572fa5791d2b7ab9b19e3cd87bfec6",
-  "article_ids": [
-   "b2230901af572fa5791d2b7ab9b19e3cd87bfec6"
-  ],
-  "lead_article_id": "b2230901af572fa5791d2b7ab9b19e3cd87bfec6",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/day-city-vs-united-power-35085264",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "The day the City vs United power balance shifted and Manchester football changed forever",
-  "headline": "The day the City vs United power balance shifted and Manchester football changed forever",
-  "rewritten": false,
-  "description": "Man United's superiority complex was shaken by Manchester City on a fateful day at Wembley in 2011 - and English football has never been the same since",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000962,
-  "first_seen": "2026-12-25T16:00:00Z",
-  "last_updated": "2026-12-25T16:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cee6aac36f8dc340acdf0c83f7571f1261238714",
-  "article_ids": [
-   "cee6aac36f8dc340acdf0c83f7571f1261238714"
-  ],
-  "lead_article_id": "cee6aac36f8dc340acdf0c83f7571f1261238714",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/kai-rooney-wayne-manchester-united-35088581",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Kai Rooney's dream 2027 with first team debut breakthrough and dad's ban overturned",
-  "headline": "Kai Rooney's dream 2027 with first team debut breakthrough and dad's ban overturned",
-  "rewritten": false,
-  "description": "Manchester United academy star Kai Rooney will be hoping to replicate his father Wayne's career success with 2027 being an important year for the forward",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000962,
-  "first_seen": "2026-12-25T16:00:00Z",
-  "last_updated": "2026-12-25T16:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9e1fc412b170ed48fe3d968ee2ab63b843fe072d",
-  "article_ids": [
-   "9e1fc412b170ed48fe3d968ee2ab63b843fe072d"
-  ],
-  "lead_article_id": "9e1fc412b170ed48fe3d968ee2ab63b843fe072d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/played-man-city-manchester-united-28477217",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
-  "headline": "Barcelona wanted me and I played for Man City - but Manchester United was always the dream",
-  "rewritten": false,
-  "description": "Febian Brandy was a star of Man United's academy and he played with some of the biggest names in football - but he turned down a move to Barcelona",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000882,
-  "first_seen": "2026-12-25T15:00:00Z",
-  "last_updated": "2026-12-25T15:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b5f319b2fe82ad959130aaa46dc026876efc78b4",
-  "article_ids": [
-   "b5f319b2fe82ad959130aaa46dc026876efc78b4"
-  ],
-  "lead_article_id": "b5f319b2fe82ad959130aaa46dc026876efc78b4",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-sir-alex-ferguson-25831340",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "'It became toxic' - Refusal to sign Arsenal hero that sparked Manchester United feud",
-  "headline": "'It became toxic' - Refusal to sign Arsenal hero that sparked Manchester United feud",
-  "rewritten": false,
-  "description": "The pair have been complimentary of each other in recent years, but Man United legend Sir Alex Ferguson admitted Thierry Henry was the catalyst for a major managerial feud.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000809,
-  "first_seen": "2026-12-25T14:00:00Z",
-  "last_updated": "2026-12-25T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9276f73354a836a80e3d777c777a3b896bb5b0c9",
-  "article_ids": [
-   "9276f73354a836a80e3d777c777a3b896bb5b0c9"
-  ],
-  "lead_article_id": "9276f73354a836a80e3d777c777a3b896bb5b0c9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/i-cant-stand-them-manchester-25244198",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United tried to sign me twice in five years and I snubbed them - now I can't stand them",
-  "headline": "Man United tried to sign me twice in five years and I snubbed them - now I can't stand them",
-  "rewritten": false,
-  "description": "Manchester United and Newcastle have a strange rivalry centred around the biggest transfer snub of the formative Premier League years.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000741,
-  "first_seen": "2026-12-25T13:00:00Z",
-  "last_updated": "2026-12-25T13:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6ccec564bdc9429ff55110468652c1debc3096f9",
-  "article_ids": [
-   "6ccec564bdc9429ff55110468652c1debc3096f9"
-  ],
-  "lead_article_id": "6ccec564bdc9429ff55110468652c1debc3096f9",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "66 goals in 10 games - the most remarkable day in English football history?",
-  "headline": "66 goals in 10 games - the most remarkable day in English football history?",
-  "rewritten": false,
-  "description": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000682,
-  "first_seen": "2026-12-25T12:02:24Z",
-  "last_updated": "2026-12-25T12:02:24Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "101d2867ced557093c6a29e6ed2b2421d8f7a17d",
-  "article_ids": [
-   "101d2867ced557093c6a29e6ed2b2421d8f7a17d"
-  ],
-  "lead_article_id": "101d2867ced557093c6a29e6ed2b2421d8f7a17d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/military-operation-led-manchester-uniteds-20721317",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Keane and Scholes told Man United to sign me - so they did but I left without playing a game",
-  "headline": "Keane and Scholes told Man United to sign me - so they did but I left without playing a game",
-  "rewritten": false,
-  "description": "John Obi Mikel was unveiled at a press conference in April 2005 but never played for Manchester United.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00068,
-  "first_seen": "2026-12-25T12:00:00Z",
-  "last_updated": "2026-12-25T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7b93f79059eb110e595a774dc396424ab1f285d0",
-  "article_ids": [
-   "7b93f79059eb110e595a774dc396424ab1f285d0"
-  ],
-  "lead_article_id": "7b93f79059eb110e595a774dc396424ab1f285d0",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/talent-spotter-chelsea-mistake-sesko-35032384",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru set for key January role",
-  "headline": "Talent spotter, Chelsea mistake and Sesko deal - Manchester United transfer guru set for key January role",
-  "rewritten": false,
-  "description": "Man Utd are looking for a new director of football and transfer guru Christopher Vivell has a strong reputation inside Old Trafford.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000572,
-  "first_seen": "2026-12-25T10:00:00Z",
-  "last_updated": "2026-12-25T10:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "46408b52a9b1ba7966c203bdf8124c6388d1357e",
-  "article_ids": [
-   "46408b52a9b1ba7966c203bdf8124c6388d1357e"
-  ],
-  "lead_article_id": "46408b52a9b1ba7966c203bdf8124c6388d1357e",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rooney-ronaldo-saha-35085565",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United cult hero is now a billionaire worth more than Rooney and Ronaldo combined",
-  "headline": "Man United cult hero is now a billionaire worth more than Rooney and Ronaldo combined",
-  "rewritten": false,
-  "description": "Cristiano Ronaldo and Wayne Rooney may be two of the most recognisable Manchester United legends but their wealth does not stack up compared to one cult hero",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000524,
-  "first_seen": "2026-12-25T09:00:00Z",
-  "last_updated": "2026-12-25T09:00:00Z",
   "pulse": [
    0,
    0,
