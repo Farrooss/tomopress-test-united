@@ -22,14 +22,119 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.622712,
+  "score": 1.352061,
   "first_seen": "2026-12-29T07:19:04Z",
   "last_updated": "2026-12-29T16:00:18Z",
   "pulse": [
    0,
    0,
    0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
+  "article_ids": [
+   "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
+   "f2357704094f54c16d462565d0599a369bab66b8",
+   "b201d11238d0d80340960eb0df9e1b9012be7d2c",
+   "fe23b78f64ba430bef46f9e297158c793e1e2743",
+   "55c9790fcbb7ab2520e402aa9f8f62c293cb0c3f",
+   "8c68bcd2a1cfd26c0d1cb6603cf0429f87a6a7b3",
+   "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4"
+  ],
+  "lead_article_id": "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35109565",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
+  "headline": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
+  "rewritten": false,
+  "description": "Man Utd beat Nottingham Forest 2-0 at Old Trafford to move off the bottom of the Premier League table and out of the bottom three.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 0.9853,
+  "first_seen": "2026-12-27T18:23:27Z",
+  "last_updated": "2026-12-29T21:34:59Z",
+  "pulse": [
    1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "868edece8787195838b859ac547ba846539b1218",
+  "article_ids": [
+   "868edece8787195838b859ac547ba846539b1218"
+  ],
+  "lead_article_id": "868edece8787195838b859ac547ba846539b1218",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-michael-carrick-fulham-35116580",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Michael Carrick could be set for Man United reunion as sacked boss eyed for new job",
+  "headline": "Michael Carrick could be set for Man United reunion as sacked boss eyed for new job",
+  "rewritten": false,
+  "description": "Michael Carrick could be back in the dugout less than two months after being sacked by Manchester United, with his availability coming at an opportune time",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.947194,
+  "first_seen": "2026-12-29T21:34:40Z",
+  "last_updated": "2026-12-29T21:34:40Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "650834ea9a1507d95085097b0096c272f0e2b923",
+  "article_ids": [
+   "650834ea9a1507d95085097b0096c272f0e2b923"
+  ],
+  "lead_article_id": "650834ea9a1507d95085097b0096c272f0e2b923",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sporting-director-pinto-35116469",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
+  "headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
+  "rewritten": false,
+  "description": "Manchester United parted ways with Jason Wilcox earlier in December",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.900027,
+  "first_seen": "2026-12-29T19:48:33Z",
+  "last_updated": "2026-12-29T19:48:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -61,7 +166,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.99913,
+  "score": 0.786286,
   "first_seen": "2026-12-26T19:55:04Z",
   "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
@@ -93,7 +198,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.928904,
+  "score": 0.773973,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
   "pulse": [
@@ -125,7 +230,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.913752,
+  "score": 0.761348,
   "first_seen": "2026-12-29T14:00:55Z",
   "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
@@ -157,7 +262,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.913349,
+  "score": 0.761012,
   "first_seen": "2026-12-29T14:00:00Z",
   "last_updated": "2026-12-29T14:00:00Z",
   "pulse": [
@@ -189,7 +294,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.886245,
+  "score": 0.738429,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
@@ -221,7 +326,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.860131,
+  "score": 0.716671,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -253,7 +358,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.853813,
+  "score": 0.711406,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
@@ -285,49 +390,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.408874,
+  "score": 0.236512,
   "first_seen": "2026-12-28T22:48:58Z",
   "last_updated": "2026-12-28T22:48:58Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
-  "article_ids": [
-   "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
-   "f2357704094f54c16d462565d0599a369bab66b8",
-   "b201d11238d0d80340960eb0df9e1b9012be7d2c",
-   "fe23b78f64ba430bef46f9e297158c793e1e2743",
-   "55c9790fcbb7ab2520e402aa9f8f62c293cb0c3f",
-   "8c68bcd2a1cfd26c0d1cb6603cf0429f87a6a7b3"
-  ],
-  "lead_article_id": "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35109565",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
-  "headline": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
-  "rewritten": false,
-  "description": "Man Utd beat Nottingham Forest 2-0 at Old Trafford to move off the bottom of the Premier League table and out of the bottom three.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 4,
-  "topics": [],
-  "score": 0.383519,
-  "first_seen": "2026-12-27T18:23:27Z",
-  "last_updated": "2026-12-28T09:38:39Z",
   "pulse": [
    0,
    0,
@@ -357,7 +422,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.322654,
+  "score": 0.186639,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
   "pulse": [
@@ -389,7 +454,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.256893,
+  "score": 0.148599,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -421,7 +486,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.256455,
+  "score": 0.148346,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-28T17:25:57Z",
   "pulse": [
@@ -453,7 +518,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.233641,
+  "score": 0.135149,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -487,7 +552,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.217052,
+  "score": 0.125553,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -519,7 +584,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.20772,
+  "score": 0.120155,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
   "pulse": [
@@ -554,7 +619,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.207301,
+  "score": 0.119913,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-28T12:33:10Z",
   "pulse": [
@@ -586,7 +651,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.170079,
+  "score": 0.098382,
   "first_seen": "2026-12-27T19:14:52Z",
   "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
@@ -618,7 +683,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.160251,
+  "score": 0.092697,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -650,7 +715,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.160174,
+  "score": 0.092652,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
   "pulse": [
@@ -699,7 +764,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.139923,
+  "score": 0.080938,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
@@ -731,7 +796,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.10386,
+  "score": 0.060078,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
@@ -763,7 +828,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.096291,
+  "score": 0.055699,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
   "pulse": [
@@ -797,7 +862,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.057494,
+  "score": 0.033257,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-27T16:40:52Z",
   "pulse": [
@@ -833,7 +898,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.055411,
+  "score": 0.032052,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T04:00:00Z",
   "pulse": [
@@ -865,7 +930,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.053535,
+  "score": 0.030967,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -897,7 +962,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.044406,
+  "score": 0.025687,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
   "pulse": [
@@ -929,7 +994,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043409,
+  "score": 0.02511,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
   "pulse": [
@@ -961,7 +1026,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038752,
+  "score": 0.022416,
   "first_seen": "2026-12-27T19:14:52Z",
   "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
@@ -994,7 +1059,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.029682,
+  "score": 0.01717,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
   "pulse": [
@@ -1026,7 +1091,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013393,
+  "score": 0.007747,
   "first_seen": "2026-12-27T07:21:33Z",
   "last_updated": "2026-12-27T07:21:33Z",
   "pulse": [
@@ -1061,7 +1126,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010701,
+  "score": 0.00619,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-27T13:52:36Z",
   "pulse": [
@@ -1093,7 +1158,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003734,
+  "score": 0.00216,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
   "pulse": [
@@ -1125,7 +1190,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003048,
+  "score": 0.001763,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-26T14:16:33Z",
   "pulse": [
@@ -1157,7 +1222,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00256,
+  "score": 0.001481,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-26T12:15:37Z",
   "pulse": [
@@ -1189,73 +1254,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001488,
+  "score": 0.000861,
   "first_seen": "2026-12-24T18:00:30Z",
   "last_updated": "2026-12-26T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "26aab4a039d5040645169262b50c9c3b8648f408",
-  "article_ids": [
-   "26aab4a039d5040645169262b50c9c3b8648f408"
-  ],
-  "lead_article_id": "26aab4a039d5040645169262b50c9c3b8648f408",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/man-utd-phil-marsh-interview-25907535",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man United youngster who fought back from a car crash",
-  "headline": "'From playing at Old Trafford to fighting for my life in 24 hours' - the Man United youngster who fought back from a car crash",
-  "rewritten": false,
-  "description": "Phil Marsh spoke to the Manchester Evening News about the 24 hours that changed his world at Man Utd, from a first appearance at Old Trafford to fighting for his life in hospital.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000574,
-  "first_seen": "2026-12-25T19:00:00Z",
-  "last_updated": "2026-12-25T19:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "3eb0c3fdf70d96f6a5a05dcf0eec3649cc61b172",
-  "article_ids": [
-   "3eb0c3fdf70d96f6a5a05dcf0eec3649cc61b172"
-  ],
-  "lead_article_id": "3eb0c3fdf70d96f6a5a05dcf0eec3649cc61b172",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/roy-keane-liverpool-sell-car-25714617",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "How a former Liverpool star lost £25,000 because of Man United legend Roy Keane",
-  "headline": "How a former Liverpool star lost £25,000 because of Man United legend Roy Keane",
-  "rewritten": false,
-  "description": "When Peter Crouch signed for Liverpool in 2005, he treated himself to a new car. Driving near Manchester, he pulled up beside Roy Keane at a set of traffic lights, and a classic story was born.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000526,
-  "first_seen": "2026-12-25T18:00:00Z",
-  "last_updated": "2026-12-25T18:00:00Z",
   "pulse": [
    0,
    0,
