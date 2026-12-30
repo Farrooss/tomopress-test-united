@@ -1,5 +1,39 @@
 [
  {
+  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "article_ids": [
+   "105bd53caeb045e7abcd63d353fc21fdee33b278",
+   "b761b8c153b675ccbb9a3e53ff3e38d48631ea19"
+  ],
+  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "rewritten": false,
+  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.321234,
+  "first_seen": "2026-12-29T14:00:00Z",
+  "last_updated": "2026-12-30T07:19:13Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "9c997a45ca119d2908afc816465829b2c6941d7c",
   "article_ids": [
    "9c997a45ca119d2908afc816465829b2c6941d7c",
@@ -19,12 +53,12 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.304353,
+  "score": 1.03351,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T04:30:00Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -43,7 +77,8 @@
    "b24e2ebc06f240e6befbf5593c6147e2f0700cb0",
    "17dfa9bde5faa51e928f9807dc653f379d8346ba",
    "a549239ef6da8e71fc92f1f85872c625a484f97d",
-   "64b0d04b4e106505122d1d1bbc3269bcfe326330"
+   "64b0d04b4e106505122d1d1bbc3269bcfe326330",
+   "1798f3cd4b8bf4fdc257086530719fc7bbe8b098"
   ],
   "lead_article_id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
   "url": "https://strettynews.com/2026/12/29/united-chase-first-back-to-back-league-wins-as-sunderland-arrive-without-angulo",
@@ -59,14 +94,78 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.118321,
+  "score": 0.886107,
   "first_seen": "2026-12-29T07:19:04Z",
-  "last_updated": "2026-12-30T05:00:00Z",
+  "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
-   1,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "8d65c6d3986d639ec961c83d8ef048858006b57e",
+  "article_ids": [
+   "8d65c6d3986d639ec961c83d8ef048858006b57e"
+  ],
+  "lead_article_id": "8d65c6d3986d639ec961c83d8ef048858006b57e",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/complaints-government-over-george-best-35116591",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Complaints to government over George Best funeral, declassified files show",
+  "headline": "Complaints to government over George Best funeral, declassified files show",
+  "rewritten": false,
+  "description": "Former Manchester United player Best died at the age of 59 in 2005",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.80715,
+  "first_seen": "2026-12-30T06:40:07Z",
+  "last_updated": "2026-12-30T06:40:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "b9489c4d73ad39e61bc77adf2b9f379fba6f4c32",
+  "article_ids": [
+   "b9489c4d73ad39e61bc77adf2b9f379fba6f4c32"
+  ],
+  "lead_article_id": "b9489c4d73ad39e61bc77adf2b9f379fba6f4c32",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/cristiano-ronaldo-man-united-owners-35116442",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Cristiano Ronaldo clearly outlined his Man United takeover plans - 'Mark my words'",
+  "headline": "Cristiano Ronaldo clearly outlined his Man United takeover plans - 'Mark my words'",
+  "rewritten": false,
+  "description": "Cristiano Ronaldo has ambitions to become the owner of a football club at the end of his career and speculation has been rife over a potential Manchester United takeover",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.791714,
+  "first_seen": "2026-12-30T06:00:00Z",
+  "last_updated": "2026-12-30T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -80,7 +179,6 @@
    "f2357704094f54c16d462565d0599a369bab66b8",
    "b201d11238d0d80340960eb0df9e1b9012be7d2c",
    "fe23b78f64ba430bef46f9e297158c793e1e2743",
-   "55c9790fcbb7ab2520e402aa9f8f62c293cb0c3f",
    "8c68bcd2a1cfd26c0d1cb6603cf0429f87a6a7b3",
    "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4"
   ],
@@ -100,7 +198,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.814965,
+  "score": 0.497827,
   "first_seen": "2026-12-27T18:23:27Z",
   "last_updated": "2026-12-29T21:34:59Z",
   "pulse": [
@@ -132,7 +230,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.783446,
+  "score": 0.478428,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
   "pulse": [
@@ -164,9 +262,43 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.744433,
+  "score": 0.410455,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-29T19:48:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "08e711f8d63d6292a693529c9111297f976ab19e",
+  "article_ids": [
+   "e624ce549e3a8606faaf991b98e14b3fcdca1fd4",
+   "08e711f8d63d6292a693529c9111297f976ab19e"
+  ],
+  "lead_article_id": "e624ce549e3a8606faaf991b98e14b3fcdca1fd4",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cw6227em3z47o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Pochettino doesn't care what ex-Manchester United players say'",
+  "headline": "'Pochettino doesn't care what ex-Manchester United players say'",
+  "rewritten": false,
+  "description": "Mark Ogden and Nedum Onuoha think Mauricio Pochettino is better equipped than his predecessors to handle the pressure of managing Manchester United.",
+  "outlets": [
+   "BBC Sport",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.367546,
+  "first_seen": "2026-12-26T10:33:20Z",
+  "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
    0,
    0,
@@ -196,73 +328,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.524708,
+  "score": 0.261022,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "08e711f8d63d6292a693529c9111297f976ab19e",
-  "article_ids": [
-   "08e711f8d63d6292a693529c9111297f976ab19e"
-  ],
-  "lead_article_id": "08e711f8d63d6292a693529c9111297f976ab19e",
-  "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-  "headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-  "rewritten": false,
-  "description": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.499448,
-  "first_seen": "2026-12-29T14:00:55Z",
-  "last_updated": "2026-12-29T14:00:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
-  "article_ids": [
-   "105bd53caeb045e7abcd63d353fc21fdee33b278"
-  ],
-  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
-  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
-  "rewritten": false,
-  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.498787,
-  "first_seen": "2026-12-29T14:00:00Z",
-  "last_updated": "2026-12-29T14:00:00Z",
   "pulse": [
    0,
    0,
@@ -292,7 +360,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.455687,
+  "score": 0.226686,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
@@ -331,7 +399,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.44493,
+  "score": 0.221335,
   "first_seen": "2026-12-26T19:55:04Z",
   "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
@@ -363,7 +431,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.416581,
+  "score": 0.207233,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -395,7 +463,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.407468,
+  "score": 0.2027,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
@@ -427,9 +495,52 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.133833,
+  "score": 0.066577,
   "first_seen": "2026-12-28T22:48:58Z",
   "last_updated": "2026-12-28T22:48:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+  "article_ids": [
+   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
+   "3e56166820af8b077ba3327a70acc2bf91d209d3",
+   "c2d3825f79c9dd184f52b15bcb67c9b21720a1e4",
+   "55c9790fcbb7ab2520e402aa9f8f62c293cb0c3f",
+   "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+   "4909f13086234e6569c64c2d25321997291d852f",
+   "60ea8213792d7ff784a7edebed305252e2cbba72",
+   "c72b6afeadd08fd16852f239def0d1e0988af551",
+   "cc514349455fabbb46b31577b5f9d337efdc3571"
+  ],
+  "lead_article_id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
+  "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+  "headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+  "rewritten": false,
+  "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift…",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 4,
+  "topics": [],
+  "score": 0.056607,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
    0,
    0,
@@ -459,7 +570,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.105612,
+  "score": 0.052538,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
   "pulse": [
@@ -491,7 +602,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.084087,
+  "score": 0.04183,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -523,7 +634,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.076476,
+  "score": 0.038044,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -557,7 +668,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.071046,
+  "score": 0.035343,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -589,76 +700,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.067991,
+  "score": 0.033823,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1dd3842f6e8cd4884d0326ddc448813375ea4156",
-  "article_ids": [
-   "1dd3842f6e8cd4884d0326ddc448813375ea4156",
-   "a246511d2309b3f135c613c150184a72e950adb3",
-   "e624ce549e3a8606faaf991b98e14b3fcdca1fd4"
-  ],
-  "lead_article_id": "1dd3842f6e8cd4884d0326ddc448813375ea4156",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Pochettino wants Man Utd players to ignore transfer rumours",
-  "headline": "Pochettino wants Man Utd players to ignore transfer rumours",
-  "rewritten": false,
-  "description": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.067854,
-  "first_seen": "2026-12-26T10:33:20Z",
-  "last_updated": "2026-12-28T12:33:10Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "edfc418b64657c23cf32478bd07728ca03fca768",
-  "article_ids": [
-   "edfc418b64657c23cf32478bd07728ca03fca768"
-  ],
-  "lead_article_id": "edfc418b64657c23cf32478bd07728ca03fca768",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-mount-neville-var-35111074",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United star’s ‘horrible’ behaviour sparks calls for Premier League rule change",
-  "headline": "Man United star’s ‘horrible’ behaviour sparks calls for Premier League rule change",
-  "rewritten": false,
-  "description": "Manchester United enjoyed a 2-0 win over Nottingham Forest on Boxing Day, but the win wasn't without its controversy",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.055671,
-  "first_seen": "2026-12-27T19:14:52Z",
-  "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
    0,
    0,
@@ -688,7 +732,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.052454,
+  "score": 0.026094,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -720,87 +764,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.052429,
+  "score": 0.026081,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-  "article_ids": [
-   "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6",
-   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
-   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-   "3e56166820af8b077ba3327a70acc2bf91d209d3",
-   "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
-   "c2d3825f79c9dd184f52b15bcb67c9b21720a1e4",
-   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
-   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
-   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
-   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
-   "c72b6afeadd08fd16852f239def0d1e0988af551",
-   "cc514349455fabbb46b31577b5f9d337efdc3571"
-  ],
-  "lead_article_id": "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6",
-  "url": "https://strettynews.com/2026/12/26/bottom-united-wait-on-martinez-de-ligt-and-mbeumo-before-forest-visit-old-trafford",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "Bottom United wait on Martínez, De Ligt and Mbeumo before Forest visit Old Trafford",
-  "headline": "Bottom United wait on Martínez, De Ligt and Mbeumo before Forest visit Old Trafford",
-  "rewritten": false,
-  "description": "Four players are not expected back for Manchester United's Sunday game with Nottingham Forest, and three more are in doubt.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.05023,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T15:51:50Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d04edd33a0e049325c5cbf73dbb025d97580d14d",
-  "article_ids": [
-   "d04edd33a0e049325c5cbf73dbb025d97580d14d"
-  ],
-  "lead_article_id": "d04edd33a0e049325c5cbf73dbb025d97580d14d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-maguire-35110034",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
-  "headline": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
-  "rewritten": false,
-  "description": "Manchester United are working on their January transfer targets",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.033996,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -830,9 +796,78 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031518,
+  "score": 0.015679,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "1dd3842f6e8cd4884d0326ddc448813375ea4156",
+  "article_ids": [
+   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+   "508b5e26e47e346959da42b0dabe55030a99e083",
+   "1dd3842f6e8cd4884d0326ddc448813375ea4156",
+   "a246511d2309b3f135c613c150184a72e950adb3"
+  ],
+  "lead_article_id": "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United can save millions in transfer window with three players",
+  "headline": "Man United can save millions in transfer window with three players",
+  "rewritten": false,
+  "description": "Manchester United head into the transfer window with a modest budget and will have to think carefully about how they proceed for Mauricio Pochettino",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.013521,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T11:03:54Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d04edd33a0e049325c5cbf73dbb025d97580d14d",
+  "article_ids": [
+   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
+   "d04edd33a0e049325c5cbf73dbb025d97580d14d"
+  ],
+  "lead_article_id": "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-live-transfer-toney-35105512",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United transfer news: Darwin Nunez bombshell move and Jean-Philippe Mateta's stance",
+  "headline": "Man United transfer news: Darwin Nunez bombshell move and Jean-Philippe Mateta's stance",
+  "rewritten": false,
+  "description": "Manchester United are expected to dip into the transfer window for new recruits this January",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.010314,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -864,45 +899,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.018819,
+  "score": 0.009362,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-27T16:40:52Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-  "article_ids": [
-   "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
-   "4d02c91cfe5a64d589f472aa5d5467ba2486c01f",
-   "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-   "60ea8213792d7ff784a7edebed305252e2cbba72"
-  ],
-  "lead_article_id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-gave-manchester-united-35105598",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
-  "headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
-  "rewritten": false,
-  "description": "Man Utd spent Christmas Day at the foot of the Premier League table but Mauricio Pochettino was happy to give his squad the day off rather than calling them into Carrington",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.018137,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -932,7 +931,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.017523,
+  "score": 0.008717,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -964,9 +963,48 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014535,
+  "score": 0.007231,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+  "article_ids": [
+   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
+   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+   "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
+   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
+   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
+   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
+   "edfc418b64657c23cf32478bd07728ca03fca768"
+  ],
+  "lead_article_id": "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-suffer-double-injury-35105585",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United suffer double injury blow as update issued on five players",
+  "headline": "Manchester United suffer double injury blow as update issued on five players",
+  "rewritten": false,
+  "description": "Man Utd face Nottingham Forest at Old Trafford on Sunday in a game that is absolutely vital to their attempt to climb out of the Premier League relegation zone.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.007221,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
    0,
    0,
@@ -996,41 +1034,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014209,
+  "score": 0.007068,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4909f13086234e6569c64c2d25321997291d852f",
-  "article_ids": [
-   "4909f13086234e6569c64c2d25321997291d852f"
-  ],
-  "lead_article_id": "4909f13086234e6569c64c2d25321997291d852f",
-  "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-  "headline": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-  "rewritten": false,
-  "description": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.012684,
-  "first_seen": "2026-12-27T19:14:52Z",
-  "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
    0,
    0,
@@ -1061,7 +1067,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009716,
+  "score": 0.004833,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
   "pulse": [
@@ -1093,7 +1099,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004384,
+  "score": 0.002181,
   "first_seen": "2026-12-27T07:21:33Z",
   "last_updated": "2026-12-27T07:21:33Z",
   "pulse": [
@@ -1108,30 +1114,28 @@
   ]
  },
  {
-  "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
+  "id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
   "article_ids": [
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
-   "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-   "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
-   "508b5e26e47e346959da42b0dabe55030a99e083",
-   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f"
+   "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
+   "4d02c91cfe5a64d589f472aa5d5467ba2486c01f"
   ],
-  "lead_article_id": "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-live-35105512",
+  "lead_article_id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-gave-manchester-united-35105598",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
-  "headline": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
+  "original_headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
+  "headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
   "rewritten": false,
-  "description": "Manchester United have a lot of work to do in the Premier League and the transfer market with preparations for Nottingham Forest well underway",
+  "description": "Man Utd spent Christmas Day at the foot of the Premier League table but Mauricio Pochettino was happy to give his squad the day off rather than calling them into Carrington",
   "outlets": [
+   "BBC Sport",
    "MEN - Manchester United FC"
   ],
-  "outlet_count": 1,
+  "outlet_count": 2,
   "topics": [],
-  "score": 0.003296,
+  "score": 0.001095,
   "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-27T13:52:36Z",
+  "last_updated": "2026-12-26T15:29:27Z",
   "pulse": [
    0,
    0,
@@ -1161,73 +1165,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001222,
+  "score": 0.000608,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
-  "article_ids": [
-   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77"
-  ],
-  "lead_article_id": "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United can save millions in transfer window with three players",
-  "headline": "Man United can save millions in transfer window with three players",
-  "rewritten": false,
-  "description": "Manchester United head into the transfer window with a modest budget and will have to think carefully about how they proceed for Mauricio Pochettino",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000998,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-26T14:16:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5928836f7a47e898c6bfb89fb183c3b1f3a4f725",
-  "article_ids": [
-   "5928836f7a47e898c6bfb89fb183c3b1f3a4f725"
-  ],
-  "lead_article_id": "5928836f7a47e898c6bfb89fb183c3b1f3a4f725",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/police-issue-statement-over-man-35105909",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Police issue statement over Man United protests ahead of first Old Trafford game after Carrington chaos",
-  "headline": "Police issue statement over Man United protests ahead of first Old Trafford game after Carrington chaos",
-  "rewritten": false,
-  "description": "Two officers were injured and an arrest was made after the team bus was stopped from leaving the training complex",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000838,
-  "first_seen": "2026-12-26T12:15:37Z",
-  "last_updated": "2026-12-26T12:15:37Z",
   "pulse": [
    0,
    0,
