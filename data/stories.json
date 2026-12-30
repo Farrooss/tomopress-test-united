@@ -1,26 +1,63 @@
 [
  {
-  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
   "article_ids": [
+   "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c"
+  ],
+  "lead_article_id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-star-ruled-out-35120554",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United star ruled out for 'a few weeks' in latest injury blow",
+  "headline": "Manchester United star ruled out for 'a few weeks' in latest injury blow",
+  "rewritten": false,
+  "description": "Mason Mount missed training on Tuesday and Mauricio Pochettino has confirmed he will be out for \"a few weeks\"",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.959101,
+  "first_seen": "2026-12-30T19:17:28Z",
+  "last_updated": "2026-12-30T19:17:28Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+  "article_ids": [
+   "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+   "60ea8213792d7ff784a7edebed305252e2cbba72",
+   "c72b6afeadd08fd16852f239def0d1e0988af551",
+   "cc514349455fabbb46b31577b5f9d337efdc3571",
    "105bd53caeb045e7abcd63d353fc21fdee33b278",
    "b761b8c153b675ccbb9a3e53ff3e38d48631ea19"
   ],
-  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
-  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "lead_article_id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Pochettino 'so happy' with win over Forest",
+  "headline": "Pochettino 'so happy' with win over Forest",
   "rewritten": false,
-  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "description": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
   "outlets": [
+   "BBC Sport",
    "MEN - Manchester United FC",
    "Stretty News"
   ],
-  "outlet_count": 2,
+  "outlet_count": 3,
   "topics": [],
-  "score": 1.321234,
-  "first_seen": "2026-12-29T14:00:00Z",
+  "score": 0.877814,
+  "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-30T07:19:13Z",
   "pulse": [
    0,
@@ -29,6 +66,80 @@
    0,
    0,
    0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7dadcc52b8075bedb650c897d0f053fb2464cede",
+  "article_ids": [
+   "7dadcc52b8075bedb650c897d0f053fb2464cede"
+  ],
+  "lead_article_id": "7dadcc52b8075bedb650c897d0f053fb2464cede",
+  "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/luxury-indoor-golf-venue-backed-35117723",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Luxury indoor golf venue backed by Manchester United players suddenly closes - as staff and customers left in the dark",
+  "headline": "Luxury indoor golf venue backed by Manchester United players suddenly closes - as staff and customers left in the dark",
+  "rewritten": false,
+  "description": "Customers claim they turned up for pre-paid golf sessions to find the lights off, doors locked and a sign stating 'closed' on the door",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.871849,
+  "first_seen": "2026-12-30T15:59:19Z",
+  "last_updated": "2026-12-30T15:59:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
+  "article_ids": [
+   "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
+   "f5d6f1b372839528e397755eae24126e3318f736",
+   "145ed0abb71fcbeb4ff3063cc6ba25bc6851a8d6",
+   "667115c8eef3d4eb81bf15598105f8445be8b87f",
+   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0",
+   "17dfa9bde5faa51e928f9807dc653f379d8346ba",
+   "a549239ef6da8e71fc92f1f85872c625a484f97d",
+   "64b0d04b4e106505122d1d1bbc3269bcfe326330",
+   "1798f3cd4b8bf4fdc257086530719fc7bbe8b098",
+   "c282dbad9d560ff434ca811f28a6662e02ac7d29"
+  ],
+  "lead_article_id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
+  "url": "https://strettynews.com/2026/12/29/united-chase-first-back-to-back-league-wins-as-sunderland-arrive-without-angulo",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
+  "headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
+  "rewritten": false,
+  "description": "Manchester United can draw level with Sunderland by beating them at Old Trafford on Wednesday night. Cunha is expected back, but Martínez, De Ligt and Dorgu remain doubts for the final game of 2026.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.731262,
+  "first_seen": "2026-12-29T07:19:04Z",
+  "last_updated": "2026-12-30T20:05:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0,
    0
   ]
@@ -53,50 +164,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.03351,
+  "score": 0.667749,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T04:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
-  "article_ids": [
-   "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
-   "f5d6f1b372839528e397755eae24126e3318f736",
-   "145ed0abb71fcbeb4ff3063cc6ba25bc6851a8d6",
-   "667115c8eef3d4eb81bf15598105f8445be8b87f",
-   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0",
-   "17dfa9bde5faa51e928f9807dc653f379d8346ba",
-   "a549239ef6da8e71fc92f1f85872c625a484f97d",
-   "64b0d04b4e106505122d1d1bbc3269bcfe326330",
-   "1798f3cd4b8bf4fdc257086530719fc7bbe8b098"
-  ],
-  "lead_article_id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
-  "url": "https://strettynews.com/2026/12/29/united-chase-first-back-to-back-league-wins-as-sunderland-arrive-without-angulo",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
-  "headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
-  "rewritten": false,
-  "description": "Manchester United can draw level with Sunderland by beating them at Old Trafford on Wednesday night. Cunha is expected back, but Martínez, De Ligt and Dorgu remain doubts for the final game of 2026.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.886107,
-  "first_seen": "2026-12-29T07:19:04Z",
-  "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -126,7 +196,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.80715,
+  "score": 0.591091,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -158,7 +228,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.791714,
+  "score": 0.557821,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
@@ -179,6 +249,7 @@
    "f2357704094f54c16d462565d0599a369bab66b8",
    "b201d11238d0d80340960eb0df9e1b9012be7d2c",
    "fe23b78f64ba430bef46f9e297158c793e1e2743",
+   "55c9790fcbb7ab2520e402aa9f8f62c293cb0c3f",
    "8c68bcd2a1cfd26c0d1cb6603cf0429f87a6a7b3",
    "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4"
   ],
@@ -198,8 +269,8 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.497827,
-  "first_seen": "2026-12-27T18:23:27Z",
+  "score": 0.279795,
+  "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T21:34:59Z",
   "pulse": [
    0,
@@ -230,9 +301,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.478428,
+  "score": 0.268892,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "article_ids": [
+   "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af"
+  ],
+  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "rewritten": false,
+  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.265472,
+  "first_seen": "2026-12-28T22:48:58Z",
+  "last_updated": "2026-12-30T15:27:35Z",
   "pulse": [
    0,
    0,
@@ -262,7 +366,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.410455,
+  "score": 0.230689,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-29T19:48:33Z",
   "pulse": [
@@ -296,7 +400,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.367546,
+  "score": 0.206572,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
@@ -328,9 +432,48 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.261022,
+  "score": 0.146703,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d754c2984ce5d7852e3304b757864794946f190b",
+  "article_ids": [
+   "d754c2984ce5d7852e3304b757864794946f190b",
+   "29dc4bff9be6cc8a046c89e382bf7824f9f0dc8a",
+   "a246511d2309b3f135c613c150184a72e950adb3",
+   "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
+   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
+   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f"
+  ],
+  "lead_article_id": "d754c2984ce5d7852e3304b757864794946f190b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-stance-marcus-rashford-35109939",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino stance on Marcus Rashford transfer from Man United amid Bayern Munich interest",
+  "headline": "Mauricio Pochettino stance on Marcus Rashford transfer from Man United amid Bayern Munich interest",
+  "rewritten": false,
+  "description": "Marcus Rashford was on the scoresheet for Manchester United for the first time in more than two years as Mauricio Pochettino's side beat Nottingham Forest.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.141266,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
    0,
    0,
@@ -360,48 +503,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.226686,
+  "score": 0.127405,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
-  "article_ids": [
-   "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
-   "d754c2984ce5d7852e3304b757864794946f190b",
-   "29dc4bff9be6cc8a046c89e382bf7824f9f0dc8a",
-   "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
-   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
-   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f"
-  ],
-  "lead_article_id": "5324c5a05f63537bd1e825ccc8a72f10d4e145e7",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-rashford-bayern-transfer-35107697",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
-  "headline": "Marcus Rashford 'targeted by Bayern Munich' as Man United exit talks initiated",
-  "rewritten": false,
-  "description": "Bayern Munich will dip into the January transfer window for a striker given Harry Kane is expected to be sidelined until March with an ankle injury",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.221335,
-  "first_seen": "2026-12-26T19:55:04Z",
-  "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
    0,
    0,
@@ -431,7 +535,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.207233,
+  "score": 0.116471,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -463,84 +567,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.2027,
+  "score": 0.113924,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "article_ids": [
-   "10f66206abbc3fcfa5d1d6037d02f110198fa144"
-  ],
-  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "rewritten": false,
-  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.066577,
-  "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2026-12-28T22:48:58Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-  "article_ids": [
-   "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-   "3e56166820af8b077ba3327a70acc2bf91d209d3",
-   "c2d3825f79c9dd184f52b15bcb67c9b21720a1e4",
-   "55c9790fcbb7ab2520e402aa9f8f62c293cb0c3f",
-   "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-   "4909f13086234e6569c64c2d25321997291d852f",
-   "60ea8213792d7ff784a7edebed305252e2cbba72",
-   "c72b6afeadd08fd16852f239def0d1e0988af551",
-   "cc514349455fabbb46b31577b5f9d337efdc3571"
-  ],
-  "lead_article_id": "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
-  "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-  "headline": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-  "rewritten": false,
-  "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift…",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian",
-   "Stretty News"
-  ],
-  "outlet_count": 4,
-  "topics": [],
-  "score": 0.056607,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
    0,
    0,
@@ -570,7 +599,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.052538,
+  "score": 0.029528,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
   "pulse": [
@@ -602,7 +631,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.04183,
+  "score": 0.02351,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -634,7 +663,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038044,
+  "score": 0.021382,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -668,7 +697,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.035343,
+  "score": 0.019864,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -700,7 +729,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.033823,
+  "score": 0.01901,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
   "pulse": [
@@ -732,7 +761,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026094,
+  "score": 0.014665,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -764,9 +793,50 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.026081,
+  "score": 0.014658,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+  "article_ids": [
+   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+   "3e56166820af8b077ba3327a70acc2bf91d209d3",
+   "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
+   "c2d3825f79c9dd184f52b15bcb67c9b21720a1e4",
+   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
+   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
+   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
+   "edfc418b64657c23cf32478bd07728ca03fca768"
+  ],
+  "lead_article_id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/baleba-yoro-sesko-de-ligt-35097555",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
+  "headline": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
+  "rewritten": false,
+  "description": "Man United face Nottingham Forest today knowing they need a win to boost their Premier League survival chances.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.012718,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
    0,
    0,
@@ -796,45 +866,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015679,
+  "score": 0.008812,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1dd3842f6e8cd4884d0326ddc448813375ea4156",
-  "article_ids": [
-   "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
-   "508b5e26e47e346959da42b0dabe55030a99e083",
-   "1dd3842f6e8cd4884d0326ddc448813375ea4156",
-   "a246511d2309b3f135c613c150184a72e950adb3"
-  ],
-  "lead_article_id": "a5e311f151a1b2c486baa811b6f4dc1dd6a68a77",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-mauricio-pochettino-35106603",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United can save millions in transfer window with three players",
-  "headline": "Man United can save millions in transfer window with three players",
-  "rewritten": false,
-  "description": "Manchester United head into the transfer window with a modest budget and will have to think carefully about how they proceed for Mauricio Pochettino",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.013521,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T11:03:54Z",
   "pulse": [
    0,
    0,
@@ -865,7 +899,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.010314,
+  "score": 0.005797,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
@@ -899,7 +933,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.009362,
+  "score": 0.005262,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-27T16:40:52Z",
   "pulse": [
@@ -931,7 +965,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008717,
+  "score": 0.004899,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -963,48 +997,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007231,
+  "score": 0.004064,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-  "article_ids": [
-   "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
-   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-   "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
-   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
-   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
-   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
-   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
-   "edfc418b64657c23cf32478bd07728ca03fca768"
-  ],
-  "lead_article_id": "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-suffer-double-injury-35105585",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United suffer double injury blow as update issued on five players",
-  "headline": "Manchester United suffer double injury blow as update issued on five players",
-  "rewritten": false,
-  "description": "Man Utd face Nottingham Forest at Old Trafford on Sunday in a game that is absolutely vital to their attempt to climb out of the Premier League relegation zone.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.007221,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
    0,
    0,
@@ -1034,9 +1029,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007068,
+  "score": 0.003973,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "4909f13086234e6569c64c2d25321997291d852f",
+  "article_ids": [
+   "4909f13086234e6569c64c2d25321997291d852f"
+  ],
+  "lead_article_id": "4909f13086234e6569c64c2d25321997291d852f",
+  "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+  "headline": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+  "rewritten": false,
+  "description": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows…",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.003546,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
    0,
    0,
@@ -1067,7 +1094,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004833,
+  "score": 0.002716,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
   "pulse": [
@@ -1099,75 +1126,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002181,
+  "score": 0.001226,
   "first_seen": "2026-12-27T07:21:33Z",
   "last_updated": "2026-12-27T07:21:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
-  "article_ids": [
-   "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
-   "4d02c91cfe5a64d589f472aa5d5467ba2486c01f"
-  ],
-  "lead_article_id": "6fadbebc7a48a8adc5cd8a09369fcb6c08abb7e1",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/mauricio-pochettino-gave-manchester-united-35105598",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
-  "headline": "Why Mauricio Pochettino gave Manchester United players Christmas Day off",
-  "rewritten": false,
-  "description": "Man Utd spent Christmas Day at the foot of the Premier League table but Mauricio Pochettino was happy to give his squad the day off rather than calling them into Carrington",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.001095,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-26T15:29:27Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "461b89bc5ea60ab3846844f16e20b65f2140afaa",
-  "article_ids": [
-   "461b89bc5ea60ab3846844f16e20b65f2140afaa"
-  ],
-  "lead_article_id": "461b89bc5ea60ab3846844f16e20b65f2140afaa",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/alejandro-garnacho-united-villa-chelsea-35107198",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
-  "headline": "Alejandro Garnacho reaches new low after Man United hints as transfer wish confirmed",
-  "rewritten": false,
-  "description": "Alejandro Garnacho wants to leave Aston Villa in January with Unai Emery confirming the winger's desire to exit after being left out of eight consecutive Premier League squads",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000608,
-  "first_seen": "2026-12-26T16:37:05Z",
-  "last_updated": "2026-12-26T16:37:05Z",
   "pulse": [
    0,
    0,
