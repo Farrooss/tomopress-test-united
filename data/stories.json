@@ -1,12 +1,49 @@
 [
  {
+  "id": "9c997a45ca119d2908afc816465829b2c6941d7c",
+  "article_ids": [
+   "9c997a45ca119d2908afc816465829b2c6941d7c",
+   "e781a09e3683fcf7b246e3dba18393a8b4ecbb64"
+  ],
+  "lead_article_id": "9c997a45ca119d2908afc816465829b2c6941d7c",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd transfer stance could open door to Amad exit",
+  "headline": "Man Utd transfer stance could open door to Amad exit",
+  "rewritten": false,
+  "description": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.304353,
+  "first_seen": "2026-12-28T17:25:57Z",
+  "last_updated": "2026-12-30T04:30:00Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
   "article_ids": [
    "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
    "f5d6f1b372839528e397755eae24126e3318f736",
    "145ed0abb71fcbeb4ff3063cc6ba25bc6851a8d6",
    "667115c8eef3d4eb81bf15598105f8445be8b87f",
-   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0"
+   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0",
+   "17dfa9bde5faa51e928f9807dc653f379d8346ba",
+   "a549239ef6da8e71fc92f1f85872c625a484f97d",
+   "64b0d04b4e106505122d1d1bbc3269bcfe326330"
   ],
   "lead_article_id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
   "url": "https://strettynews.com/2026/12/29/united-chase-first-back-to-back-league-wins-as-sunderland-arrive-without-angulo",
@@ -22,14 +59,14 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.352061,
+  "score": 1.118321,
   "first_seen": "2026-12-29T07:19:04Z",
-  "last_updated": "2026-12-29T16:00:18Z",
+  "last_updated": "2026-12-30T05:00:00Z",
   "pulse": [
+   1,
    0,
    0,
-   0,
-   0,
+   1,
    0,
    0,
    0,
@@ -63,11 +100,11 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.9853,
+  "score": 0.814965,
   "first_seen": "2026-12-27T18:23:27Z",
   "last_updated": "2026-12-29T21:34:59Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -95,11 +132,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.947194,
+  "score": 0.783446,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -127,9 +164,137 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.900027,
+  "score": 0.744433,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-29T19:48:33Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
+  "article_ids": [
+   "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa"
+  ],
+  "lead_article_id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cx2441rzpl47o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
+  "headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
+  "rewritten": false,
+  "description": "Cristiano Ronaldo urged world leaders to \"stop the wars\" at the Globe Soccer Awards in Dubai, UAE, on Monday. The Al-Nassr captain was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.524708,
+  "first_seen": "2026-12-29T14:35:05Z",
+  "last_updated": "2026-12-29T14:35:05Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "08e711f8d63d6292a693529c9111297f976ab19e",
+  "article_ids": [
+   "08e711f8d63d6292a693529c9111297f976ab19e"
+  ],
+  "lead_article_id": "08e711f8d63d6292a693529c9111297f976ab19e",
+  "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+  "headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+  "rewritten": false,
+  "description": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.499448,
+  "first_seen": "2026-12-29T14:00:55Z",
+  "last_updated": "2026-12-29T14:00:55Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "article_ids": [
+   "105bd53caeb045e7abcd63d353fc21fdee33b278"
+  ],
+  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "rewritten": false,
+  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.498787,
+  "first_seen": "2026-12-29T14:00:00Z",
+  "last_updated": "2026-12-29T14:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
+  "article_ids": [
+   "cbf59e8b998ba5a244893217baabd60d72e0007d"
+  ],
+  "lead_article_id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-wayne-rooney-january-35114387",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "rewritten": false,
+  "description": "Wayne Rooney has pulled no punches as he discusses which Manchester United players he thinks should be sold in January",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.455687,
+  "first_seen": "2026-12-29T12:57:25Z",
+  "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
    0,
    0,
@@ -166,137 +331,9 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.786286,
+  "score": 0.44493,
   "first_seen": "2026-12-26T19:55:04Z",
   "last_updated": "2026-12-29T10:28:04Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
-  "article_ids": [
-   "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa"
-  ],
-  "lead_article_id": "05b4db28e9ecff22bfdeaa7d32ac1005c9a89afa",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cx2441rzpl47o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
-  "headline": "'Stop the war. The world needs peace' - Cristiano Ronaldo",
-  "rewritten": false,
-  "description": "Cristiano Ronaldo urged world leaders to \"stop the wars\" at the Globe Soccer Awards in Dubai, UAE, on Monday. The Al-Nassr captain was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.773973,
-  "first_seen": "2026-12-29T14:35:05Z",
-  "last_updated": "2026-12-29T14:35:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "08e711f8d63d6292a693529c9111297f976ab19e",
-  "article_ids": [
-   "08e711f8d63d6292a693529c9111297f976ab19e"
-  ],
-  "lead_article_id": "08e711f8d63d6292a693529c9111297f976ab19e",
-  "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-  "headline": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
-  "rewritten": false,
-  "description": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.761348,
-  "first_seen": "2026-12-29T14:00:55Z",
-  "last_updated": "2026-12-29T14:00:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
-  "article_ids": [
-   "105bd53caeb045e7abcd63d353fc21fdee33b278"
-  ],
-  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
-  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
-  "rewritten": false,
-  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.761012,
-  "first_seen": "2026-12-29T14:00:00Z",
-  "last_updated": "2026-12-29T14:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
-  "article_ids": [
-   "cbf59e8b998ba5a244893217baabd60d72e0007d"
-  ],
-  "lead_article_id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-wayne-rooney-january-35114387",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
-  "headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
-  "rewritten": false,
-  "description": "Wayne Rooney has pulled no punches as he discusses which Manchester United players he thinks should be sold in January",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.738429,
-  "first_seen": "2026-12-29T12:57:25Z",
-  "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
    0,
    0,
@@ -326,7 +363,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.716671,
+  "score": 0.416581,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -358,7 +395,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.711406,
+  "score": 0.407468,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
@@ -390,7 +427,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.236512,
+  "score": 0.133833,
   "first_seen": "2026-12-28T22:48:58Z",
   "last_updated": "2026-12-28T22:48:58Z",
   "pulse": [
@@ -422,7 +459,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.186639,
+  "score": 0.105612,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
   "pulse": [
@@ -454,41 +491,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.148599,
+  "score": 0.084087,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9c997a45ca119d2908afc816465829b2c6941d7c",
-  "article_ids": [
-   "9c997a45ca119d2908afc816465829b2c6941d7c"
-  ],
-  "lead_article_id": "9c997a45ca119d2908afc816465829b2c6941d7c",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd transfer stance could open door to Amad exit",
-  "headline": "Man Utd transfer stance could open door to Amad exit",
-  "rewritten": false,
-  "description": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.148346,
-  "first_seen": "2026-12-28T17:25:57Z",
-  "last_updated": "2026-12-28T17:25:57Z",
   "pulse": [
    0,
    0,
@@ -518,7 +523,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.135149,
+  "score": 0.076476,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -552,7 +557,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.125553,
+  "score": 0.071046,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -584,7 +589,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.120155,
+  "score": 0.067991,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
   "pulse": [
@@ -619,7 +624,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.119913,
+  "score": 0.067854,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-28T12:33:10Z",
   "pulse": [
@@ -651,7 +656,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.098382,
+  "score": 0.055671,
   "first_seen": "2026-12-27T19:14:52Z",
   "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
@@ -683,7 +688,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.092697,
+  "score": 0.052454,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -715,7 +720,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.092652,
+  "score": 0.052429,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
   "pulse": [
@@ -732,9 +737,6 @@
  {
   "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
   "article_ids": [
-   "d5467f6950a38262f0866b085d897772d192ab90",
-   "28b9e567d686be1681f96e816845f223d490bb2c",
-   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
    "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6",
    "81d8cbf4b916aed8201fe9eccd86a930f9c51629",
    "079f8dcf123e2ff26dff2710bee6d9cd16b8ed62",
@@ -749,14 +751,14 @@
    "c72b6afeadd08fd16852f239def0d1e0988af551",
    "cc514349455fabbb46b31577b5f9d337efdc3571"
   ],
-  "lead_article_id": "d5467f6950a38262f0866b085d897772d192ab90",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-could-add-three-35097171",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United could add three players to their strongest team vs Nottingham Forest",
-  "headline": "Manchester United could add three players to their strongest team vs Nottingham Forest",
+  "lead_article_id": "9a11cfbea15f0fcc65ccec552f8a51dd850a4ad6",
+  "url": "https://strettynews.com/2026/12/26/bottom-united-wait-on-martinez-de-ligt-and-mbeumo-before-forest-visit-old-trafford",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Bottom United wait on Martínez, De Ligt and Mbeumo before Forest visit Old Trafford",
+  "headline": "Bottom United wait on Martínez, De Ligt and Mbeumo before Forest visit Old Trafford",
   "rewritten": false,
-  "description": "Man United are preparing for a crucial game in their bid to avoid the drop as they host Nottingham Forest in the Premier League.",
+  "description": "Four players are not expected back for Manchester United's Sunday game with Nottingham Forest, and three more are in doubt.",
   "outlets": [
    "MEN - Manchester United FC",
    "Manchester United | The Guardian",
@@ -764,7 +766,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.080938,
+  "score": 0.05023,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
@@ -796,7 +798,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.060078,
+  "score": 0.033996,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
@@ -828,7 +830,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.055699,
+  "score": 0.031518,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
   "pulse": [
@@ -862,7 +864,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.033257,
+  "score": 0.018819,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-27T16:40:52Z",
   "pulse": [
@@ -898,7 +900,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.032052,
+  "score": 0.018137,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T04:00:00Z",
   "pulse": [
@@ -930,7 +932,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.030967,
+  "score": 0.017523,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -962,7 +964,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.025687,
+  "score": 0.014535,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
   "pulse": [
@@ -994,7 +996,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02511,
+  "score": 0.014209,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
   "pulse": [
@@ -1026,7 +1028,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.022416,
+  "score": 0.012684,
   "first_seen": "2026-12-27T19:14:52Z",
   "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
@@ -1059,7 +1061,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01717,
+  "score": 0.009716,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
   "pulse": [
@@ -1091,7 +1093,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007747,
+  "score": 0.004384,
   "first_seen": "2026-12-27T07:21:33Z",
   "last_updated": "2026-12-27T07:21:33Z",
   "pulse": [
@@ -1108,25 +1110,26 @@
  {
   "id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
   "article_ids": [
+   "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
    "0f99fe96c176d464be154bc8f7a81aa40a485be9",
    "4eaf2c4f46e50f7976edc0de2d7072da9785e5f5",
    "508b5e26e47e346959da42b0dabe55030a99e083",
    "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f"
   ],
-  "lead_article_id": "0f99fe96c176d464be154bc8f7a81aa40a485be9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-fernandez-35105858",
+  "lead_article_id": "0e4caa0f082c972ea59ddbd1e504ac4310cb7f53",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-live-35105512",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United receive positive answer as striker responds to transfer question",
-  "headline": "Man United receive positive answer as striker responds to transfer question",
+  "original_headline": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
+  "headline": "Man United transfer news LIVE: Target responds as Mauricio Pochettino makes decisive call",
   "rewritten": false,
-  "description": "Manchester United are expected to be active in the January transfer marker with a forward among their priorities for Mauricio Pochettino's squad",
+  "description": "Manchester United have a lot of work to do in the Premier League and the transfer market with preparations for Nottingham Forest well underway",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00619,
+  "score": 0.003296,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-27T13:52:36Z",
   "pulse": [
@@ -1158,7 +1161,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00216,
+  "score": 0.001222,
   "first_seen": "2026-12-26T16:37:05Z",
   "last_updated": "2026-12-26T16:37:05Z",
   "pulse": [
@@ -1190,7 +1193,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001763,
+  "score": 0.000998,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-26T14:16:33Z",
   "pulse": [
@@ -1222,41 +1225,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001481,
+  "score": 0.000838,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-26T12:15:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ced083d036aecd05d747da053e8f8499bafa724a",
-  "article_ids": [
-   "ced083d036aecd05d747da053e8f8499bafa724a"
-  ],
-  "lead_article_id": "ced083d036aecd05d747da053e8f8499bafa724a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-dodged-transfer-bullet-35099851",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
-  "headline": "Manchester United dodged a transfer bullet - but it could still come back to haunt them",
-  "rewritten": false,
-  "description": "Nottingham Forest's striker could haunt Man United when they visit Old Trafford for their first festive fixture this evening.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000861,
-  "first_seen": "2026-12-24T18:00:30Z",
-  "last_updated": "2026-12-26T06:00:00Z",
   "pulse": [
    0,
    0,
