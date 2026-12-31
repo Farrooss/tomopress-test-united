@@ -7,7 +7,8 @@
    "96a5551f7300c43a07246a96bae1c05fa5c2668b",
    "2837e459ac3fccb315630413a47172e5d6997bab",
    "5ff36d1ceaf13973bf4d71ad083bbc93ca7e3448",
-   "68822fb6f91fb4834a5d0e9691b07636a22155cd"
+   "68822fb6f91fb4834a5d0e9691b07636a22155cd",
+   "9aebfbf5eef1b91f973e56f684b0a52f333fe662"
   ],
   "lead_article_id": "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-being-rescued-two-35120540",
@@ -20,13 +21,14 @@
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
+   "Manchester United | The Guardian",
+   "Stretty News"
   ],
-  "outlet_count": 3,
+  "outlet_count": 4,
   "topics": [],
-  "score": 2.168848,
+  "score": 2.429496,
   "first_seen": "2026-12-30T21:22:41Z",
-  "last_updated": "2026-12-31T06:00:00Z",
+  "last_updated": "2026-12-31T07:11:23Z",
   "pulse": [
    0,
    0,
@@ -39,12 +41,49 @@
   ]
  },
  {
+  "id": "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
+  "article_ids": [
+   "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
+   "0affec64e6e22fa92fcaf2a6d5801cfd23dba647",
+   "905fb9097c7613400d0c18d6ef3fb34b6269ee7a"
+  ],
+  "lead_article_id": "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Real Madrid agree to sign Gabriel on three-year deal",
+  "headline": "Real Madrid agree to sign Gabriel on three-year deal",
+  "rewritten": false,
+  "description": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+  "outlets": [
+   "BBC Sport",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.957651,
+  "first_seen": "2026-12-31T16:28:02Z",
+  "last_updated": "2026-12-31T17:43:10Z",
+  "pulse": [
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
   "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
   "article_ids": [
    "105bd53caeb045e7abcd63d353fc21fdee33b278",
    "b761b8c153b675ccbb9a3e53ff3e38d48631ea19",
    "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
-   "e4ba4f83d68201865a464050495df68e8a3c6ca3"
+   "e4ba4f83d68201865a464050495df68e8a3c6ca3",
+   "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
+   "2939aa06831d0294b956ee51a2c3a899f9eaaa27"
   ],
   "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
@@ -61,9 +100,137 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.504597,
+  "score": 1.175375,
   "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-30T23:08:07Z",
+  "last_updated": "2026-12-31T11:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "42df26dcbe6ed33b15eabe0071cb9530462ab877",
+  "article_ids": [
+   "42df26dcbe6ed33b15eabe0071cb9530462ab877"
+  ],
+  "lead_article_id": "42df26dcbe6ed33b15eabe0071cb9530462ab877",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+  "headline": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+  "rewritten": false,
+  "description": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.935888,
+  "first_seen": "2026-12-31T15:32:45Z",
+  "last_updated": "2026-12-31T15:32:45Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0a523ac5222f4c70dd74de57e9f7fe90afd89860",
+  "article_ids": [
+   "0a523ac5222f4c70dd74de57e9f7fe90afd89860"
+  ],
+  "lead_article_id": "0a523ac5222f4c70dd74de57e9f7fe90afd89860",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd have clicked under Pochettino - Mainoo",
+  "headline": "Man Utd have clicked under Pochettino - Mainoo",
+  "rewritten": false,
+  "description": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.845041,
+  "first_seen": "2026-12-31T12:00:37Z",
+  "last_updated": "2026-12-31T12:00:37Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "71b8965f95b280ead80976c0c5036034a7f4b35b",
+  "article_ids": [
+   "71b8965f95b280ead80976c0c5036034a7f4b35b"
+  ],
+  "lead_article_id": "71b8965f95b280ead80976c0c5036034a7f4b35b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/man-united-kobbie-mainoo-training-35120837",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Kobbie Mainoo opens up about Manchester United training change",
+  "headline": "Kobbie Mainoo opens up about Manchester United training change",
+  "rewritten": false,
+  "description": "Man Utd midfielder Kobbie Mainoo spoke to the media after the Reds' win against Sunderland on Wednesday.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.84479,
+  "first_seen": "2026-12-31T12:00:00Z",
+  "last_updated": "2026-12-31T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "78dba40001a71f06d284f87371ac5b6e9b3c5228",
+  "article_ids": [
+   "78dba40001a71f06d284f87371ac5b6e9b3c5228"
+  ],
+  "lead_article_id": "78dba40001a71f06d284f87371ac5b6e9b3c5228",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Maguire penalty award at Arsenal was incorrect - panel",
+  "headline": "Maguire penalty award at Arsenal was incorrect - panel",
+  "rewritten": false,
+  "description": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.798227,
+  "first_seen": "2026-12-31T10:02:13Z",
+  "last_updated": "2026-12-31T10:02:13Z",
   "pulse": [
    0,
    0,
@@ -93,14 +260,46 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.966869,
+  "score": 0.755308,
   "first_seen": "2026-12-31T08:07:24Z",
   "last_updated": "2026-12-31T08:07:24Z",
   "pulse": [
    0,
    0,
    0,
-   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "54efeda0e4e8f541ea9463f08726ace9aed18007",
+  "article_ids": [
+   "54efeda0e4e8f541ea9463f08726ace9aed18007"
+  ],
+  "lead_article_id": "54efeda0e4e8f541ea9463f08726ace9aed18007",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35121080",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United transfer news LIVE: £42m target arrives at Old Trafford as Pochettino makes promise",
+  "headline": "Man United transfer news LIVE: £42m target arrives at Old Trafford as Pochettino makes promise",
+  "rewritten": false,
+  "description": "Manchester United are preparing for a busy January transfer window",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.742636,
+  "first_seen": "2026-12-28T22:48:58Z",
+  "last_updated": "2026-12-31T07:32:15Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
    0,
    0,
    0,
@@ -125,7 +324,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.93635,
+  "score": 0.731467,
   "first_seen": "2026-12-31T07:00:46Z",
   "last_updated": "2026-12-31T07:00:46Z",
   "pulse": [
@@ -157,7 +356,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.936004,
+  "score": 0.731197,
   "first_seen": "2026-12-31T07:00:00Z",
   "last_updated": "2026-12-31T07:00:00Z",
   "pulse": [
@@ -189,7 +388,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.870804,
+  "score": 0.629595,
   "first_seen": "2026-12-31T04:30:00Z",
   "last_updated": "2026-12-31T04:30:00Z",
   "pulse": [
@@ -206,7 +405,8 @@
  {
   "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
   "article_ids": [
-   "ade26e4f6c985b0138bf995b20a8f6548bbe842d"
+   "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+   "553f24049dd25a3e43243761e5b4a05cecaa8c54"
   ],
   "lead_article_id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
   "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
@@ -221,73 +421,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.767928,
+  "score": 0.599898,
   "first_seen": "2026-12-31T00:08:49Z",
-  "last_updated": "2026-12-31T00:08:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
-  "article_ids": [
-   "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed"
-  ],
-  "lead_article_id": "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
-  "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd starting to play like a Pochettino team - Hart",
-  "headline": "Man Utd starting to play like a Pochettino team - Hart",
-  "rewritten": false,
-  "description": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.763315,
-  "first_seen": "2026-12-30T23:56:18Z",
-  "last_updated": "2026-12-30T23:56:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
-  "article_ids": [
-   "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b"
-  ],
-  "lead_article_id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-sunderland-35120791",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
-  "headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
-  "rewritten": false,
-  "description": "Manchester United could have been making important moves during their clash with Sunderland, with a transfer target spotted",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.722569,
-  "first_seen": "2026-12-30T22:02:20Z",
-  "last_updated": "2026-12-30T22:02:20Z",
+  "last_updated": "2026-12-31T10:05:55Z",
   "pulse": [
    0,
    0,
@@ -318,9 +454,41 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.708909,
+  "score": 0.497953,
   "first_seen": "2026-12-30T21:22:41Z",
   "last_updated": "2026-12-31T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+  "article_ids": [
+   "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b"
+  ],
+  "lead_article_id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-sunderland-35120791",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
+  "headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
+  "rewritten": false,
+  "description": "Manchester United could have been making important moves during their clash with Sunderland, with a transfer target spotted",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.359698,
+  "first_seen": "2026-12-30T22:02:20Z",
+  "last_updated": "2026-12-30T22:02:20Z",
   "pulse": [
    0,
    0,
@@ -350,9 +518,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.594666,
+  "score": 0.283493,
   "first_seen": "2026-12-30T19:17:28Z",
   "last_updated": "2026-12-30T19:17:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "650834ea9a1507d95085097b0096c272f0e2b923",
+  "article_ids": [
+   "650834ea9a1507d95085097b0096c272f0e2b923",
+   "a434489d022e5a0ceecd8fd08e8c89ba98b47357"
+  ],
+  "lead_article_id": "650834ea9a1507d95085097b0096c272f0e2b923",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sporting-director-pinto-35116469",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
+  "headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
+  "rewritten": false,
+  "description": "Manchester United parted ways with Jason Wilcox earlier in December",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.26463,
+  "first_seen": "2026-12-29T19:48:33Z",
+  "last_updated": "2026-12-31T09:51:36Z",
   "pulse": [
    0,
    0,
@@ -392,7 +593,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.475072,
+  "score": 0.22648,
   "first_seen": "2026-12-29T07:19:04Z",
   "last_updated": "2026-12-30T20:05:58Z",
   "pulse": [
@@ -424,7 +625,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.446688,
+  "score": 0.212948,
   "first_seen": "2026-12-30T15:59:19Z",
   "last_updated": "2026-12-30T15:59:19Z",
   "pulse": [
@@ -458,7 +659,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.225042,
+  "score": 0.107283,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T04:30:00Z",
   "pulse": [
@@ -490,7 +691,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.199207,
+  "score": 0.094967,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -522,7 +723,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.187994,
+  "score": 0.089622,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
@@ -539,29 +740,29 @@
  {
   "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
   "article_ids": [
+   "d04edd33a0e049325c5cbf73dbb025d97580d14d",
    "10f66206abbc3fcfa5d1d6037d02f110198fa144",
    "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af",
-   "7c83c3b72e833656363b5f5a7422ff22c6a3ed29",
-   "54efeda0e4e8f541ea9463f08726ace9aed18007"
+   "7c83c3b72e833656363b5f5a7422ff22c6a3ed29"
   ],
-  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+  "lead_article_id": "d04edd33a0e049325c5cbf73dbb025d97580d14d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-maguire-35110034",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "original_headline": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
+  "headline": "Man United 'pick £25m Harry Maguire replacement' as key January target decided",
   "rewritten": false,
-  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
+  "description": "Manchester United are working on their January transfer targets",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.184743,
-  "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2026-12-31T07:32:15Z",
+  "score": 0.087071,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-31T05:00:00Z",
   "pulse": [
-   1,
+   0,
    0,
    0,
    0,
@@ -598,7 +799,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.094295,
+  "score": 0.044953,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T21:34:59Z",
   "pulse": [
@@ -630,41 +831,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.090621,
+  "score": 0.043201,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "650834ea9a1507d95085097b0096c272f0e2b923",
-  "article_ids": [
-   "650834ea9a1507d95085097b0096c272f0e2b923"
-  ],
-  "lead_article_id": "650834ea9a1507d95085097b0096c272f0e2b923",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-sporting-director-pinto-35116469",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
-  "headline": "Man United 'very close to appointing new sporting director' in Premier League raid claim",
-  "rewritten": false,
-  "description": "Manchester United parted ways with Jason Wilcox earlier in December",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.077746,
-  "first_seen": "2026-12-29T19:48:33Z",
-  "last_updated": "2026-12-29T19:48:33Z",
   "pulse": [
    0,
    0,
@@ -696,7 +865,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.069618,
+  "score": 0.033189,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
@@ -728,7 +897,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.049441,
+  "score": 0.02357,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
   "pulse": [
@@ -767,7 +936,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.047609,
+  "score": 0.022696,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
@@ -799,7 +968,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042937,
+  "score": 0.020469,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
@@ -831,7 +1000,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.039253,
+  "score": 0.018713,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -863,7 +1032,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.038394,
+  "score": 0.018303,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
@@ -895,7 +1064,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009951,
+  "score": 0.004744,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
   "pulse": [
@@ -914,6 +1083,8 @@
   "article_ids": [
    "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
    "60ea8213792d7ff784a7edebed305252e2cbba72",
+   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
+   "edfc418b64657c23cf32478bd07728ca03fca768",
    "c72b6afeadd08fd16852f239def0d1e0988af551",
    "cc514349455fabbb46b31577b5f9d337efdc3571"
   ],
@@ -931,7 +1102,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.008708,
+  "score": 0.004151,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
@@ -963,7 +1134,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007923,
+  "score": 0.003777,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -995,7 +1166,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007206,
+  "score": 0.003435,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -1029,7 +1200,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.006694,
+  "score": 0.003191,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -1061,7 +1232,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006407,
+  "score": 0.003054,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
   "pulse": [
@@ -1093,7 +1264,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004942,
+  "score": 0.002356,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -1125,7 +1296,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00494,
+  "score": 0.002355,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
   "pulse": [
@@ -1157,7 +1328,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00297,
+  "score": 0.001416,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
   "pulse": [
@@ -1172,97 +1343,26 @@
   ]
  },
  {
-  "id": "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+  "id": "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
   "article_ids": [
-   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
-   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
-   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
-   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
-   "edfc418b64657c23cf32478bd07728ca03fca768"
+   "c9338b5f32503d67273c0299dd30882e2dd4f0e9"
   ],
-  "lead_article_id": "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-forest-live-protest-35084030",
+  "lead_article_id": "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-next-five-fixtures-35109912",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United v Nottingham Forest LIVE protest latest as players and staff arrive early",
-  "headline": "Manchester United v Nottingham Forest LIVE protest latest as players and staff arrive early",
+  "original_headline": "Man United's next five fixtures compared to relegation rivals after Nottingham Forest win",
+  "headline": "Man United's next five fixtures compared to relegation rivals after Nottingham Forest win",
   "rewritten": false,
-  "description": "Man United face Nottingham Forest in the Premier League today as they look to boost their chances of survival at Old Trafford.",
+  "description": "Manchester United have an interesting run of matches upcoming",
   "outlets": [
    "MEN - Manchester United FC"
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002727,
+  "score": 0.0014,
   "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T12:41:33Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d04edd33a0e049325c5cbf73dbb025d97580d14d",
-  "article_ids": [
-   "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
-   "d04edd33a0e049325c5cbf73dbb025d97580d14d"
-  ],
-  "lead_article_id": "d717d05f3822f8cfc8a0482cd0e7d3d033bc295f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-live-transfer-toney-35105512",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United transfer news: Darwin Nunez bombshell move and Jean-Philippe Mateta's stance",
-  "headline": "Man United transfer news: Darwin Nunez bombshell move and Jean-Philippe Mateta's stance",
-  "rewritten": false,
-  "description": "Manchester United are expected to dip into the transfer window for new recruits this January",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001954,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T07:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f86332f415ef87a58f9383adf5b45a45825b586a",
-  "article_ids": [
-   "b14356b90c8e544500fe3f64e3e11b9892fef301",
-   "f86332f415ef87a58f9383adf5b45a45825b586a"
-  ],
-  "lead_article_id": "b14356b90c8e544500fe3f64e3e11b9892fef301",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/manchester-united-fans-stage-protest-35108937",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United fans to stage protest at Old Trafford today for first home game since blocking team coach",
-  "headline": "Manchester United fans to stage protest at Old Trafford today for first home game since blocking team coach",
-  "rewritten": false,
-  "description": "Supporters are planning to hold aloft green and gold placards in protest",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.001773,
-  "first_seen": "2026-12-26T12:15:37Z",
-  "last_updated": "2026-12-27T16:40:52Z",
+  "last_updated": "2026-12-28T06:00:00Z",
   "pulse": [
    0,
    0,
@@ -1292,7 +1392,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001651,
+  "score": 0.000787,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -1324,7 +1424,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00137,
+  "score": 0.000653,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
   "pulse": [
@@ -1356,7 +1456,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001339,
+  "score": 0.000638,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
   "pulse": [
@@ -1388,42 +1488,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001195,
+  "score": 0.00057,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-27T19:37:18Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d334fb65517dc2fe3bf2dfdf4a6461a544349880",
-  "article_ids": [
-   "d334fb65517dc2fe3bf2dfdf4a6461a544349880",
-   "577e7e3b321980c4ba8d092b1d6e1875fb1b3940"
-  ],
-  "lead_article_id": "d334fb65517dc2fe3bf2dfdf4a6461a544349880",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-fans-holding-up-34883115",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Why Manchester United fans are holding up green and gold cards vs Nottingham Forest",
-  "headline": "Why Manchester United fans are holding up green and gold cards vs Nottingham Forest",
-  "rewritten": false,
-  "description": "Man United fans have been releasing green and gold balloons before matches at Old Trafford in recent weeks and today they are holding up green and gold placards as a show of their anger at the owners.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000915,
-  "first_seen": "2026-12-27T14:36:13Z",
-  "last_updated": "2026-12-27T17:30:52Z",
   "pulse": [
    0,
    0,
