@@ -1,5 +1,40 @@
 [
  {
+  "id": "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
+  "article_ids": [
+   "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
+   "0affec64e6e22fa92fcaf2a6d5801cfd23dba647",
+   "905fb9097c7613400d0c18d6ef3fb34b6269ee7a"
+  ],
+  "lead_article_id": "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Real Madrid agree to sign Gabriel on three-year deal",
+  "headline": "Real Madrid agree to sign Gabriel on three-year deal",
+  "rewritten": false,
+  "description": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+  "outlets": [
+   "BBC Sport",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.664693,
+  "first_seen": "2026-12-31T16:28:02Z",
+  "last_updated": "2026-12-31T17:43:10Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
   "article_ids": [
    "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
@@ -26,7 +61,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 2.429496,
+  "score": 1.614994,
   "first_seen": "2026-12-30T21:22:41Z",
   "last_updated": "2026-12-31T07:11:23Z",
   "pulse": [
@@ -41,68 +76,58 @@
   ]
  },
  {
-  "id": "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
+  "id": "eb64075e022f7724c6eee3bf8c0fc46e9bc8f8bc",
   "article_ids": [
-   "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
-   "0affec64e6e22fa92fcaf2a6d5801cfd23dba647",
-   "905fb9097c7613400d0c18d6ef3fb34b6269ee7a"
+   "eb64075e022f7724c6eee3bf8c0fc46e9bc8f8bc"
   ],
-  "lead_article_id": "f35c05b1f8c0ba3e484998cfe697f06d288f5fe3",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Real Madrid agree to sign Gabriel on three-year deal",
-  "headline": "Real Madrid agree to sign Gabriel on three-year deal",
+  "lead_article_id": "eb64075e022f7724c6eee3bf8c0fc46e9bc8f8bc",
+  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/have-drink-dad-mystery-35123805",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mystery of emotional handwritten message with £20 note left with Manchester United fans",
+  "headline": "Mystery of emotional handwritten message with £20 note left with Manchester United fans",
   "rewritten": false,
-  "description": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+  "description": "'They asked us to read it, then they just seemed to run away'",
   "outlets": [
-   "BBC Sport",
-   "Manchester United | The Guardian"
+   "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.957651,
-  "first_seen": "2026-12-31T16:28:02Z",
-  "last_updated": "2026-12-31T17:43:10Z",
+  "score": 0.863454,
+  "first_seen": "2026-12-31T18:22:10Z",
+  "last_updated": "2026-12-31T18:22:10Z",
   "pulse": [
    0,
    0,
-   2,
    0,
    0,
    0,
    0,
-   1
+   0,
+   0
   ]
  },
  {
-  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "id": "88f49bdc4073e3bc409596255d5069635c079418",
   "article_ids": [
-   "105bd53caeb045e7abcd63d353fc21fdee33b278",
-   "b761b8c153b675ccbb9a3e53ff3e38d48631ea19",
-   "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
-   "e4ba4f83d68201865a464050495df68e8a3c6ca3",
-   "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
-   "2939aa06831d0294b956ee51a2c3a899f9eaaa27"
+   "88f49bdc4073e3bc409596255d5069635c079418"
   ],
-  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
-  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "lead_article_id": "88f49bdc4073e3bc409596255d5069635c079418",
+  "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Five great Premier League free transfers, from Gullit to Okocha",
+  "headline": "Five great Premier League free transfers, from Gullit to Okocha",
   "rewritten": false,
-  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "description": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that…",
   "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Stretty News"
+   "Manchester United | The Guardian"
   ],
-  "outlet_count": 3,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.175375,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-31T11:00:00Z",
+  "score": 0.854304,
+  "first_seen": "2026-12-31T18:00:02Z",
+  "last_updated": "2026-12-31T18:00:02Z",
   "pulse": [
    0,
    0,
@@ -132,7 +157,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.935888,
+  "score": 0.795835,
   "first_seen": "2026-12-31T15:32:45Z",
   "last_updated": "2026-12-31T15:32:45Z",
   "pulse": [
@@ -164,7 +189,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.845041,
+  "score": 0.718583,
   "first_seen": "2026-12-31T12:00:37Z",
   "last_updated": "2026-12-31T12:00:37Z",
   "pulse": [
@@ -196,7 +221,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.84479,
+  "score": 0.718369,
   "first_seen": "2026-12-31T12:00:00Z",
   "last_updated": "2026-12-31T12:00:00Z",
   "pulse": [
@@ -228,7 +253,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.798227,
+  "score": 0.62547,
   "first_seen": "2026-12-31T10:02:13Z",
   "last_updated": "2026-12-31T10:02:13Z",
   "pulse": [
@@ -260,7 +285,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.755308,
+  "score": 0.529907,
   "first_seen": "2026-12-31T08:07:24Z",
   "last_updated": "2026-12-31T08:07:24Z",
   "pulse": [
@@ -292,7 +317,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.742636,
+  "score": 0.503681,
   "first_seen": "2026-12-28T22:48:58Z",
   "last_updated": "2026-12-31T07:32:15Z",
   "pulse": [
@@ -324,7 +349,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.731467,
+  "score": 0.481294,
   "first_seen": "2026-12-31T07:00:46Z",
   "last_updated": "2026-12-31T07:00:46Z",
   "pulse": [
@@ -356,7 +381,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.731197,
+  "score": 0.480762,
   "first_seen": "2026-12-31T07:00:00Z",
   "last_updated": "2026-12-31T07:00:00Z",
   "pulse": [
@@ -388,42 +413,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.629595,
+  "score": 0.387131,
   "first_seen": "2026-12-31T04:30:00Z",
   "last_updated": "2026-12-31T04:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
-  "article_ids": [
-   "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
-   "553f24049dd25a3e43243761e5b4a05cecaa8c54"
-  ],
-  "lead_article_id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Why Man Utd's January agenda hangs on Rashford's future",
-  "headline": "Why Man Utd's January agenda hangs on Rashford's future",
-  "rewritten": false,
-  "description": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.599898,
-  "first_seen": "2026-12-31T00:08:49Z",
-  "last_updated": "2026-12-31T10:05:55Z",
   "pulse": [
    0,
    0,
@@ -454,9 +446,46 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.497953,
+  "score": 0.306186,
   "first_seen": "2026-12-30T21:22:41Z",
   "last_updated": "2026-12-31T04:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+  "article_ids": [
+   "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
+   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
+   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f",
+   "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+   "553f24049dd25a3e43243761e5b4a05cecaa8c54"
+  ],
+  "lead_article_id": "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cmwyydlpp5z4o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Should Man Utd sell Rashford in January?",
+  "headline": "Should Man Utd sell Rashford in January?",
+  "rewritten": false,
+  "description": "With reports linking Marcus Rashford with a move to Bayern Munich, Stephen Warnock and Chris Sutton believe Manchester United should focus on keeping the England forward, rather than selling him in the January transfer…",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.248854,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-31T10:05:55Z",
   "pulse": [
    0,
    0,
@@ -486,41 +515,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.359698,
+  "score": 0.221174,
   "first_seen": "2026-12-30T22:02:20Z",
   "last_updated": "2026-12-30T22:02:20Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
-  "article_ids": [
-   "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c"
-  ],
-  "lead_article_id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-star-ruled-out-35120554",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United star ruled out for 'a few weeks' in latest injury blow",
-  "headline": "Manchester United star ruled out for 'a few weeks' in latest injury blow",
-  "rewritten": false,
-  "description": "Mason Mount missed training on Tuesday and Mauricio Pochettino has confirmed he will be out for \"a few weeks\"",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.283493,
-  "first_seen": "2026-12-30T19:17:28Z",
-  "last_updated": "2026-12-30T19:17:28Z",
   "pulse": [
    0,
    0,
@@ -551,9 +548,79 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.26463,
+  "score": 0.205248,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-31T09:51:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
+  "article_ids": [
+   "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c"
+  ],
+  "lead_article_id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-star-ruled-out-35120554",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United star ruled out for 'a few weeks' in latest injury blow",
+  "headline": "Manchester United star ruled out for 'a few weeks' in latest injury blow",
+  "rewritten": false,
+  "description": "Mason Mount missed training on Tuesday and Mauricio Pochettino has confirmed he will be out for \"a few weeks\"",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.174317,
+  "first_seen": "2026-12-30T19:17:28Z",
+  "last_updated": "2026-12-30T19:17:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a246511d2309b3f135c613c150184a72e950adb3",
+  "article_ids": [
+   "a246511d2309b3f135c613c150184a72e950adb3",
+   "e624ce549e3a8606faaf991b98e14b3fcdca1fd4",
+   "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
+   "e4ba4f83d68201865a464050495df68e8a3c6ca3",
+   "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
+   "2939aa06831d0294b956ee51a2c3a899f9eaaa27"
+  ],
+  "lead_article_id": "a246511d2309b3f135c613c150184a72e950adb3",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-make-january-transfer-35110540",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
+  "headline": "Manchester United make January transfer decision as player Mauricio Pochettino loves forces rethink",
+  "rewritten": false,
+  "description": "Patrick Dorgu impressed at left-back under Mauricio Pochettino for the second game in a row and he could get a run in the Man Utd team.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.174033,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-31T11:00:00Z",
   "pulse": [
    0,
    0,
@@ -593,9 +660,45 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.22648,
+  "score": 0.13926,
   "first_seen": "2026-12-29T07:19:04Z",
   "last_updated": "2026-12-30T20:05:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "article_ids": [
+   "105bd53caeb045e7abcd63d353fc21fdee33b278",
+   "08e711f8d63d6292a693529c9111297f976ab19e",
+   "b761b8c153b675ccbb9a3e53ff3e38d48631ea19"
+  ],
+  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "rewritten": false,
+  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "outlets": [
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 0.136736,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-30T07:19:13Z",
   "pulse": [
    0,
    0,
@@ -625,7 +728,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.212948,
+  "score": 0.130939,
   "first_seen": "2026-12-30T15:59:19Z",
   "last_updated": "2026-12-30T15:59:19Z",
   "pulse": [
@@ -659,7 +762,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.107283,
+  "score": 0.065967,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T04:30:00Z",
   "pulse": [
@@ -691,7 +794,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.094967,
+  "score": 0.058394,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -723,7 +826,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.089622,
+  "score": 0.055108,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
@@ -758,7 +861,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.087071,
+  "score": 0.053539,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T05:00:00Z",
   "pulse": [
@@ -773,33 +876,28 @@
   ]
  },
  {
-  "id": "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
+  "id": "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501",
   "article_ids": [
-   "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
-   "f2357704094f54c16d462565d0599a369bab66b8",
-   "b201d11238d0d80340960eb0df9e1b9012be7d2c",
-   "fe23b78f64ba430bef46f9e297158c793e1e2743",
-   "55c9790fcbb7ab2520e402aa9f8f62c293cb0c3f",
    "8c68bcd2a1cfd26c0d1cb6603cf0429f87a6a7b3",
+   "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501",
    "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4"
   ],
-  "lead_article_id": "d05fecf42a9fb19c447ade3a454e4aa17d89b15f",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35109565",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
-  "headline": "Manchester United player ratings vs Nottingham Forest as Marcus Rashford one of three to get 8/10",
+  "lead_article_id": "8c68bcd2a1cfd26c0d1cb6603cf0429f87a6a7b3",
+  "url": "https://strettynews.com/2026/12/28/rashford-ends-goal-drought-as-manchester-united-beat-forest-and-leave-the-relegation-zone",
+  "source_name": "Stretty News",
+  "first_reported_by": "Stretty News",
+  "original_headline": "Rashford ends goal drought as Manchester United beat Forest and leave the relegation zone",
+  "headline": "Rashford ends goal drought as Manchester United beat Forest and leave the relegation zone",
   "rewritten": false,
-  "description": "Man Utd beat Nottingham Forest 2-0 at Old Trafford to move off the bottom of the Premier League table and out of the bottom three.",
+  "description": "Marcus Rashford ended his long wait for a goal as Mauricio Pochettino's side beat Nottingham Forest 2-0 at Old Trafford.",
   "outlets": [
-   "BBC Sport",
    "MEN - Manchester United FC",
    "Manchester United | The Guardian",
    "Stretty News"
   ],
-  "outlet_count": 4,
+  "outlet_count": 3,
   "topics": [],
-  "score": 0.044953,
+  "score": 0.046066,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T21:34:59Z",
   "pulse": [
@@ -831,43 +929,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.043201,
+  "score": 0.026564,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "08e711f8d63d6292a693529c9111297f976ab19e",
-  "article_ids": [
-   "e624ce549e3a8606faaf991b98e14b3fcdca1fd4",
-   "08e711f8d63d6292a693529c9111297f976ab19e"
-  ],
-  "lead_article_id": "e624ce549e3a8606faaf991b98e14b3fcdca1fd4",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cw6227em3z47o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "'Pochettino doesn't care what ex-Manchester United players say'",
-  "headline": "'Pochettino doesn't care what ex-Manchester United players say'",
-  "rewritten": false,
-  "description": "Mark Ogden and Nedum Onuoha think Mauricio Pochettino is better equipped than his predecessors to handle the pressure of managing Manchester United.",
-  "outlets": [
-   "BBC Sport",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.033189,
-  "first_seen": "2026-12-26T10:33:20Z",
-  "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
    0,
    0,
@@ -897,48 +961,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02357,
+  "score": 0.014493,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d754c2984ce5d7852e3304b757864794946f190b",
-  "article_ids": [
-   "d754c2984ce5d7852e3304b757864794946f190b",
-   "29dc4bff9be6cc8a046c89e382bf7824f9f0dc8a",
-   "a246511d2309b3f135c613c150184a72e950adb3",
-   "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
-   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
-   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f"
-  ],
-  "lead_article_id": "d754c2984ce5d7852e3304b757864794946f190b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-stance-marcus-rashford-35109939",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mauricio Pochettino stance on Marcus Rashford transfer from Man United amid Bayern Munich interest",
-  "headline": "Mauricio Pochettino stance on Marcus Rashford transfer from Man United amid Bayern Munich interest",
-  "rewritten": false,
-  "description": "Marcus Rashford was on the scoresheet for Manchester United for the first time in more than two years as Mauricio Pochettino's side beat Nottingham Forest.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.022696,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
    0,
    0,
@@ -968,7 +993,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.020469,
+  "score": 0.012586,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
@@ -1000,7 +1025,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018713,
+  "score": 0.011506,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -1032,7 +1057,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018303,
+  "score": 0.011255,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
@@ -1064,47 +1089,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004744,
+  "score": 0.002917,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-  "article_ids": [
-   "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-   "60ea8213792d7ff784a7edebed305252e2cbba72",
-   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
-   "edfc418b64657c23cf32478bd07728ca03fca768",
-   "c72b6afeadd08fd16852f239def0d1e0988af551",
-   "cc514349455fabbb46b31577b5f9d337efdc3571"
-  ],
-  "lead_article_id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Pochettino 'so happy' with win over Forest",
-  "headline": "Pochettino 'so happy' with win over Forest",
-  "rewritten": false,
-  "description": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.004151,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
    0,
    0,
@@ -1134,7 +1121,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003777,
+  "score": 0.002323,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -1166,43 +1153,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003435,
+  "score": 0.002112,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "fdce3cc91b8b6bfc83b4938a3ffe70acec120ce8",
-  "article_ids": [
-   "fdce3cc91b8b6bfc83b4938a3ffe70acec120ce8",
-   "cffd5e12d5a0f5836acde5d8589490a386fde502"
-  ],
-  "lead_article_id": "fdce3cc91b8b6bfc83b4938a3ffe70acec120ce8",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
-  "headline": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
-  "rewritten": false,
-  "description": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.003191,
-  "first_seen": "2026-12-27T19:13:56Z",
-  "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
    0,
    0,
@@ -1232,41 +1185,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003054,
+  "score": 0.001878,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501",
-  "article_ids": [
-   "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501"
-  ],
-  "lead_article_id": "01f2f92089c9eb5bb6cf58458b9ccc98aa54b501",
-  "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Rashford raising United from the depths would be a fine redemption arc",
-  "headline": "Rashford raising United from the depths would be a fine redemption arc",
-  "rewritten": false,
-  "description": "Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battle The run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.002356,
-  "first_seen": "2026-12-28T12:00:20Z",
-  "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
    0,
    0,
@@ -1296,9 +1217,47 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002355,
+  "score": 0.001448,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
+  "article_ids": [
+   "60ea8213792d7ff784a7edebed305252e2cbba72",
+   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
+   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
+   "cffd5e12d5a0f5836acde5d8589490a386fde502",
+   "edfc418b64657c23cf32478bd07728ca03fca768",
+   "c72b6afeadd08fd16852f239def0d1e0988af551",
+   "cc514349455fabbb46b31577b5f9d337efdc3571"
+  ],
+  "lead_article_id": "60ea8213792d7ff784a7edebed305252e2cbba72",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/mauricio-pochettino-explains-full-time-35109970",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Mauricio Pochettino explains his full-time reaction in Man United win vs Nottingham Forest",
+  "headline": "Mauricio Pochettino explains his full-time reaction in Man United win vs Nottingham Forest",
+  "rewritten": false,
+  "description": "Manchester United beat Nottingham Forest 2-0 at Old Trafford to land Mauricio Pochettino his second win as the club's head coach.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.001437,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
    0,
    0,
@@ -1328,169 +1287,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001416,
+  "score": 0.000871,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
-  "article_ids": [
-   "c9338b5f32503d67273c0299dd30882e2dd4f0e9"
-  ],
-  "lead_article_id": "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-next-five-fixtures-35109912",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United's next five fixtures compared to relegation rivals after Nottingham Forest win",
-  "headline": "Man United's next five fixtures compared to relegation rivals after Nottingham Forest win",
-  "rewritten": false,
-  "description": "Manchester United have an interesting run of matches upcoming",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.0014,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T06:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6b1ac180202aaf0e850aea2484b9d3a0d86bbc10",
-  "article_ids": [
-   "6b1ac180202aaf0e850aea2484b9d3a0d86bbc10"
-  ],
-  "lead_article_id": "6b1ac180202aaf0e850aea2484b9d3a0d86bbc10",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "How Rashford gave Man Utd something different in number nine role",
-  "headline": "How Rashford gave Man Utd something different in number nine role",
-  "rewritten": false,
-  "description": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000787,
-  "first_seen": "2026-12-27T23:21:05Z",
-  "last_updated": "2026-12-27T23:21:05Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
-  "article_ids": [
-   "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd"
-  ],
-  "lead_article_id": "6593dfdac56f20f2fb228d4a2434ca8b5a6133cd",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-  "headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-  "rewritten": false,
-  "description": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000653,
-  "first_seen": "2026-12-27T21:11:37Z",
-  "last_updated": "2026-12-27T21:11:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "1ca749b4a19384f1ea389268289ead6cf01583be",
-  "article_ids": [
-   "1ca749b4a19384f1ea389268289ead6cf01583be"
-  ],
-  "lead_article_id": "1ca749b4a19384f1ea389268289ead6cf01583be",
-  "url": "https://www.bbc.co.uk/sport/football/videos/c6gee72yj9g8o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd fan labels Shaw a 'Rolls-Royce at centre-back'",
-  "headline": "Man Utd fan labels Shaw a 'Rolls-Royce at centre-back'",
-  "rewritten": false,
-  "description": "Man Utd fan Beth Tucker hails the defensive impact of Luke Shaw and the determination of Marcus Rashford after the club climbed out of the relegation zone following a home win against Nottingham Forest",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000638,
-  "first_seen": "2026-12-27T20:55:53Z",
-  "last_updated": "2026-12-27T20:55:53Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "4909f13086234e6569c64c2d25321997291d852f",
-  "article_ids": [
-   "4909f13086234e6569c64c2d25321997291d852f"
-  ],
-  "lead_article_id": "4909f13086234e6569c64c2d25321997291d852f",
-  "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-  "source_name": "Manchester United | The Guardian",
-  "first_reported_by": "Manchester United | The Guardian",
-  "original_headline": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-  "headline": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-  "rewritten": false,
-  "description": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows…",
-  "outlets": [
-   "Manchester United | The Guardian"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00057,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
    0,
    0,
