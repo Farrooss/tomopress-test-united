@@ -1,5 +1,176 @@
 [
  {
+  "id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+  "article_ids": [
+   "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+   "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
+   "692f4c414fddf013cc03a2f15dec584df389c4c8",
+   "96a5551f7300c43a07246a96bae1c05fa5c2668b",
+   "2837e459ac3fccb315630413a47172e5d6997bab"
+  ],
+  "lead_article_id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35120493",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
+  "headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
+  "rewritten": false,
+  "description": "Man Utd are up to 15th in the Premier League after a second successive victory saw them end the year on a high under Mauricio Pochettino.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 2.697391,
+  "first_seen": "2026-12-30T21:22:41Z",
+  "last_updated": "2026-12-30T23:54:39Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "article_ids": [
+   "105bd53caeb045e7abcd63d353fc21fdee33b278",
+   "b761b8c153b675ccbb9a3e53ff3e38d48631ea19",
+   "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
+   "e4ba4f83d68201865a464050495df68e8a3c6ca3"
+  ],
+  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "rewritten": false,
+  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 1.875746,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-30T23:08:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+  "article_ids": [
+   "ade26e4f6c985b0138bf995b20a8f6548bbe842d"
+  ],
+  "lead_article_id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Why Man Utd's January agenda hangs on Rashford's future",
+  "headline": "Why Man Utd's January agenda hangs on Rashford's future",
+  "rewritten": false,
+  "description": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.957358,
+  "first_seen": "2026-12-31T00:08:49Z",
+  "last_updated": "2026-12-31T00:08:49Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
+  "article_ids": [
+   "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed"
+  ],
+  "lead_article_id": "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
+  "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd starting to play like a Pochettino team - Hart",
+  "headline": "Man Utd starting to play like a Pochettino team - Hart",
+  "rewritten": false,
+  "description": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.951608,
+  "first_seen": "2026-12-30T23:56:18Z",
+  "last_updated": "2026-12-30T23:56:18Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+  "article_ids": [
+   "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b"
+  ],
+  "lead_article_id": "6f6020677f0e0a2fe5d4d41a194ebd2d2b305c4b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-sunderland-35120791",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
+  "headline": "Son of World Cup legend spotted at Old Trafford as Man United transfer target 'jets in with dad'",
+  "rewritten": false,
+  "description": "Manchester United could have been making important moves during their clash with Sunderland, with a transfer target spotted",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.90081,
+  "first_seen": "2026-12-30T22:02:20Z",
+  "last_updated": "2026-12-30T22:02:20Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c",
   "article_ids": [
    "2bbb4a14a8b08aebe72d146c59bcdd2066dc331c"
@@ -17,48 +188,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.959101,
+  "score": 0.832086,
   "first_seen": "2026-12-30T19:17:28Z",
   "last_updated": "2026-12-30T19:17:28Z",
-  "pulse": [
-   0,
-   0,
-   1,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-  "article_ids": [
-   "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-   "60ea8213792d7ff784a7edebed305252e2cbba72",
-   "c72b6afeadd08fd16852f239def0d1e0988af551",
-   "cc514349455fabbb46b31577b5f9d337efdc3571",
-   "105bd53caeb045e7abcd63d353fc21fdee33b278",
-   "b761b8c153b675ccbb9a3e53ff3e38d48631ea19"
-  ],
-  "lead_article_id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Pochettino 'so happy' with win over Forest",
-  "headline": "Pochettino 'so happy' with win over Forest",
-  "rewritten": false,
-  "description": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 3,
-  "topics": [],
-  "score": 0.877814,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-30T07:19:13Z",
   "pulse": [
    0,
    0,
@@ -88,7 +220,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.871849,
+  "score": 0.756389,
   "first_seen": "2026-12-30T15:59:19Z",
   "last_updated": "2026-12-30T15:59:19Z",
   "pulse": [
@@ -130,7 +262,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.731262,
+  "score": 0.63442,
   "first_seen": "2026-12-29T07:19:04Z",
   "last_updated": "2026-12-30T20:05:58Z",
   "pulse": [
@@ -139,7 +271,7 @@
    0,
    0,
    0,
-   1,
+   0,
    0,
    0
   ]
@@ -164,7 +296,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.667749,
+  "score": 0.436038,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T04:30:00Z",
   "pulse": [
@@ -196,7 +328,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.591091,
+  "score": 0.385981,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -228,9 +360,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.557821,
+  "score": 0.364256,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "article_ids": [
+   "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af"
+  ],
+  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
+  "rewritten": false,
+  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.230315,
+  "first_seen": "2026-12-28T22:48:58Z",
+  "last_updated": "2026-12-30T15:27:35Z",
   "pulse": [
    0,
    0,
@@ -269,7 +434,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.279795,
+  "score": 0.182705,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T21:34:59Z",
   "pulse": [
@@ -301,42 +466,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.268892,
+  "score": 0.175586,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "article_ids": [
-   "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af"
-  ],
-  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "rewritten": false,
-  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.265472,
-  "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2026-12-30T15:27:35Z",
   "pulse": [
    0,
    0,
@@ -366,7 +498,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.230689,
+  "score": 0.150639,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-29T19:48:33Z",
   "pulse": [
@@ -400,7 +532,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.206572,
+  "score": 0.134891,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
@@ -432,7 +564,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.146703,
+  "score": 0.095796,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
   "pulse": [
@@ -471,7 +603,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.141266,
+  "score": 0.092246,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
@@ -503,7 +635,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.127405,
+  "score": 0.083195,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
@@ -535,7 +667,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.116471,
+  "score": 0.076056,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -567,7 +699,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.113924,
+  "score": 0.074392,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
@@ -599,9 +731,45 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.029528,
+  "score": 0.019282,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+  "article_ids": [
+   "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+   "60ea8213792d7ff784a7edebed305252e2cbba72",
+   "c72b6afeadd08fd16852f239def0d1e0988af551",
+   "cc514349455fabbb46b31577b5f9d337efdc3571"
+  ],
+  "lead_article_id": "d8e4c2a45f90259068daf60e8efcb9ac8ae8a491",
+  "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Pochettino 'so happy' with win over Forest",
+  "headline": "Pochettino 'so happy' with win over Forest",
+  "rewritten": false,
+  "description": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.016873,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
    0,
    0,
@@ -631,7 +799,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.02351,
+  "score": 0.015352,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -663,7 +831,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.021382,
+  "score": 0.013962,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -697,7 +865,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.019864,
+  "score": 0.012971,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -729,7 +897,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01901,
+  "score": 0.012413,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
   "pulse": [
@@ -761,7 +929,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014665,
+  "score": 0.009577,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -793,7 +961,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014658,
+  "score": 0.009572,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
   "pulse": [
@@ -834,7 +1002,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.012718,
+  "score": 0.008305,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
@@ -866,7 +1034,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008812,
+  "score": 0.005754,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
   "pulse": [
@@ -899,7 +1067,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005797,
+  "score": 0.003785,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
@@ -933,7 +1101,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.005262,
+  "score": 0.003436,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-27T16:40:52Z",
   "pulse": [
@@ -965,7 +1133,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004899,
+  "score": 0.003199,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -997,7 +1165,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.004064,
+  "score": 0.002654,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
   "pulse": [
@@ -1029,7 +1197,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003973,
+  "score": 0.002594,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
   "pulse": [
@@ -1061,7 +1229,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003546,
+  "score": 0.002316,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
@@ -1094,7 +1262,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002716,
+  "score": 0.001774,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
   "pulse": [
@@ -1126,7 +1294,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001226,
+  "score": 0.0008,
   "first_seen": "2026-12-27T07:21:33Z",
   "last_updated": "2026-12-27T07:21:33Z",
   "pulse": [
