@@ -1,21 +1,22 @@
 [
  {
-  "id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+  "id": "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
   "article_ids": [
-   "63e27798bea893d94210f8d1a7740d0a6c030c4b",
    "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
    "692f4c414fddf013cc03a2f15dec584df389c4c8",
    "96a5551f7300c43a07246a96bae1c05fa5c2668b",
-   "2837e459ac3fccb315630413a47172e5d6997bab"
+   "2837e459ac3fccb315630413a47172e5d6997bab",
+   "5ff36d1ceaf13973bf4d71ad083bbc93ca7e3448",
+   "68822fb6f91fb4834a5d0e9691b07636a22155cd"
   ],
-  "lead_article_id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35120493",
+  "lead_article_id": "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-being-rescued-two-35120540",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
-  "headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
+  "original_headline": "Manchester United are being rescued by two players who might soon leave",
+  "headline": "Manchester United are being rescued by two players who might soon leave",
   "rewritten": false,
-  "description": "Man Utd are up to 15th in the Premier League after a second successive victory saw them end the year on a high under Mauricio Pochettino.",
+  "description": "Man Utd made it back-to-back wins for the first time this season after Marcus Rashford and Bruno Fernandes scored the goals to beat Sunderland.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC",
@@ -23,12 +24,12 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 2.697391,
+  "score": 2.168848,
   "first_seen": "2026-12-30T21:22:41Z",
-  "last_updated": "2026-12-30T23:54:39Z",
+  "last_updated": "2026-12-31T06:00:00Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -60,9 +61,137 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.875746,
+  "score": 1.504597,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-30T23:08:07Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "a0613ffc2964c91124b4a2ed00b5488ac3379522",
+  "article_ids": [
+   "a0613ffc2964c91124b4a2ed00b5488ac3379522"
+  ],
+  "lead_article_id": "a0613ffc2964c91124b4a2ed00b5488ac3379522",
+  "url": "https://www.bbc.co.uk/sport/football/videos/ckvgg8qpegqgo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd fan hails 'rejuvenated' Rashford",
+  "headline": "Man Utd fan hails 'rejuvenated' Rashford",
+  "rewritten": false,
+  "description": "Back-to-back wins for Man Utd and Jay Motty can see the confidence returning for the likes of Marcus Rashford and Bruno Fernandes",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.966869,
+  "first_seen": "2026-12-31T08:07:24Z",
+  "last_updated": "2026-12-31T08:07:24Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "babed0597376a5fc10427e1cc3bedaa5584133a5",
+  "article_ids": [
+   "babed0597376a5fc10427e1cc3bedaa5584133a5"
+  ],
+  "lead_article_id": "babed0597376a5fc10427e1cc3bedaa5584133a5",
+  "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "January transfer window 2027: what every Premier League club wants",
+  "headline": "January transfer window 2027: what every Premier League club wants",
+  "rewritten": false,
+  "description": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided…",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.93635,
+  "first_seen": "2026-12-31T07:00:46Z",
+  "last_updated": "2026-12-31T07:00:46Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ed1ea8d830f3aec34cc85edae9514525588ff3a5",
+  "article_ids": [
+   "ed1ea8d830f3aec34cc85edae9514525588ff3a5"
+  ],
+  "lead_article_id": "ed1ea8d830f3aec34cc85edae9514525588ff3a5",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-best-long-reads-35090224",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "The 10 best Manchester United long reads of 2026",
+  "headline": "The 10 best Manchester United long reads of 2026",
+  "rewritten": false,
+  "description": "The Manchester Evening News has compiled the best of our Premium Man United feature coverage for 2026",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.936004,
+  "first_seen": "2026-12-31T07:00:00Z",
+  "last_updated": "2026-12-31T07:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "94ae24ecc284c6cdef412d126eb631b83edce4e0",
+  "article_ids": [
+   "94ae24ecc284c6cdef412d126eb631b83edce4e0"
+  ],
+  "lead_article_id": "94ae24ecc284c6cdef412d126eb631b83edce4e0",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/sunderland-boss-pays-huge-compliment-35120232",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Sunderland boss pays huge compliment to Manchester United - 'They kill you'",
+  "headline": "Sunderland boss pays huge compliment to Manchester United - 'They kill you'",
+  "rewritten": false,
+  "description": "Man Utd enjoyed another straightforward night at Old Trafford by beating Sunderland 2-0 in the Premier League.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.870804,
+  "first_seen": "2026-12-31T04:30:00Z",
+  "last_updated": "2026-12-31T04:30:00Z",
   "pulse": [
    0,
    0,
@@ -92,12 +221,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.957358,
+  "score": 0.767928,
   "first_seen": "2026-12-31T00:08:49Z",
   "last_updated": "2026-12-31T00:08:49Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -124,12 +253,12 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.951608,
+  "score": 0.763315,
   "first_seen": "2026-12-30T23:56:18Z",
   "last_updated": "2026-12-30T23:56:18Z",
   "pulse": [
    0,
-   1,
+   0,
    0,
    0,
    0,
@@ -156,9 +285,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.90081,
+  "score": 0.722569,
   "first_seen": "2026-12-30T22:02:20Z",
   "last_updated": "2026-12-30T22:02:20Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+  "article_ids": [
+   "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+   "3775e90434858258eb5b84cfaf3bf81257384549"
+  ],
+  "lead_article_id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35120493",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
+  "headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
+  "rewritten": false,
+  "description": "Man Utd are up to 15th in the Premier League after a second successive victory saw them end the year on a high under Mauricio Pochettino.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.708909,
+  "first_seen": "2026-12-30T21:22:41Z",
+  "last_updated": "2026-12-31T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -188,41 +350,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.832086,
+  "score": 0.594666,
   "first_seen": "2026-12-30T19:17:28Z",
   "last_updated": "2026-12-30T19:17:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "7dadcc52b8075bedb650c897d0f053fb2464cede",
-  "article_ids": [
-   "7dadcc52b8075bedb650c897d0f053fb2464cede"
-  ],
-  "lead_article_id": "7dadcc52b8075bedb650c897d0f053fb2464cede",
-  "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/luxury-indoor-golf-venue-backed-35117723",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Luxury indoor golf venue backed by Manchester United players suddenly closes - as staff and customers left in the dark",
-  "headline": "Luxury indoor golf venue backed by Manchester United players suddenly closes - as staff and customers left in the dark",
-  "rewritten": false,
-  "description": "Customers claim they turned up for pre-paid golf sessions to find the lights off, doors locked and a sign stating 'closed' on the door",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.756389,
-  "first_seen": "2026-12-30T15:59:19Z",
-  "last_updated": "2026-12-30T15:59:19Z",
   "pulse": [
    0,
    0,
@@ -262,9 +392,41 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.63442,
+  "score": 0.475072,
   "first_seen": "2026-12-29T07:19:04Z",
   "last_updated": "2026-12-30T20:05:58Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "7dadcc52b8075bedb650c897d0f053fb2464cede",
+  "article_ids": [
+   "7dadcc52b8075bedb650c897d0f053fb2464cede"
+  ],
+  "lead_article_id": "7dadcc52b8075bedb650c897d0f053fb2464cede",
+  "url": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/luxury-indoor-golf-venue-backed-35117723",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Luxury indoor golf venue backed by Manchester United players suddenly closes - as staff and customers left in the dark",
+  "headline": "Luxury indoor golf venue backed by Manchester United players suddenly closes - as staff and customers left in the dark",
+  "rewritten": false,
+  "description": "Customers claim they turned up for pre-paid golf sessions to find the lights off, doors locked and a sign stating 'closed' on the door",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.446688,
+  "first_seen": "2026-12-30T15:59:19Z",
+  "last_updated": "2026-12-30T15:59:19Z",
   "pulse": [
    0,
    0,
@@ -296,7 +458,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.436038,
+  "score": 0.225042,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T04:30:00Z",
   "pulse": [
@@ -328,7 +490,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.385981,
+  "score": 0.199207,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -360,7 +522,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.364256,
+  "score": 0.187994,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
@@ -378,7 +540,9 @@
   "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
   "article_ids": [
    "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af"
+   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af",
+   "7c83c3b72e833656363b5f5a7422ff22c6a3ed29",
+   "54efeda0e4e8f541ea9463f08726ace9aed18007"
   ],
   "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
@@ -393,11 +557,11 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.230315,
+  "score": 0.184743,
   "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2026-12-30T15:27:35Z",
+  "last_updated": "2026-12-31T07:32:15Z",
   "pulse": [
-   0,
+   1,
    0,
    0,
    0,
@@ -434,7 +598,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.182705,
+  "score": 0.094295,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T21:34:59Z",
   "pulse": [
@@ -466,7 +630,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.175586,
+  "score": 0.090621,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
   "pulse": [
@@ -498,7 +662,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.150639,
+  "score": 0.077746,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-29T19:48:33Z",
   "pulse": [
@@ -532,7 +696,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.134891,
+  "score": 0.069618,
   "first_seen": "2026-12-26T10:33:20Z",
   "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
@@ -564,7 +728,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.095796,
+  "score": 0.049441,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
   "pulse": [
@@ -603,7 +767,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.092246,
+  "score": 0.047609,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T10:28:04Z",
   "pulse": [
@@ -635,7 +799,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.083195,
+  "score": 0.042937,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
@@ -667,7 +831,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.076056,
+  "score": 0.039253,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -699,7 +863,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.074392,
+  "score": 0.038394,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
@@ -731,7 +895,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019282,
+  "score": 0.009951,
   "first_seen": "2026-12-28T20:04:58Z",
   "last_updated": "2026-12-28T20:04:58Z",
   "pulse": [
@@ -767,7 +931,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.016873,
+  "score": 0.008708,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T15:51:50Z",
   "pulse": [
@@ -799,7 +963,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015352,
+  "score": 0.007923,
   "first_seen": "2026-12-28T17:27:08Z",
   "last_updated": "2026-12-28T17:27:08Z",
   "pulse": [
@@ -831,7 +995,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.013962,
+  "score": 0.007206,
   "first_seen": "2026-12-28T16:21:26Z",
   "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
@@ -865,7 +1029,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.012971,
+  "score": 0.006694,
   "first_seen": "2026-12-27T19:13:56Z",
   "last_updated": "2026-12-28T09:39:49Z",
   "pulse": [
@@ -897,7 +1061,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.012413,
+  "score": 0.006407,
   "first_seen": "2026-12-28T15:00:00Z",
   "last_updated": "2026-12-28T15:00:00Z",
   "pulse": [
@@ -929,7 +1093,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009577,
+  "score": 0.004942,
   "first_seen": "2026-12-28T12:00:20Z",
   "last_updated": "2026-12-28T12:00:20Z",
   "pulse": [
@@ -961,50 +1125,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.009572,
+  "score": 0.00494,
   "first_seen": "2026-12-28T12:00:00Z",
   "last_updated": "2026-12-28T12:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-  "article_ids": [
-   "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-   "3e56166820af8b077ba3327a70acc2bf91d209d3",
-   "cdf7654d31d7336011457e4ea7b4d8c325922ef8",
-   "c2d3825f79c9dd184f52b15bcb67c9b21720a1e4",
-   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
-   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
-   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
-   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
-   "edfc418b64657c23cf32478bd07728ca03fca768"
-  ],
-  "lead_article_id": "004e74cbc8495244e23f34f4e1441f1955ab54e3",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/baleba-yoro-sesko-de-ligt-35097555",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
-  "headline": "Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest",
-  "rewritten": false,
-  "description": "Man United face Nottingham Forest today knowing they need a win to boost their Premier League survival chances.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.008305,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
    0,
    0,
@@ -1034,9 +1157,45 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005754,
+  "score": 0.00297,
   "first_seen": "2026-12-11T05:00:00Z",
   "last_updated": "2026-12-28T06:07:36Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+  "article_ids": [
+   "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+   "eb7cdbc49f9a03d20906b604e5db73c87b34d64f",
+   "87f95ac18cd0bb55da78d225a0b03002b00990c1",
+   "c9338b5f32503d67273c0299dd30882e2dd4f0e9",
+   "edfc418b64657c23cf32478bd07728ca03fca768"
+  ],
+  "lead_article_id": "f2ec20d07db0fe12d97d77201ffaa902c2b7c433",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/manchester-united-forest-live-protest-35084030",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United v Nottingham Forest LIVE protest latest as players and staff arrive early",
+  "headline": "Manchester United v Nottingham Forest LIVE protest latest as players and staff arrive early",
+  "rewritten": false,
+  "description": "Man United face Nottingham Forest in the Premier League today as they look to boost their chances of survival at Old Trafford.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.002727,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-28T12:41:33Z",
   "pulse": [
    0,
    0,
@@ -1067,7 +1226,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003785,
+  "score": 0.001954,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-28T07:00:00Z",
   "pulse": [
@@ -1101,7 +1260,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.003436,
+  "score": 0.001773,
   "first_seen": "2026-12-26T12:15:37Z",
   "last_updated": "2026-12-27T16:40:52Z",
   "pulse": [
@@ -1133,7 +1292,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003199,
+  "score": 0.001651,
   "first_seen": "2026-12-27T23:21:05Z",
   "last_updated": "2026-12-27T23:21:05Z",
   "pulse": [
@@ -1165,7 +1324,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002654,
+  "score": 0.00137,
   "first_seen": "2026-12-27T21:11:37Z",
   "last_updated": "2026-12-27T21:11:37Z",
   "pulse": [
@@ -1197,7 +1356,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002594,
+  "score": 0.001339,
   "first_seen": "2026-12-27T20:55:53Z",
   "last_updated": "2026-12-27T20:55:53Z",
   "pulse": [
@@ -1229,7 +1388,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002316,
+  "score": 0.001195,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-27T19:37:18Z",
   "pulse": [
@@ -1262,41 +1421,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001774,
+  "score": 0.000915,
   "first_seen": "2026-12-27T14:36:13Z",
   "last_updated": "2026-12-27T17:30:52Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "68b12e6c79397ba8523836adb3c90b8d7fa5d810",
-  "article_ids": [
-   "68b12e6c79397ba8523836adb3c90b8d7fa5d810"
-  ],
-  "lead_article_id": "68b12e6c79397ba8523836adb3c90b8d7fa5d810",
-  "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/major-changes-coming-trafford-2027-35071207",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "All the major changes coming to Trafford in 2027 and beyond",
-  "headline": "All the major changes coming to Trafford in 2027 and beyond",
-  "rewritten": false,
-  "description": "A 'once-in-a-generation' regeneration project, Man U's new stadium, 'one of the biggest' wellbeing resorts in the world and thousands upon thousands of new homes",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.0008,
-  "first_seen": "2026-12-27T07:21:33Z",
-  "last_updated": "2026-12-27T07:21:33Z",
   "pulse": [
    0,
    0,
