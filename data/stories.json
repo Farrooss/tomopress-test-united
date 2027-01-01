@@ -1,5 +1,39 @@
 [
  {
+  "id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
+  "article_ids": [
+   "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
+   "6d10fa919fc852c8e9ce6e6ea34bee434a1a2258"
+  ],
+  "lead_article_id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+  "headline": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+  "rewritten": false,
+  "description": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 1.667398,
+  "first_seen": "2027-01-01T15:44:39Z",
+  "last_updated": "2027-01-01T16:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
   "article_ids": [
    "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
@@ -19,13 +53,13 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.911023,
+  "score": 1.587851,
   "first_seen": "2027-01-01T14:00:00Z",
   "last_updated": "2027-01-01T14:21:31Z",
   "pulse": [
-   1,
    0,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -53,12 +87,12 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.901287,
+  "score": 1.579761,
   "first_seen": "2027-01-01T14:00:00Z",
   "last_updated": "2027-01-01T14:00:21Z",
   "pulse": [
-   1,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -90,7 +124,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.823156,
+  "score": 1.284296,
   "first_seen": "2026-12-31T16:28:02Z",
   "last_updated": "2027-01-01T07:18:42Z",
   "pulse": [
@@ -102,38 +136,6 @@
    0,
    0,
    0
-  ]
- },
- {
-  "id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
-  "article_ids": [
-   "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d"
-  ],
-  "lead_article_id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-  "headline": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-  "rewritten": false,
-  "description": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.999673,
-  "first_seen": "2027-01-01T15:44:39Z",
-  "last_updated": "2027-01-01T15:44:39Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   1
   ]
  },
  {
@@ -155,14 +157,14 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.96439,
+  "score": 0.801302,
   "first_seen": "2027-01-01T14:30:00Z",
   "last_updated": "2027-01-01T14:45:04Z",
   "pulse": [
    0,
    0,
-   1,
-   1,
+   0,
+   0,
    0,
    0,
    0,
@@ -187,7 +189,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.934256,
+  "score": 0.776264,
   "first_seen": "2027-01-01T13:24:03Z",
   "last_updated": "2027-01-01T13:24:03Z",
   "pulse": [
@@ -219,7 +221,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.923643,
+  "score": 0.767447,
   "first_seen": "2027-01-01T13:00:19Z",
   "last_updated": "2027-01-01T13:00:19Z",
   "pulse": [
@@ -251,7 +253,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.822846,
+  "score": 0.639172,
   "first_seen": "2027-01-01T09:00:15Z",
   "last_updated": "2027-01-01T09:00:15Z",
   "pulse": [
@@ -283,7 +285,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.81973,
+  "score": 0.631937,
   "first_seen": "2027-01-01T08:52:22Z",
   "last_updated": "2027-01-01T08:52:22Z",
   "pulse": [
@@ -305,7 +307,8 @@
    "10849b09693003f7ba207c50065ffd6956300fbe",
    "9561833e88322d4ce6677fcfc3c3b03fa891a523",
    "1658594e85beb71728f049c7e395fe68d8f38891",
-   "1f5e6078a73bc0c1959deb3d34d7738362ec748a"
+   "1f5e6078a73bc0c1959deb3d34d7738362ec748a",
+   "f26d845f54ea921cd5cfbdd285be2fc6832f4909"
   ],
   "lead_article_id": "15e0e266995c0adcaa4bb25b75cbd0933bfe4b8a",
   "url": "https://www.manchestereveningnews.co.uk/sport/football/mateta-deal-striker-plans-shaw-35114564",
@@ -320,9 +323,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.712118,
+  "score": 0.591692,
   "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2027-01-01T10:11:11Z",
+  "last_updated": "2027-01-01T19:31:37Z",
   "pulse": [
    0,
    0,
@@ -352,7 +355,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.510767,
+  "score": 0.292991,
   "first_seen": "2027-01-01T00:00:05Z",
   "last_updated": "2027-01-01T00:00:05Z",
   "pulse": [
@@ -367,9 +370,9 @@
   ]
  },
  {
-  "id": "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
+  "id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
   "article_ids": [
-   "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
+   "63e27798bea893d94210f8d1a7740d0a6c030c4b",
    "692f4c414fddf013cc03a2f15dec584df389c4c8",
    "96a5551f7300c43a07246a96bae1c05fa5c2668b",
    "2837e459ac3fccb315630413a47172e5d6997bab",
@@ -377,14 +380,14 @@
    "68822fb6f91fb4834a5d0e9691b07636a22155cd",
    "9aebfbf5eef1b91f973e56f684b0a52f333fe662"
   ],
-  "lead_article_id": "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-being-rescued-two-35120540",
+  "lead_article_id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35120493",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United are being rescued by two players who might soon leave",
-  "headline": "Manchester United are being rescued by two players who might soon leave",
+  "original_headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
+  "headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
   "rewritten": false,
-  "description": "Man Utd made it back-to-back wins for the first time this season after Marcus Rashford and Bruno Fernandes scored the goals to beat Sunderland.",
+  "description": "Man Utd are up to 15th in the Premier League after a second successive victory saw them end the year on a high under Mauricio Pochettino.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC",
@@ -393,7 +396,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.393299,
+  "score": 0.225232,
   "first_seen": "2026-12-30T21:22:41Z",
   "last_updated": "2026-12-31T07:11:23Z",
   "pulse": [
@@ -425,7 +428,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.313545,
+  "score": 0.179859,
   "first_seen": "2026-12-31T18:22:10Z",
   "last_updated": "2026-12-31T18:22:10Z",
   "pulse": [
@@ -457,9 +460,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.303682,
+  "score": 0.174201,
   "first_seen": "2026-12-31T18:00:02Z",
   "last_updated": "2026-12-31T18:00:02Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0a523ac5222f4c70dd74de57e9f7fe90afd89860",
+  "article_ids": [
+   "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
+   "3775e90434858258eb5b84cfaf3bf81257384549",
+   "0a523ac5222f4c70dd74de57e9f7fe90afd89860"
+  ],
+  "lead_article_id": "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
+  "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "Man Utd starting to play like a Pochettino team - Hart",
+  "headline": "Man Utd starting to play like a Pochettino team - Hart",
+  "rewritten": false,
+  "description": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.155409,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-31T12:00:37Z",
   "pulse": [
    0,
    0,
@@ -489,7 +527,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.2455,
+  "score": 0.140826,
   "first_seen": "2026-12-31T15:32:45Z",
   "last_updated": "2026-12-31T15:32:45Z",
   "pulse": [
@@ -506,22 +544,20 @@
  {
   "id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
   "article_ids": [
-   "cc514349455fabbb46b31577b5f9d337efdc3571",
    "105bd53caeb045e7abcd63d353fc21fdee33b278",
    "b761b8c153b675ccbb9a3e53ff3e38d48631ea19",
    "fb585fa8a3841c4f6ca7170553fceeff7f24f58a",
    "e4ba4f83d68201865a464050495df68e8a3c6ca3",
-   "818c8eb72f9ec2dd87b21dc50178c3f7bcf812ed",
    "2939aa06831d0294b956ee51a2c3a899f9eaaa27"
   ],
-  "lead_article_id": "cc514349455fabbb46b31577b5f9d337efdc3571",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-transfer-news-live-35110190",
+  "lead_article_id": "105bd53caeb045e7abcd63d353fc21fdee33b278",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/what-mauricio-pochettino-been-ignoring-35113132",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United transfer news LIVE: New £34m target after Liverpool blow as star set to leave",
-  "headline": "Man United transfer news LIVE: New £34m target after Liverpool blow as star set to leave",
+  "original_headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
+  "headline": "What Mauricio Pochettino has been ignoring since taking Manchester United job",
   "rewritten": false,
-  "description": "Manchester United moved out of the relegation zone with a 2-0 win over Nottingham Forest on Sunday, as Mauricio Pochettino prepares for what is expected to be a busy January",
+  "description": "Man Utd are out of the relegation zone after 50 days in the bottom three but Mauricio Pochettino has been ignoring the league table anyway.",
   "outlets": [
    "BBC Sport",
    "MEN - Manchester United FC",
@@ -529,7 +565,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.215798,
+  "score": 0.136019,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T11:00:00Z",
   "pulse": [
@@ -563,41 +599,9 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.206478,
+  "score": 0.118442,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T10:05:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "0a523ac5222f4c70dd74de57e9f7fe90afd89860",
-  "article_ids": [
-   "0a523ac5222f4c70dd74de57e9f7fe90afd89860"
-  ],
-  "lead_article_id": "0a523ac5222f4c70dd74de57e9f7fe90afd89860",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd have clicked under Pochettino - Mainoo",
-  "headline": "Man Utd have clicked under Pochettino - Mainoo",
-  "rewritten": false,
-  "description": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.180723,
-  "first_seen": "2026-12-31T12:00:37Z",
-  "last_updated": "2026-12-31T12:00:37Z",
   "pulse": [
    0,
    0,
@@ -627,7 +631,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.180562,
+  "score": 0.103576,
   "first_seen": "2026-12-31T12:00:00Z",
   "last_updated": "2026-12-31T12:00:00Z",
   "pulse": [
@@ -659,7 +663,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.152321,
+  "score": 0.087376,
   "first_seen": "2026-12-31T10:02:13Z",
   "last_updated": "2026-12-31T10:02:13Z",
   "pulse": [
@@ -691,7 +695,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.129048,
+  "score": 0.074026,
   "first_seen": "2026-12-31T08:07:24Z",
   "last_updated": "2026-12-31T08:07:24Z",
   "pulse": [
@@ -723,7 +727,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.11721,
+  "score": 0.067235,
   "first_seen": "2026-12-31T07:00:46Z",
   "last_updated": "2026-12-31T07:00:46Z",
   "pulse": [
@@ -755,7 +759,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.11708,
+  "score": 0.06716,
   "first_seen": "2026-12-31T07:00:00Z",
   "last_updated": "2026-12-31T07:00:00Z",
   "pulse": [
@@ -787,42 +791,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.094278,
+  "score": 0.054081,
   "first_seen": "2026-12-31T04:30:00Z",
   "last_updated": "2026-12-31T04:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
-  "article_ids": [
-   "63e27798bea893d94210f8d1a7740d0a6c030c4b",
-   "3775e90434858258eb5b84cfaf3bf81257384549"
-  ],
-  "lead_article_id": "63e27798bea893d94210f8d1a7740d0a6c030c4b",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-player-ratings-vs-35120493",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
-  "headline": "Manchester United player ratings vs Sunderland as Kobbie Mainoo and Marcus Rashford excellent",
-  "rewritten": false,
-  "description": "Man Utd are up to 15th in the Premier League after a second successive victory saw them end the year on a high under Mauricio Pochettino.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.074565,
-  "first_seen": "2026-12-30T21:22:41Z",
-  "last_updated": "2026-12-31T04:00:00Z",
   "pulse": [
    0,
    0,
@@ -852,7 +823,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.053863,
+  "score": 0.030897,
   "first_seen": "2026-12-30T22:02:20Z",
   "last_updated": "2026-12-30T22:02:20Z",
   "pulse": [
@@ -885,7 +856,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.049984,
+  "score": 0.028672,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-31T09:51:36Z",
   "pulse": [
@@ -917,7 +888,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042451,
+  "score": 0.024351,
   "first_seen": "2026-12-30T19:17:28Z",
   "last_updated": "2026-12-30T19:17:28Z",
   "pulse": [
@@ -953,7 +924,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.034108,
+  "score": 0.019565,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T00:08:49Z",
   "pulse": [
@@ -995,7 +966,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.033914,
+  "score": 0.019454,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-30T20:05:58Z",
   "pulse": [
@@ -1027,9 +998,42 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.031888,
+  "score": 0.018292,
   "first_seen": "2026-12-30T15:59:19Z",
   "last_updated": "2026-12-30T15:59:19Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "0384c6aa29e0cf82d8654e914905c49d64d6ddcf",
+  "article_ids": [
+   "e781a09e3683fcf7b246e3dba18393a8b4ecbb64",
+   "0384c6aa29e0cf82d8654e914905c49d64d6ddcf"
+  ],
+  "lead_article_id": "e781a09e3683fcf7b246e3dba18393a8b4ecbb64",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-transfer-show-given-35114573",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United transfer will show they have given up on one of their untouchables",
+  "headline": "Manchester United transfer will show they have given up on one of their untouchables",
+  "rewritten": false,
+  "description": "Man Utd have injury issues in attack for the game with Sunderland and it could mean a return to the fold for Amad.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.018184,
+  "first_seen": "2026-12-28T17:25:57Z",
+  "last_updated": "2026-12-30T21:37:49Z",
   "pulse": [
    0,
    0,
@@ -1062,43 +1066,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.023837,
+  "score": 0.013674,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T07:32:15Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9c997a45ca119d2908afc816465829b2c6941d7c",
-  "article_ids": [
-   "9c997a45ca119d2908afc816465829b2c6941d7c",
-   "e781a09e3683fcf7b246e3dba18393a8b4ecbb64"
-  ],
-  "lead_article_id": "9c997a45ca119d2908afc816465829b2c6941d7c",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Man Utd transfer stance could open door to Amad exit",
-  "headline": "Man Utd transfer stance could open door to Amad exit",
-  "rewritten": false,
-  "description": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.016065,
-  "first_seen": "2026-12-28T17:25:57Z",
-  "last_updated": "2026-12-30T04:30:00Z",
   "pulse": [
    0,
    0,
@@ -1128,7 +1098,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.014221,
+  "score": 0.008157,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -1160,7 +1130,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.01342,
+  "score": 0.007698,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
@@ -1192,7 +1162,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.006469,
+  "score": 0.003711,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
   "pulse": [
@@ -1224,7 +1194,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003529,
+  "score": 0.002025,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
   "pulse": [
@@ -1256,7 +1226,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00336,
+  "score": 0.001927,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
@@ -1288,7 +1258,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003065,
+  "score": 0.001758,
   "first_seen": "2026-12-29T12:57:25Z",
   "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
@@ -1320,7 +1290,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002802,
+  "score": 0.001607,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -1352,105 +1322,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002741,
+  "score": 0.001572,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "631dee0692301ab55ecfcdf6c5da582bf91b0278",
-  "article_ids": [
-   "631dee0692301ab55ecfcdf6c5da582bf91b0278"
-  ],
-  "lead_article_id": "631dee0692301ab55ecfcdf6c5da582bf91b0278",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/elon-musk-man-united-investment-35112316",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Elon Musk's eye-watering net worth as world's richest man tipped for Man United stake",
-  "headline": "Elon Musk's eye-watering net worth as world's richest man tipped for Man United stake",
-  "rewritten": false,
-  "description": "Fresh claims regarding the possibility of Elon Musk buying a stake in Manchester United have emerged",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.00071,
-  "first_seen": "2026-12-28T20:04:58Z",
-  "last_updated": "2026-12-28T20:04:58Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
-  "article_ids": [
-   "2848dc3a5e8906ffe2613498d0c1d7d65ba48942"
-  ],
-  "lead_article_id": "2848dc3a5e8906ffe2613498d0c1d7d65ba48942",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-transfer-news-balde-35112073",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Jorge Mendes rules out Man United signing as Mauricio Pochettino hit with another transfer blow",
-  "headline": "Jorge Mendes rules out Man United signing as Mauricio Pochettino hit with another transfer blow",
-  "rewritten": false,
-  "description": "The super-agent has spoken as Manchester United gear up for a crucial transfer window",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000566,
-  "first_seen": "2026-12-28T17:27:08Z",
-  "last_updated": "2026-12-28T17:27:08Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "18e55a2fbe2b774f6524dd7b4de8aa3fb12ffcad",
-  "article_ids": [
-   "18e55a2fbe2b774f6524dd7b4de8aa3fb12ffcad"
-  ],
-  "lead_article_id": "18e55a2fbe2b774f6524dd7b4de8aa3fb12ffcad",
-  "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Sutton's predictions v superstar DJ Paul Oakenfold",
-  "headline": "Sutton's predictions v superstar DJ Paul Oakenfold",
-  "rewritten": false,
-  "description": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-  "outlets": [
-   "BBC Sport"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.000514,
-  "first_seen": "2026-12-28T16:21:26Z",
-  "last_updated": "2026-12-28T16:21:26Z",
   "pulse": [
    0,
    0,
