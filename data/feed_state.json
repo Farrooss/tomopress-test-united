@@ -4,9 +4,10 @@
   "last_modified": "Fri, 01 Jan 2027 15:30:33 GMT"
  },
  "https://thepeoplesperson.com/feed/": {
-  "etag": "W/\"6257-664093340ca57\""
+  "etag": "W/\"3bf1c55ac7162559263540bbd17e2911\"",
+  "last_modified": "Fri, 01 Jan 2027 23:55:11 GMT"
  },
  "https://www.theguardian.com/football/manchester-united/rss": {
-  "etag": "W/\"hash-2847667957165003403\""
+  "etag": "W/\"hash1214976144247014229\""
  }
 }

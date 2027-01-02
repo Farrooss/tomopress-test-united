@@ -19,7 +19,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.667398,
+  "score": 1.43626,
   "first_seen": "2027-01-01T15:44:39Z",
   "last_updated": "2027-01-01T16:00:00Z",
   "pulse": [
@@ -53,7 +53,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.587851,
+  "score": 1.292608,
   "first_seen": "2027-01-01T14:00:00Z",
   "last_updated": "2027-01-01T14:21:31Z",
   "pulse": [
@@ -87,7 +87,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.579761,
+  "score": 1.260082,
   "first_seen": "2027-01-01T14:00:00Z",
   "last_updated": "2027-01-01T14:00:21Z",
   "pulse": [
@@ -124,9 +124,41 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 1.284296,
+  "score": 0.820817,
   "first_seen": "2026-12-31T16:28:02Z",
   "last_updated": "2027-01-01T07:18:42Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
+  "article_ids": [
+   "f26d845f54ea921cd5cfbdd285be2fc6832f4909"
+  ],
+  "lead_article_id": "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-obi-35127548",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United confirm first January transfer decision as statement released",
+  "headline": "Man United confirm first January transfer decision as statement released",
+  "rewritten": false,
+  "description": "The decision has been made after the January transfer window opened",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.798073,
+  "first_seen": "2026-12-28T22:48:58Z",
+  "last_updated": "2027-01-01T19:31:37Z",
   "pulse": [
    0,
    0,
@@ -157,7 +189,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.801302,
+  "score": 0.667267,
   "first_seen": "2027-01-01T14:30:00Z",
   "last_updated": "2027-01-01T14:45:04Z",
   "pulse": [
@@ -189,7 +221,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.776264,
+  "score": 0.597916,
   "first_seen": "2027-01-01T13:24:03Z",
   "last_updated": "2027-01-01T13:24:03Z",
   "pulse": [
@@ -221,7 +253,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.767447,
+  "score": 0.577771,
   "first_seen": "2027-01-01T13:00:19Z",
   "last_updated": "2027-01-01T13:00:19Z",
   "pulse": [
@@ -253,7 +285,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.639172,
+  "score": 0.408507,
   "first_seen": "2027-01-01T09:00:15Z",
   "last_updated": "2027-01-01T09:00:15Z",
   "pulse": [
@@ -285,47 +317,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.631937,
+  "score": 0.403883,
   "first_seen": "2027-01-01T08:52:22Z",
   "last_updated": "2027-01-01T08:52:22Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "15e0e266995c0adcaa4bb25b75cbd0933bfe4b8a",
-  "article_ids": [
-   "15e0e266995c0adcaa4bb25b75cbd0933bfe4b8a",
-   "6c0480212912ce323c11889af92a91f29e1203a3",
-   "10849b09693003f7ba207c50065ffd6956300fbe",
-   "9561833e88322d4ce6677fcfc3c3b03fa891a523",
-   "1658594e85beb71728f049c7e395fe68d8f38891",
-   "1f5e6078a73bc0c1959deb3d34d7738362ec748a",
-   "f26d845f54ea921cd5cfbdd285be2fc6832f4909"
-  ],
-  "lead_article_id": "15e0e266995c0adcaa4bb25b75cbd0933bfe4b8a",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/mateta-deal-striker-plans-shaw-35114564",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions answered",
-  "headline": "Mateta deal, striker plans and Shaw exit - Manchester United transfer questions answered",
-  "rewritten": false,
-  "description": "The transfer window is here and Man United are going to be busy as they look to strengthen Mauricio Pochettino's squad.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.591692,
-  "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2027-01-01T19:31:37Z",
   "pulse": [
    0,
    0,
@@ -355,7 +349,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.292991,
+  "score": 0.187256,
   "first_seen": "2027-01-01T00:00:05Z",
   "last_updated": "2027-01-01T00:00:05Z",
   "pulse": [
@@ -396,7 +390,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.225232,
+  "score": 0.14395,
   "first_seen": "2026-12-30T21:22:41Z",
   "last_updated": "2026-12-31T07:11:23Z",
   "pulse": [
@@ -428,7 +422,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.179859,
+  "score": 0.114951,
   "first_seen": "2026-12-31T18:22:10Z",
   "last_updated": "2026-12-31T18:22:10Z",
   "pulse": [
@@ -460,7 +454,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.174201,
+  "score": 0.111335,
   "first_seen": "2026-12-31T18:00:02Z",
   "last_updated": "2026-12-31T18:00:02Z",
   "pulse": [
@@ -495,7 +489,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.155409,
+  "score": 0.099325,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T12:00:37Z",
   "pulse": [
@@ -527,7 +521,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.140826,
+  "score": 0.090004,
   "first_seen": "2026-12-31T15:32:45Z",
   "last_updated": "2026-12-31T15:32:45Z",
   "pulse": [
@@ -565,7 +559,7 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.136019,
+  "score": 0.086932,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T11:00:00Z",
   "pulse": [
@@ -599,7 +593,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.118442,
+  "score": 0.075698,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T10:05:55Z",
   "pulse": [
@@ -631,9 +625,50 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.103576,
+  "score": 0.066197,
   "first_seen": "2026-12-31T12:00:00Z",
   "last_updated": "2026-12-31T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "15e0e266995c0adcaa4bb25b75cbd0933bfe4b8a",
+  "article_ids": [
+   "cbf59e8b998ba5a244893217baabd60d72e0007d",
+   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af",
+   "7c83c3b72e833656363b5f5a7422ff22c6a3ed29",
+   "54efeda0e4e8f541ea9463f08726ace9aed18007",
+   "15e0e266995c0adcaa4bb25b75cbd0933bfe4b8a",
+   "6c0480212912ce323c11889af92a91f29e1203a3",
+   "10849b09693003f7ba207c50065ffd6956300fbe",
+   "9561833e88322d4ce6677fcfc3c3b03fa891a523",
+   "1658594e85beb71728f049c7e395fe68d8f38891",
+   "1f5e6078a73bc0c1959deb3d34d7738362ec748a"
+  ],
+  "lead_article_id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-wayne-rooney-january-35114387",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
+  "rewritten": false,
+  "description": "Wayne Rooney has pulled no punches as he discusses which Manchester United players he thinks should be sold in January",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.061284,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2027-01-01T10:11:11Z",
   "pulse": [
    0,
    0,
@@ -663,7 +698,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.087376,
+  "score": 0.055843,
   "first_seen": "2026-12-31T10:02:13Z",
   "last_updated": "2026-12-31T10:02:13Z",
   "pulse": [
@@ -695,7 +730,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.074026,
+  "score": 0.047311,
   "first_seen": "2026-12-31T08:07:24Z",
   "last_updated": "2026-12-31T08:07:24Z",
   "pulse": [
@@ -727,7 +762,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.067235,
+  "score": 0.042971,
   "first_seen": "2026-12-31T07:00:46Z",
   "last_updated": "2026-12-31T07:00:46Z",
   "pulse": [
@@ -759,7 +794,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.06716,
+  "score": 0.042923,
   "first_seen": "2026-12-31T07:00:00Z",
   "last_updated": "2026-12-31T07:00:00Z",
   "pulse": [
@@ -791,9 +826,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.054081,
+  "score": 0.034564,
   "first_seen": "2026-12-31T04:30:00Z",
   "last_updated": "2026-12-31T04:30:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+  "article_ids": [
+   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
+   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f",
+   "ade26e4f6c985b0138bf995b20a8f6548bbe842d"
+  ],
+  "lead_article_id": "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/sir-jim-ratcliffe-must-resist-35111584",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester United",
+  "headline": "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester United",
+  "rewritten": false,
+  "description": "Bayern Munich are considering a January move for Marcus Rashford but it's a deal that makes little sense to Man Utd.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.030522,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-31T00:08:49Z",
   "pulse": [
    0,
    0,
@@ -823,7 +893,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.030897,
+  "score": 0.019747,
   "first_seen": "2026-12-30T22:02:20Z",
   "last_updated": "2026-12-30T22:02:20Z",
   "pulse": [
@@ -856,7 +926,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.028672,
+  "score": 0.018325,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-31T09:51:36Z",
   "pulse": [
@@ -888,45 +958,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.024351,
+  "score": 0.015563,
   "first_seen": "2026-12-30T19:17:28Z",
   "last_updated": "2026-12-30T19:17:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
-  "article_ids": [
-   "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
-   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
-   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f",
-   "ade26e4f6c985b0138bf995b20a8f6548bbe842d"
-  ],
-  "lead_article_id": "68e6443751b3ebb6584a955d408eb5ca004cd6ff",
-  "url": "https://www.bbc.co.uk/sport/football/videos/cmwyydlpp5z4o",
-  "source_name": "BBC Sport",
-  "first_reported_by": "BBC Sport",
-  "original_headline": "Should Man Utd sell Rashford in January?",
-  "headline": "Should Man Utd sell Rashford in January?",
-  "rewritten": false,
-  "description": "With reports linking Marcus Rashford with a move to Bayern Munich, Stephen Warnock and Chris Sutton believe Manchester United should focus on keeping the England forward, rather than selling him in the January transfer…",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.019565,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-31T00:08:49Z",
   "pulse": [
    0,
    0,
@@ -966,7 +1000,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.019454,
+  "score": 0.012433,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-30T20:05:58Z",
   "pulse": [
@@ -998,7 +1032,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018292,
+  "score": 0.011691,
   "first_seen": "2026-12-30T15:59:19Z",
   "last_updated": "2026-12-30T15:59:19Z",
   "pulse": [
@@ -1031,44 +1065,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018184,
+  "score": 0.011621,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T21:37:49Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "article_ids": [
-   "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-   "241fabf21e4bcdd149bc5714f902eb5dd3d0b9af",
-   "7c83c3b72e833656363b5f5a7422ff22c6a3ed29",
-   "54efeda0e4e8f541ea9463f08726ace9aed18007"
-  ],
-  "lead_article_id": "10f66206abbc3fcfa5d1d6037d02f110198fa144",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-january-striker-target-35112454",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "headline": "Man United rivals steal march on striker target Roberto Fernandez as transfer talks begin",
-  "rewritten": false,
-  "description": "Manchester United could see another transfer target snapped up by a Premier League rival",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.013674,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-31T07:32:15Z",
   "pulse": [
    0,
    0,
@@ -1098,7 +1097,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.008157,
+  "score": 0.005214,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -1130,7 +1129,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.007698,
+  "score": 0.00492,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
@@ -1162,7 +1161,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.003711,
+  "score": 0.002372,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
   "pulse": [
@@ -1194,7 +1193,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002025,
+  "score": 0.001294,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
   "pulse": [
@@ -1226,41 +1225,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001927,
+  "score": 0.001232,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T14:00:55Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
-  "article_ids": [
-   "cbf59e8b998ba5a244893217baabd60d72e0007d"
-  ],
-  "lead_article_id": "cbf59e8b998ba5a244893217baabd60d72e0007d",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/transfer-news/man-united-wayne-rooney-january-35114387",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
-  "headline": "Wayne Rooney names Man United trio that have to be sold - 'Get them out!'",
-  "rewritten": false,
-  "description": "Wayne Rooney has pulled no punches as he discusses which Manchester United players he thinks should be sold in January",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.001758,
-  "first_seen": "2026-12-29T12:57:25Z",
-  "last_updated": "2026-12-29T12:57:25Z",
   "pulse": [
    0,
    0,
@@ -1290,7 +1257,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001607,
+  "score": 0.001027,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -1322,7 +1289,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001572,
+  "score": 0.001005,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
