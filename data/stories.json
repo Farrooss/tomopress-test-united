@@ -1,5 +1,169 @@
 [
  {
+  "id": "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
+  "article_ids": [
+   "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
+   "e31c1cd36fdf121b0296bec2271738090dbfacfa",
+   "f90a52d74201c6767bee0ddb996fddac90454907"
+  ],
+  "lead_article_id": "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-injury-latest-matheus-35123218",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United injury latest as Matheus Cunha update issued ahead of Brighton",
+  "headline": "Manchester United injury latest as Matheus Cunha update issued ahead of Brighton",
+  "rewritten": false,
+  "description": "Matheus Cunha has missed the last two games for Man Utd and could be a doubt for the New Year trip to Brighton.",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC",
+   "Stretty News"
+  ],
+  "outlet_count": 3,
+  "topics": [],
+  "score": 2.038392,
+  "first_seen": "2027-01-01T14:00:00Z",
+  "last_updated": "2027-01-02T09:38:35Z",
+  "pulse": [
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "d6f84f5f4b962b7cd275c9923a32cc0e3dd77acf",
+  "article_ids": [
+   "d6f84f5f4b962b7cd275c9923a32cc0e3dd77acf"
+  ],
+  "lead_article_id": "d6f84f5f4b962b7cd275c9923a32cc0e3dd77acf",
+  "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+  "source_name": "Manchester United | The Guardian",
+  "first_reported_by": "Manchester United | The Guardian",
+  "original_headline": "Brighton v Manchester United: Premier League – live",
+  "headline": "Brighton v Manchester United: Premier League – live",
+  "rewritten": false,
+  "description": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry Big news: In a turn of events I think it’s fair to say nobody saw coming, Ipswich TOwn have appointed…",
+  "outlets": [
+   "Manchester United | The Guardian"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.999917,
+  "first_seen": "2027-01-02T11:19:28Z",
+  "last_updated": "2027-01-02T11:19:28Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ {
+  "id": "aff9936c6b1259d2f4729199b0f1d04a64ea528b",
+  "article_ids": [
+   "aff9936c6b1259d2f4729199b0f1d04a64ea528b"
+  ],
+  "lead_article_id": "aff9936c6b1259d2f4729199b0f1d04a64ea528b",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-chido-obi-willem-35128024",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United deal ripped up as player accused of refusing to follow rules - 'Had to step in'",
+  "headline": "Man United deal ripped up as player accused of refusing to follow rules - 'Had to step in'",
+  "rewritten": false,
+  "description": "The young striker has returned to Manchester United and could be set for another loan move",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.962453,
+  "first_seen": "2027-01-02T10:00:08Z",
+  "last_updated": "2027-01-02T10:00:08Z",
+  "pulse": [
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403",
+  "article_ids": [
+   "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403"
+  ],
+  "lead_article_id": "3629424fbd5d3ee194c4fcd5a6e0f6836e4f4403",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o",
+  "source_name": "BBC Sport",
+  "first_reported_by": "BBC Sport",
+  "original_headline": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+  "headline": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+  "rewritten": false,
+  "description": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+  "outlets": [
+   "BBC Sport"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.946822,
+  "first_seen": "2027-01-02T09:26:07Z",
+  "last_updated": "2027-01-02T09:26:07Z",
+  "pulse": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "94d63bdc0ccfdeeda6796deefab685b1b8213cab",
+  "article_ids": [
+   "94d63bdc0ccfdeeda6796deefab685b1b8213cab"
+  ],
+  "lead_article_id": "94d63bdc0ccfdeeda6796deefab685b1b8213cab",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-director-of-football-35127864",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Man United lose top target to replace Jason Wilcox as immediate agreement reached",
+  "headline": "Man United lose top target to replace Jason Wilcox as immediate agreement reached",
+  "rewritten": false,
+  "description": "The search for Manchester United's next director of football continues after receiving a 'polite' snub",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.919477,
+  "first_seen": "2027-01-02T08:25:14Z",
+  "last_updated": "2027-01-02T08:25:14Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
   "article_ids": [
    "6e0b3c8f86a3624e3e651c865dc291bfa4796a9d",
@@ -19,7 +183,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.43626,
+  "score": 0.746786,
   "first_seen": "2027-01-01T15:44:39Z",
   "last_updated": "2027-01-01T16:00:00Z",
   "pulse": [
@@ -34,28 +198,27 @@
   ]
  },
  {
-  "id": "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
+  "id": "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
   "article_ids": [
-   "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
-   "e31c1cd36fdf121b0296bec2271738090dbfacfa"
+   "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
+   "ad8da7fbc0672f8874e4edcd5ed452fb15bd97ce"
   ],
-  "lead_article_id": "72ad3ac7424c2b6f81699897ff7a2fccc6bc5618",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-injury-latest-matheus-35123218",
+  "lead_article_id": "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-obi-35127548",
   "source_name": "MEN - Manchester United FC",
   "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Manchester United injury latest as Matheus Cunha update issued ahead of Brighton",
-  "headline": "Manchester United injury latest as Matheus Cunha update issued ahead of Brighton",
+  "original_headline": "Man United confirm first January transfer decision as statement released",
+  "headline": "Man United confirm first January transfer decision as statement released",
   "rewritten": false,
-  "description": "Matheus Cunha has missed the last two games for Man Utd and could be a doubt for the New Year trip to Brighton.",
+  "description": "The decision has been made after the January transfer window opened",
   "outlets": [
-   "BBC Sport",
    "MEN - Manchester United FC"
   ],
-  "outlet_count": 2,
+  "outlet_count": 1,
   "topics": [],
-  "score": 1.292608,
-  "first_seen": "2027-01-01T14:00:00Z",
-  "last_updated": "2027-01-01T14:21:31Z",
+  "score": 0.633603,
+  "first_seen": "2026-12-28T22:48:58Z",
+  "last_updated": "2027-01-02T07:00:00Z",
   "pulse": [
    0,
    0,
@@ -87,7 +250,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 1.260082,
+  "score": 0.630555,
   "first_seen": "2027-01-01T14:00:00Z",
   "last_updated": "2027-01-01T14:00:21Z",
   "pulse": [
@@ -98,6 +261,42 @@
    0,
    0,
    0,
+   0
+  ]
+ },
+ {
+  "id": "b351c9fa4a72b83871954972cef351a662b940da",
+  "article_ids": [
+   "b351c9fa4a72b83871954972cef351a662b940da",
+   "5f6c1bd45970735ce525c26b8858cf34f8923da8",
+   "d3d4faea0710a218ad2c0e1f345665a769731de0",
+   "2335a53beeebbc78f7acf3cb3541342bb2270ac6",
+   "1c24574cb5a7384d6bb9316fe4ad4a9e3aeb4915"
+  ],
+  "lead_article_id": "b351c9fa4a72b83871954972cef351a662b940da",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-martinez-sesko-mount-man-35125452",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Cunha, Martinez, Sesko, Mount - Man United injury news and return dates vs Brighton",
+  "headline": "Cunha, Martinez, Sesko, Mount - Man United injury news and return dates vs Brighton",
+  "rewritten": false,
+  "description": "Manchester United will look to kick off 2027 in style by making it three wins in a row in the Premier League when they face Brighton tomorrow.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.54798,
+  "first_seen": "2027-01-01T14:30:00Z",
+  "last_updated": "2027-01-02T10:53:41Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
    0
   ]
  },
@@ -124,74 +323,9 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.820817,
+  "score": 0.410743,
   "first_seen": "2026-12-31T16:28:02Z",
   "last_updated": "2027-01-01T07:18:42Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
-  "article_ids": [
-   "f26d845f54ea921cd5cfbdd285be2fc6832f4909"
-  ],
-  "lead_article_id": "f26d845f54ea921cd5cfbdd285be2fc6832f4909",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-january-transfer-obi-35127548",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Man United confirm first January transfer decision as statement released",
-  "headline": "Man United confirm first January transfer decision as statement released",
-  "rewritten": false,
-  "description": "The decision has been made after the January transfer window opened",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.798073,
-  "first_seen": "2026-12-28T22:48:58Z",
-  "last_updated": "2027-01-01T19:31:37Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "b351c9fa4a72b83871954972cef351a662b940da",
-  "article_ids": [
-   "b351c9fa4a72b83871954972cef351a662b940da",
-   "5f6c1bd45970735ce525c26b8858cf34f8923da8"
-  ],
-  "lead_article_id": "b351c9fa4a72b83871954972cef351a662b940da",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/cunha-martinez-sesko-mount-man-35125452",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Cunha, Martinez, Sesko, Mount - Man United injury news and return dates vs Brighton",
-  "headline": "Cunha, Martinez, Sesko, Mount - Man United injury news and return dates vs Brighton",
-  "rewritten": false,
-  "description": "Manchester United will look to kick off 2027 in style by making it three wins in a row in the Premier League when they face Brighton tomorrow.",
-  "outlets": [
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 1,
-  "topics": [],
-  "score": 0.667267,
-  "first_seen": "2027-01-01T14:30:00Z",
-  "last_updated": "2027-01-01T14:45:04Z",
   "pulse": [
    0,
    0,
@@ -221,7 +355,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.597916,
+  "score": 0.299202,
   "first_seen": "2027-01-01T13:24:03Z",
   "last_updated": "2027-01-01T13:24:03Z",
   "pulse": [
@@ -253,7 +387,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.577771,
+  "score": 0.289121,
   "first_seen": "2027-01-01T13:00:19Z",
   "last_updated": "2027-01-01T13:00:19Z",
   "pulse": [
@@ -285,7 +419,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.408507,
+  "score": 0.20442,
   "first_seen": "2027-01-01T09:00:15Z",
   "last_updated": "2027-01-01T09:00:15Z",
   "pulse": [
@@ -317,7 +451,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.403883,
+  "score": 0.202106,
   "first_seen": "2027-01-01T08:52:22Z",
   "last_updated": "2027-01-01T08:52:22Z",
   "pulse": [
@@ -349,7 +483,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.187256,
+  "score": 0.093704,
   "first_seen": "2027-01-01T00:00:05Z",
   "last_updated": "2027-01-01T00:00:05Z",
   "pulse": [
@@ -390,7 +524,7 @@
   ],
   "outlet_count": 4,
   "topics": [],
-  "score": 0.14395,
+  "score": 0.072034,
   "first_seen": "2026-12-30T21:22:41Z",
   "last_updated": "2026-12-31T07:11:23Z",
   "pulse": [
@@ -422,7 +556,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.114951,
+  "score": 0.057522,
   "first_seen": "2026-12-31T18:22:10Z",
   "last_updated": "2026-12-31T18:22:10Z",
   "pulse": [
@@ -454,7 +588,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.111335,
+  "score": 0.055713,
   "first_seen": "2026-12-31T18:00:02Z",
   "last_updated": "2026-12-31T18:00:02Z",
   "pulse": [
@@ -489,7 +623,7 @@
   ],
   "outlet_count": 2,
   "topics": [],
-  "score": 0.099325,
+  "score": 0.049703,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T12:00:37Z",
   "pulse": [
@@ -521,7 +655,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.090004,
+  "score": 0.045039,
   "first_seen": "2026-12-31T15:32:45Z",
   "last_updated": "2026-12-31T15:32:45Z",
   "pulse": [
@@ -559,43 +693,9 @@
   ],
   "outlet_count": 3,
   "topics": [],
-  "score": 0.086932,
+  "score": 0.043502,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-31T11:00:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4",
-  "article_ids": [
-   "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4",
-   "553f24049dd25a3e43243761e5b4a05cecaa8c54"
-  ],
-  "lead_article_id": "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/marcus-rashford-mauricio-pochettino-talks-35116574",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Marcus Rashford suspicion raised about what Mauricio Pochettino really told Man United star",
-  "headline": "Marcus Rashford suspicion raised about what Mauricio Pochettino really told Man United star",
-  "rewritten": false,
-  "description": "Manchester United forward Marcus Rashford scored his first goal of the season on Sunday as the Reds beat Nottingham Forest 2-0 in the Premier League",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.075698,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-31T10:05:55Z",
   "pulse": [
    0,
    0,
@@ -625,9 +725,44 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.066197,
+  "score": 0.033126,
   "first_seen": "2026-12-31T12:00:00Z",
   "last_updated": "2026-12-31T12:00:00Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4",
+  "article_ids": [
+   "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4",
+   "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
+   "553f24049dd25a3e43243761e5b4a05cecaa8c54"
+  ],
+  "lead_article_id": "c9c646979bd0dcc0e0adf68cf6d4b9f45a795dc4",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/marcus-rashford-mauricio-pochettino-talks-35116574",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Marcus Rashford suspicion raised about what Mauricio Pochettino really told Man United star",
+  "headline": "Marcus Rashford suspicion raised about what Mauricio Pochettino really told Man United star",
+  "rewritten": false,
+  "description": "Manchester United forward Marcus Rashford scored his first goal of the season on Sunday as the Reds beat Nottingham Forest 2-0 in the Premier League",
+  "outlets": [
+   "BBC Sport",
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 2,
+  "topics": [],
+  "score": 0.030862,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-31T10:05:55Z",
   "pulse": [
    0,
    0,
@@ -666,7 +801,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.061284,
+  "score": 0.030667,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2027-01-01T10:11:11Z",
   "pulse": [
@@ -698,7 +833,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.055843,
+  "score": 0.027944,
   "first_seen": "2026-12-31T10:02:13Z",
   "last_updated": "2026-12-31T10:02:13Z",
   "pulse": [
@@ -730,7 +865,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.047311,
+  "score": 0.023675,
   "first_seen": "2026-12-31T08:07:24Z",
   "last_updated": "2026-12-31T08:07:24Z",
   "pulse": [
@@ -762,7 +897,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042971,
+  "score": 0.021503,
   "first_seen": "2026-12-31T07:00:46Z",
   "last_updated": "2026-12-31T07:00:46Z",
   "pulse": [
@@ -794,7 +929,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.042923,
+  "score": 0.021479,
   "first_seen": "2026-12-31T07:00:00Z",
   "last_updated": "2026-12-31T07:00:00Z",
   "pulse": [
@@ -826,44 +961,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.034564,
+  "score": 0.017296,
   "first_seen": "2026-12-31T04:30:00Z",
   "last_updated": "2026-12-31T04:30:00Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "ade26e4f6c985b0138bf995b20a8f6548bbe842d",
-  "article_ids": [
-   "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
-   "81293b4aab9fe8aa54e14beaab8efd34a7578b7f",
-   "ade26e4f6c985b0138bf995b20a8f6548bbe842d"
-  ],
-  "lead_article_id": "d9bb6b9b61df9e4332db1df3c21b4fdd766b4c20",
-  "url": "https://www.manchestereveningnews.co.uk/sport/football/sir-jim-ratcliffe-must-resist-35111584",
-  "source_name": "MEN - Manchester United FC",
-  "first_reported_by": "MEN - Manchester United FC",
-  "original_headline": "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester United",
-  "headline": "Sir Jim Ratcliffe must resist £8million Marcus Rashford temptation at Manchester United",
-  "rewritten": false,
-  "description": "Bayern Munich are considering a January move for Marcus Rashford but it's a deal that makes little sense to Man Utd.",
-  "outlets": [
-   "BBC Sport",
-   "MEN - Manchester United FC"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.030522,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-31T00:08:49Z",
   "pulse": [
    0,
    0,
@@ -893,7 +993,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.019747,
+  "score": 0.009882,
   "first_seen": "2026-12-30T22:02:20Z",
   "last_updated": "2026-12-30T22:02:20Z",
   "pulse": [
@@ -926,7 +1026,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.018325,
+  "score": 0.00917,
   "first_seen": "2026-12-29T19:48:33Z",
   "last_updated": "2026-12-31T09:51:36Z",
   "pulse": [
@@ -958,51 +1058,9 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.015563,
+  "score": 0.007788,
   "first_seen": "2026-12-30T19:17:28Z",
   "last_updated": "2026-12-30T19:17:28Z",
-  "pulse": [
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0,
-   0
-  ]
- },
- {
-  "id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
-  "article_ids": [
-   "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
-   "f5d6f1b372839528e397755eae24126e3318f736",
-   "145ed0abb71fcbeb4ff3063cc6ba25bc6851a8d6",
-   "667115c8eef3d4eb81bf15598105f8445be8b87f",
-   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0",
-   "17dfa9bde5faa51e928f9807dc653f379d8346ba",
-   "a549239ef6da8e71fc92f1f85872c625a484f97d",
-   "64b0d04b4e106505122d1d1bbc3269bcfe326330",
-   "1798f3cd4b8bf4fdc257086530719fc7bbe8b098",
-   "c282dbad9d560ff434ca811f28a6662e02ac7d29"
-  ],
-  "lead_article_id": "9aa77c8fa00ec2b2a22e92a9be959eb954634893",
-  "url": "https://strettynews.com/2026/12/29/united-chase-first-back-to-back-league-wins-as-sunderland-arrive-without-angulo",
-  "source_name": "Stretty News",
-  "first_reported_by": "Stretty News",
-  "original_headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
-  "headline": "United chase first back-to-back league wins as Sunderland arrive without Angulo",
-  "rewritten": false,
-  "description": "Manchester United can draw level with Sunderland by beating them at Old Trafford on Wednesday night. Cunha is expected back, but Martínez, De Ligt and Dorgu remain doubts for the final game of 2026.",
-  "outlets": [
-   "MEN - Manchester United FC",
-   "Stretty News"
-  ],
-  "outlet_count": 2,
-  "topics": [],
-  "score": 0.012433,
-  "first_seen": "2026-12-08T16:52:06Z",
-  "last_updated": "2026-12-30T20:05:58Z",
   "pulse": [
    0,
    0,
@@ -1032,7 +1090,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011691,
+  "score": 0.00585,
   "first_seen": "2026-12-30T15:59:19Z",
   "last_updated": "2026-12-30T15:59:19Z",
   "pulse": [
@@ -1065,9 +1123,49 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.011621,
+  "score": 0.005815,
   "first_seen": "2026-12-28T17:25:57Z",
   "last_updated": "2026-12-30T21:37:49Z",
+  "pulse": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "id": "f5d6f1b372839528e397755eae24126e3318f736",
+  "article_ids": [
+   "f5d6f1b372839528e397755eae24126e3318f736",
+   "145ed0abb71fcbeb4ff3063cc6ba25bc6851a8d6",
+   "667115c8eef3d4eb81bf15598105f8445be8b87f",
+   "b24e2ebc06f240e6befbf5593c6147e2f0700cb0",
+   "17dfa9bde5faa51e928f9807dc653f379d8346ba",
+   "a549239ef6da8e71fc92f1f85872c625a484f97d",
+   "64b0d04b4e106505122d1d1bbc3269bcfe326330",
+   "1798f3cd4b8bf4fdc257086530719fc7bbe8b098",
+   "c282dbad9d560ff434ca811f28a6662e02ac7d29"
+  ],
+  "lead_article_id": "f5d6f1b372839528e397755eae24126e3318f736",
+  "url": "https://www.manchestereveningnews.co.uk/sport/football/manchester-united-training-squad-vs-35113868",
+  "source_name": "MEN - Manchester United FC",
+  "first_reported_by": "MEN - Manchester United FC",
+  "original_headline": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
+  "headline": "Manchester United training squad vs Sunderland confirmed as key player returns but two more out",
+  "rewritten": false,
+  "description": "Man Utd face Sunderland at Old Trafford on Wednesday and Mauricio Pochettino has been putting his squad through their final training session today.",
+  "outlets": [
+   "MEN - Manchester United FC"
+  ],
+  "outlet_count": 1,
+  "topics": [],
+  "score": 0.003334,
+  "first_seen": "2026-12-08T16:52:06Z",
+  "last_updated": "2026-12-30T20:05:58Z",
   "pulse": [
    0,
    0,
@@ -1097,7 +1195,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.005214,
+  "score": 0.002609,
   "first_seen": "2026-12-30T06:40:07Z",
   "last_updated": "2026-12-30T06:40:07Z",
   "pulse": [
@@ -1129,7 +1227,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.00492,
+  "score": 0.002462,
   "first_seen": "2026-12-30T06:00:00Z",
   "last_updated": "2026-12-30T06:00:00Z",
   "pulse": [
@@ -1161,7 +1259,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.002372,
+  "score": 0.001187,
   "first_seen": "2026-12-29T21:34:40Z",
   "last_updated": "2026-12-29T21:34:40Z",
   "pulse": [
@@ -1193,7 +1291,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001294,
+  "score": 0.000648,
   "first_seen": "2026-12-29T14:35:05Z",
   "last_updated": "2026-12-29T14:35:05Z",
   "pulse": [
@@ -1225,7 +1323,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001232,
+  "score": 0.000616,
   "first_seen": "2026-12-08T16:52:06Z",
   "last_updated": "2026-12-29T14:00:55Z",
   "pulse": [
@@ -1257,7 +1355,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001027,
+  "score": 0.000514,
   "first_seen": "2026-12-29T11:55:17Z",
   "last_updated": "2026-12-29T11:55:17Z",
   "pulse": [
@@ -1289,7 +1387,7 @@
   ],
   "outlet_count": 1,
   "topics": [],
-  "score": 0.001005,
+  "score": 0.000503,
   "first_seen": "2026-12-29T11:39:58Z",
   "last_updated": "2026-12-29T11:39:58Z",
   "pulse": [
